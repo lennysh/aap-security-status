@@ -4,3 +4,5 @@
 {%- macro cvss(c) -%}{{ c.cvss3 if c.cvss3 else '' }}{%- endmacro -%}
 {%- macro md(text) -%}{{ (text | default('')) | replace('|', '\\|') }}{%- endmacro -%}
 {%- macro pkgs_by_state(items) -%}{% for state, pkgs in items | groupby('state') %}{{ pkgs | map(attribute='package') | join(', ') }} ({{ state }}){{ '; ' if not loop.last }}{% endfor %}{%- endmacro -%}
+{%- macro when(ts) -%}{{ (ts | to_datetime('%Y-%m-%dT%H:%M:%SZ')).strftime('%B %-d, %Y at %H:%M UTC') if ts else 'unknown' }}{%- endmacro -%}
+{%- macro checked() -%}checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)){%- endmacro -%}

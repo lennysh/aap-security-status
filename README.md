@@ -18,6 +18,8 @@ A daily, per-version summary of security information for Red Hat Ansible Automat
 Click a version to see its details. Each version also has a machine-readable `data.json`.
 
 [comment]: <> (BEGIN Ansible Managed)
+🕒 **Last updated:** December 2, 2026 at 20:06 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+
 | Version (click for details) | Support phase | Bulletins affecting it (90 days) | Fixes released (30 days) | New CVEs without a fix (30 days) | Critical CVEs in current images |
 | :-- | :-- | --: | --: | --: | --: |
 | [AAP 2.7](./versions/2.7/README.md) | Full Support | 3 | 4 | 12 | 3 |
@@ -41,6 +43,7 @@ Whether each bulletin affects the latest AAP images or AAP packages, per version
 | [RHSB-2026-013](https://access.redhat.com/security/vulnerabilities/RHSB-2026-013) Request handling memory corruption - php ("php2shell") | Important | 2026-10-21 | No | No | No | No |
 | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) Certificate compromise - eMudhra | Critical | 2026-10-20 | ⚠️ 3 images | ⚠️ 3 images | ⚠️ 1 image | ⚠️ 1 image |
 | [RHSB-2026-016](https://access.redhat.com/security/vulnerabilities/RHSB-2026-016) Use-after-free - Linux kernel IPv4 | Critical | 2026-10-15 | No | No | No | No |
+
 [comment]: <> (END Ansible Managed)
 
 ## ❓ Why bulletins and images are checked separately

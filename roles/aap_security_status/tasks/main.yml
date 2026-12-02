@@ -36,22 +36,45 @@
   loop_control:
     label: "{{ item.version }}"
 
-# No timestamps in the data, so files only change (and the workflow only commits) when the status changes.
+# last_updated is the time the data last changed, not the time of the run. It's kept from the existing
+# file when nothing else changed, so files (and the workflow's commits) only change with the status.
+- name: Set run timestamp
+  ansible.builtin.set_fact:
+    aap_security_status_now: "{{ now(utc=true).strftime('%Y-%m-%dT%H:%M:%SZ') }}"
+
+- name: Keep last_updated for versions whose data didn't change
+  ansible.builtin.set_fact:
+    aap_security_status_versions_out: "{{ aap_security_status_versions_out | default([]) + [item | combine({'last_updated': __stamp})] }}"
+  vars:
+    __old_raw: "{{ lookup('ansible.builtin.file', playbook_dir ~ '/versions/' ~ item.version ~ '/data.json', errors='ignore') }}"
+    __old: "{{ (__old_raw | from_json) if __old_raw else {} }}"
+    __same: "{{ (__old | dict2items | rejectattr('key', 'equalto', 'last_updated') | items2dict) == item }}"
+    __stamp: "{{ __old.last_updated if (__same and __old.last_updated is defined) else aap_security_status_now }}"
+  loop: "{{ aap_security_status_result.versions }}"
+  loop_control:
+    label: "{{ item.version }}"
+
 - name: Write per-version data
   ansible.builtin.copy:
     content: "{{ item | to_nice_json(indent=2) }}\n"
     dest: "{{ playbook_dir }}/versions/{{ item.version }}/data.json"
     mode: "0644"
-  loop: "{{ aap_security_status_result.versions }}"
+  loop: "{{ aap_security_status_versions_out }}"
   loop_control:
     label: "{{ item.version }}"
 
 - name: Write index
   ansible.builtin.copy:
-    content: "{{ __index | to_nice_json(indent=2) }}\n"
+    content: "{{ __index | combine({'last_updated': __stamp}) | to_nice_json(indent=2) }}\n"
     dest: "{{ playbook_dir }}/versions/index.json"
     mode: "0644"
   vars:
+    __old_raw: "{{ lookup('ansible.builtin.file', playbook_dir ~ '/versions/index.json', errors='ignore') }}"
+    __old: "{{ (__old_raw | from_json) if __old_raw else {} }}"
+    __same: "{{ (__old | dict2items | rejectattr('key', 'equalto', 'last_updated') | items2dict) == __index }}"
+    __own: "{{ __old.last_updated if (__same and __old.last_updated is defined) else aap_security_status_now }}"
+    # The index is as new as its newest version.
+    __stamp: "{{ ([__own] + aap_security_status_versions_out | map(attribute='last_updated') | list) | max }}"
     __versions: "{{ aap_security_status_result.versions }}"
     __index:
       versions: "{{ aap_security_status_result.versions | map(attribute='version') | list }}"

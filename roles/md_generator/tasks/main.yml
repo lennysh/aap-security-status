@@ -24,4 +24,5 @@
   ansible.builtin.blockinfile:
     path: "{{ playbook_dir }}/README.md"
     marker: "[comment]: <> ({mark} Ansible Managed)"
-    block: "{{ lookup('ansible.builtin.template', 'readme_block.md.j2') | trim }}"
+    # The trailing blank line ends the table before the END marker; otherwise GitHub renders the marker as a row.
+    block: "{{ lookup('ansible.builtin.template', 'readme_block.md.j2') | trim }}\n\n"

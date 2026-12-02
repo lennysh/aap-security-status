@@ -1,5 +1,7 @@
 {% import '_macros.j2' as m with context %}
 {% set s = md_generator_index.settings %}
+🕒 **Last updated:** {{ m.when(md_generator_index.last_updated) }}. That's when the data last changed; it's {{ m.checked() }}.
+
 | Version (click for details) | Support phase | Bulletins affecting it ({{ s.days_bulletins }} days) | Fixes released ({{ s.days_fixed }} days) | New CVEs without a fix ({{ s.days_published }} days) | Critical CVEs in current images |
 | :-- | :-- | --: | --: | --: | --: |
 {% for v in md_generator_versions %}
