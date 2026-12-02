@@ -1,0 +1,40 @@
+---
+# Settings for security_status.yml (data) and md_generator.yml (Markdown).
+# Every source is public; no credentials are needed.
+
+# Versions: empty = every AAP version the Red Hat lifecycle API doesn't list as End of life,
+# from aap_security_status_min_version up. Set an explicit list to pin them.
+aap_security_status_versions: []
+aap_security_status_min_version: "2.4"
+aap_security_status_exclude_versions: []
+
+# Which CVEs qualify: Red Hat severity, or CVSSv3 score at or above this value.
+aap_security_status_severities: [critical, important]
+aap_security_status_min_cvss_score: 8.0
+
+# Windows (days).
+aap_security_status_days_fixed: 30       # fixes released (grouped by advisory)
+aap_security_status_days_published: 30   # newly published CVEs without a fix
+aap_security_status_days_bulletins: 90   # Security Bulletins
+
+# Security Bulletins (https://access.redhat.com/security/vulnerabilities). Set false to turn off.
+aap_security_status_bulletins: true
+
+# Container Catalog check of the latest image in each ansible-automation-platform-NN/* repository.
+# Set false to turn off.
+aap_security_status_container_images: true
+# Repositories are discovered per version; these substrings are skipped.
+aap_security_status_image_exclude_patterns:
+  - -operator
+  - must-gather
+  - ansible-builder
+  - ansible-dev-tools
+  - ansible-devspaces
+# Optional explicit repository list per version, replacing discovery, e.g.
+#   "2.7": [gateway-rhel9, controller-rhel9]
+aap_security_status_images: {}
+# Image CVEs listed individually (bulletin CVEs are always listed).
+aap_security_status_image_severities: [Critical]
+
+# Local API cache (also restored between workflow runs).
+aap_security_status_cache_hours: 6

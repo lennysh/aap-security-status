@@ -1,0 +1,13 @@
+---
+# Collect AAP security status from public Red Hat data and write versions/<version>/data.json
+# and versions/index.json. Run md_generator.yml afterwards to refresh the Markdown.
+
+- name: Collect AAP security status
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  vars_files:
+    - config.yml
+
+  roles:
+    - role: aap_security_status

@@ -1,0 +1,6 @@
+{%- macro cve_link(c) -%}[{{ c }}](https://access.redhat.com/security/cve/{{ c }}){%- endmacro -%}
+{%- macro rhsa_link(a) -%}[{{ a }}](https://access.redhat.com/errata/{{ a }}){%- endmacro -%}
+{%- macro rhsa_links(list) -%}{% for a in list %}{{ rhsa_link(a) }}{{ ', ' if not loop.last }}{% endfor %}{%- endmacro -%}
+{%- macro cvss(c) -%}{{ c.cvss3 if c.cvss3 else '' }}{%- endmacro -%}
+{%- macro md(text) -%}{{ (text | default('')) | replace('|', '\\|') }}{%- endmacro -%}
+{%- macro pkgs_by_state(items) -%}{% for state, pkgs in items | groupby('state') %}{{ pkgs | map(attribute='package') | join(', ') }} ({{ state }}){{ '; ' if not loop.last }}{% endfor %}{%- endmacro -%}

@@ -1,0 +1,60 @@
+---
+- name: Collect security status from the Security Data API, Security Bulletins and Container Catalog
+  aap_security_status:
+    versions: "{{ aap_security_status_versions }}"
+    min_version: "{{ aap_security_status_min_version }}"
+    exclude_versions: "{{ aap_security_status_exclude_versions }}"
+    severities: "{{ aap_security_status_severities }}"
+    min_cvss_score: "{{ aap_security_status_min_cvss_score }}"
+    days_fixed: "{{ aap_security_status_days_fixed }}"
+    days_published: "{{ aap_security_status_days_published }}"
+    days_bulletins: "{{ aap_security_status_days_bulletins }}"
+    bulletins: "{{ aap_security_status_bulletins }}"
+    container_images: "{{ aap_security_status_container_images }}"
+    image_exclude_patterns: "{{ aap_security_status_image_exclude_patterns }}"
+    images: "{{ aap_security_status_images }}"
+    image_severities: "{{ aap_security_status_image_severities }}"
+    cache_dir: "{{ playbook_dir }}/.cache/api"
+    cache_hours: "{{ aap_security_status_cache_hours }}"
+  register: aap_security_status_result
+
+- name: Show collection summary
+  ansible.builtin.debug:
+    msg:
+      - "Requests: {{ __stats.requests }}, CVE details: {{ __stats.details }}, images: {{ __stats.images }}"
+      - "Versions: {{ aap_security_status_result.versions | map(attribute='version') | join(', ') }}"
+      - "Warnings: {{ aap_security_status_result.warnings_list | default([]) | join('; ') | default('none', true) }}"
+  vars:
+    __stats: "{{ aap_security_status_result.stats }}"
+
+- name: Ensure version directories exist
+  ansible.builtin.file:
+    path: "{{ playbook_dir }}/versions/{{ item.version }}"
+    state: directory
+    mode: "0755"
+  loop: "{{ aap_security_status_result.versions }}"
+  loop_control:
+    label: "{{ item.version }}"
+
+# No timestamps in the data, so files only change (and the workflow only commits) when the status changes.
+- name: Write per-version data
+  ansible.builtin.copy:
+    content: "{{ item | to_nice_json(indent=2) }}\n"
+    dest: "{{ playbook_dir }}/versions/{{ item.version }}/data.json"
+    mode: "0644"
+  loop: "{{ aap_security_status_result.versions }}"
+  loop_control:
+    label: "{{ item.version }}"
+
+- name: Write index
+  ansible.builtin.copy:
+    content: "{{ __index | to_nice_json(indent=2) }}\n"
+    dest: "{{ playbook_dir }}/versions/index.json"
+    mode: "0644"
+  vars:
+    __versions: "{{ aap_security_status_result.versions }}"
+    __index:
+      versions: "{{ aap_security_status_result.versions | map(attribute='version') | list }}"
+      support_phases: "{{ dict(__versions | map(attribute='version') | zip(__versions | map(attribute='support_phase'))) }}"
+      bulletins: "{{ aap_security_status_result.bulletins }}"
+      settings: "{{ aap_security_status_result.settings }}"

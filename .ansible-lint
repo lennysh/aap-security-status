@@ -1,0 +1,10 @@
+---
+# Generated data and Markdown under versions/ are not Ansible content.
+exclude_paths:
+  - versions/
+  - .cache/
+  - .github/
+
+# Both roles share the aap_security_status_* namespace from config.yml.
+skip_list:
+  - var-naming[no-role-prefix]

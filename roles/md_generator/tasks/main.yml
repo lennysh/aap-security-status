@@ -1,0 +1,27 @@
+---
+- name: Load index
+  ansible.builtin.set_fact:
+    md_generator_index: "{{ lookup('ansible.builtin.file', playbook_dir ~ '/versions/index.json') | from_json }}"
+
+- name: Load per-version data
+  ansible.builtin.set_fact:
+    md_generator_versions: "{{ md_generator_versions | default([]) + [lookup('ansible.builtin.file', __path) | from_json] }}"
+  vars:
+    __path: "{{ playbook_dir }}/versions/{{ item }}/data.json"
+  loop: "{{ md_generator_index.versions }}"
+
+- name: Render versions/<version>/README.md
+  ansible.builtin.template:
+    src: version.md.j2
+    dest: "{{ playbook_dir }}/versions/{{ v.version }}/README.md"
+    mode: "0644"
+  loop: "{{ md_generator_versions }}"
+  loop_control:
+    loop_var: v
+    label: "{{ v.version }}"
+
+- name: Update the managed block in README.md
+  ansible.builtin.blockinfile:
+    path: "{{ playbook_dir }}/README.md"
+    marker: "[comment]: <> ({mark} Ansible Managed)"
+    block: "{{ lookup('ansible.builtin.template', 'readme_block.md.j2') | trim }}"

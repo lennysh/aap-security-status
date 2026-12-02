@@ -1,0 +1,167 @@
+{
+  "bulletins": [
+    {
+      "cves": [
+        "CVE-2026-132825"
+      ],
+      "date": "2026-11-19",
+      "id": "RHSB-2026-021",
+      "nickname": "ruby2shell",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "One-byte heap overflow - ruby",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-021"
+    },
+    {
+      "cves": [
+        "CVE-2026-115560",
+        "CVE-2026-126714",
+        "CVE-2026-129182",
+        "CVE-2026-129289",
+        "CVE-2026-129474",
+        "CVE-2026-129481",
+        "CVE-2026-129496"
+      ],
+      "date": "2026-11-19",
+      "id": "RHSB-2026-020",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Resolved",
+      "title": "Multiple vulnerabilities - PHP",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-020"
+    },
+    {
+      "cves": [
+        "CVE-2026-113425",
+        "CVE-2026-121810",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634"
+      ],
+      "date": "2026-11-18",
+      "id": "RHSB-2026-019",
+      "nickname": "NGINX2Root",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Heap overflow - nginx HTTP/2",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-019"
+    },
+    {
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "date": "2026-11-17",
+      "id": "RHSB-2026-018",
+      "nickname": "java4shell",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Remote Code Execution via memory corruption on x86-64 systems - OpenJDK",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-018"
+    },
+    {
+      "cves": [
+        "CVE-2026-119618"
+      ],
+      "date": "2026-11-11",
+      "id": "RHSB-2026-017",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Resolved",
+      "title": "Remote Code Execution - Apache HTTP Server",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-017"
+    },
+    {
+      "cves": [
+        "CVE-2026-99284",
+        "CVE-2026-99388"
+      ],
+      "date": "2026-11-07",
+      "id": "RHSB-2026-014",
+      "nickname": "",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Multiple kernel vulnerabilities",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-014"
+    },
+    {
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "date": "2026-10-22",
+      "id": "RHSB-2026-015",
+      "nickname": "node2shell",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Out-of-Bounds Write - Google Brotli Decoder",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-015"
+    },
+    {
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619",
+        "CVE-2026-115560"
+      ],
+      "date": "2026-10-21",
+      "id": "RHSB-2026-013",
+      "nickname": "php2shell",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Request handling memory corruption - php",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-013"
+    },
+    {
+      "cves": [
+        "CVE-2026-91403",
+        "CVE-2026-111943",
+        "CVE-2026-113812",
+        "CVE-2026-114406"
+      ],
+      "date": "2026-10-20",
+      "id": "RHSB-2026-012",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Certificate compromise - eMudhra",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-012"
+    },
+    {
+      "cves": [
+        "CVE-2026-98432"
+      ],
+      "date": "2026-10-15",
+      "id": "RHSB-2026-016",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Use-after-free - Linux kernel IPv4",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-016"
+    }
+  ],
+  "settings": {
+    "bulletins": true,
+    "container_images": true,
+    "days_bulletins": 90,
+    "days_fixed": 30,
+    "days_published": 30,
+    "image_severities": [
+      "Critical"
+    ],
+    "min_cvss_score": 8.0,
+    "severities": [
+      "critical",
+      "important"
+    ]
+  },
+  "support_phases": {
+    "2.4": "Maintenance Support",
+    "2.5": "Maintenance Support",
+    "2.6": "Maintenance Support",
+    "2.7": "Full Support"
+  },
+  "versions": [
+    "2.7",
+    "2.6",
+    "2.5",
+    "2.4"
+  ]
+}

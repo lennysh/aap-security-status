@@ -1,0 +1,1014 @@
+{
+  "advisories": [
+    {
+      "advisories": [
+        "RHSA-2026:103519"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-102268",
+          "cvss3": 9.1,
+          "public_date": "2026-09-28",
+          "severity": "Critical",
+          "summary": "pyjwt: Authentication bypass via improper public key validation"
+        }
+      ],
+      "release_date": "2026-11-25",
+      "severity_counts": [
+        {
+          "count": 1,
+          "severity": "Critical"
+        }
+      ]
+    },
+    {
+      "advisories": [
+        "RHSA-2026:100771"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-102273",
+          "cvss3": 7.4,
+          "public_date": "2026-09-28",
+          "severity": "Important",
+          "summary": "pyjwt: Token forgery via acceptance of public JWK containers as HMAC secrets"
+        }
+      ],
+      "release_date": "2026-11-20",
+      "severity_counts": [
+        {
+          "count": 1,
+          "severity": "Important"
+        }
+      ]
+    },
+    {
+      "advisories": [
+        "RHSA-2026:100743"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-102268",
+          "cvss3": 9.1,
+          "public_date": "2026-09-28",
+          "severity": "Critical",
+          "summary": "pyjwt: Authentication bypass via improper public key validation"
+        }
+      ],
+      "release_date": "2026-11-20",
+      "severity_counts": [
+        {
+          "count": 1,
+          "severity": "Critical"
+        }
+      ]
+    },
+    {
+      "advisories": [
+        "RHSA-2026:100714"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-84486",
+          "cvss3": 8.2,
+          "public_date": "2026-09-23",
+          "severity": "Important",
+          "summary": "automation-controller: unauthenticated debug scheduler-trigger endpoints (AllowAny, routed without DEBUG guard) allow advisory-lock starvation of job dispatch (DoS)"
+        }
+      ],
+      "release_date": "2026-11-19",
+      "severity_counts": [
+        {
+          "count": 1,
+          "severity": "Important"
+        }
+      ]
+    },
+    {
+      "advisories": [
+        "RHSA-2026:99007",
+        "RHSA-2026:99080"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-110858",
+          "cvss3": 8.1,
+          "public_date": "2026-10-14",
+          "severity": "Critical",
+          "summary": "GitPython: GitPython 3.1.30 before 3.2.0 Command Injection via Remote.pull() Refspec"
+        },
+        {
+          "cve": "CVE-2026-110856",
+          "cvss3": 7.5,
+          "public_date": "2026-10-14",
+          "severity": "Important",
+          "summary": "GitPython: Denial of Service via regular expression backtracking in date parsing"
+        },
+        {
+          "cve": "CVE-2026-110857",
+          "cvss3": 7.5,
+          "public_date": "2026-10-14",
+          "severity": "Important",
+          "summary": "GitPython: Arbitrary code execution via unsafe URL protocol handling"
+        },
+        {
+          "cve": "CVE-2026-110859",
+          "cvss3": 7.5,
+          "public_date": "2026-10-14",
+          "severity": "Important",
+          "summary": "GitPython: Arbitrary file read via argument injection in branch checkout"
+        }
+      ],
+      "release_date": "2026-11-11",
+      "severity_counts": [
+        {
+          "count": 1,
+          "severity": "Critical"
+        },
+        {
+          "count": 3,
+          "severity": "Important"
+        }
+      ]
+    },
+    {
+      "advisories": [
+        "RHEA-2026:94110",
+        "RHSA-2026:94100"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-111497",
+          "cvss3": 8.1,
+          "public_date": "2026-10-22",
+          "severity": "Important",
+          "summary": "brotli: Out-of-Bounds Write in Google Brotli Decoder"
+        }
+      ],
+      "release_date": "2026-11-02",
+      "severity_counts": [
+        {
+          "count": 1,
+          "severity": "Important"
+        }
+      ]
+    }
+  ],
+  "bulletins": [
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-132825"
+      ],
+      "date": "2026-11-19",
+      "id": "RHSB-2026-021",
+      "nickname": "ruby2shell",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "One-byte heap overflow - ruby",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-021"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-115560",
+        "CVE-2026-126714",
+        "CVE-2026-129182",
+        "CVE-2026-129289",
+        "CVE-2026-129474",
+        "CVE-2026-129481",
+        "CVE-2026-129496"
+      ],
+      "date": "2026-11-19",
+      "id": "RHSB-2026-020",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Resolved",
+      "title": "Multiple vulnerabilities - PHP",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-020"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-113425",
+        "CVE-2026-121810",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634"
+      ],
+      "date": "2026-11-18",
+      "id": "RHSB-2026-019",
+      "nickname": "NGINX2Root",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Heap overflow - nginx HTTP/2",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-019"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "date": "2026-11-17",
+      "id": "RHSB-2026-018",
+      "nickname": "java4shell",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Remote Code Execution via memory corruption on x86-64 systems - OpenJDK",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-018"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-119618"
+      ],
+      "date": "2026-11-11",
+      "id": "RHSB-2026-017",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Resolved",
+      "title": "Remote Code Execution - Apache HTTP Server",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-017"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-99284",
+        "CVE-2026-99388"
+      ],
+      "date": "2026-11-07",
+      "id": "RHSB-2026-014",
+      "nickname": "",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Multiple kernel vulnerabilities",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-014"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [
+          {
+            "cve": "CVE-2026-111497",
+            "fixes": [
+              {
+                "advisory": "RHSA-2026:94100",
+                "release_date": "2026-11-02"
+              },
+              {
+                "advisory": "RHEA-2026:94110",
+                "release_date": "2026-11-02"
+              }
+            ],
+            "open": [],
+            "status": "fixed"
+          }
+        ],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "date": "2026-10-22",
+      "id": "RHSB-2026-015",
+      "nickname": "node2shell",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Out-of-Bounds Write - Google Brotli Decoder",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-015"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619",
+        "CVE-2026-115560"
+      ],
+      "date": "2026-10-21",
+      "id": "RHSB-2026-013",
+      "nickname": "php2shell",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Request handling memory corruption - php",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-013"
+    },
+    {
+      "aap": {
+        "images": [
+          "controller"
+        ],
+        "images_checked": true,
+        "product": [],
+        "rhel_listed": true,
+        "unversioned_open": [
+          {
+            "package": "aoc-azure-aap-installer",
+            "state": "Affected"
+          }
+        ]
+      },
+      "cves": [
+        "CVE-2026-91403",
+        "CVE-2026-111943",
+        "CVE-2026-113812",
+        "CVE-2026-114406"
+      ],
+      "date": "2026-10-20",
+      "id": "RHSB-2026-012",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Certificate compromise - eMudhra",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-012"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-98432"
+      ],
+      "date": "2026-10-15",
+      "id": "RHSB-2026-016",
+      "nickname": "",
+      "severity": "Critical",
+      "status": "Ongoing",
+      "title": "Use-after-free - Linux kernel IPv4",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-016"
+    }
+  ],
+  "image_findings": [
+    {
+      "aap_tracked": false,
+      "bulletins": [
+        "RHSB-2026-012"
+      ],
+      "cve": "CVE-2026-111943",
+      "cvss3": 6.8,
+      "images": [
+        "controller"
+      ],
+      "packages": [
+        "git-lfs"
+      ],
+      "public_date": "2026-10-20",
+      "rhel_advisories": [
+        "RHSA-2026:105916"
+      ],
+      "severity": "Important",
+      "summary": "crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
+    }
+  ],
+  "images": [
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/ansible-python-base-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
+      },
+      "created": "2026-11-20",
+      "name": "ansible-python-base",
+      "repository": "ansible-automation-platform-25/ansible-python-base-rhel8",
+      "tag": "1.0.0"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/ansible-python-base-rhel9",
+      "counts": {
+        "Critical": 0,
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
+      },
+      "created": "2026-11-20",
+      "name": "ansible-python-base",
+      "repository": "ansible-automation-platform-25/ansible-python-base-rhel9",
+      "tag": "1.0.0"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/ansible-python-toolkit-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
+      },
+      "created": "2026-11-20",
+      "name": "ansible-python-toolkit",
+      "repository": "ansible-automation-platform-25/ansible-python-toolkit-rhel8",
+      "tag": "1.0.0"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/ansible-python-toolkit-rhel9",
+      "counts": {
+        "Critical": 0,
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
+      },
+      "created": "2026-11-20",
+      "name": "ansible-python-toolkit",
+      "repository": "ansible-automation-platform-25/ansible-python-toolkit-rhel9",
+      "tag": "1.0.0"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/controller-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 35,
+        "Low": 1,
+        "Moderate": 6
+      },
+      "created": "2026-12-01",
+      "name": "controller",
+      "repository": "ansible-automation-platform-25/controller-rhel8",
+      "tag": "4.6"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/de-minimal-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 19,
+        "Low": 1,
+        "Moderate": 10
+      },
+      "created": "2026-12-01",
+      "name": "de-minimal",
+      "repository": "ansible-automation-platform-25/de-minimal-rhel8",
+      "tag": "1.1"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/de-minimal-rhel9",
+      "counts": {
+        "Critical": 0,
+        "Important": 7,
+        "Low": 0,
+        "Moderate": 11
+      },
+      "created": "2026-12-01",
+      "name": "de-minimal",
+      "repository": "ansible-automation-platform-25/de-minimal-rhel9",
+      "tag": "1.1"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/de-supported-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 19,
+        "Low": 1,
+        "Moderate": 10
+      },
+      "created": "2026-12-01",
+      "name": "de-supported",
+      "repository": "ansible-automation-platform-25/de-supported-rhel8",
+      "tag": "1.1"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/de-supported-rhel9",
+      "counts": {
+        "Critical": 0,
+        "Important": 7,
+        "Low": 0,
+        "Moderate": 11
+      },
+      "created": "2026-12-01",
+      "name": "de-supported",
+      "repository": "ansible-automation-platform-25/de-supported-rhel9",
+      "tag": "1.1"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/eda-controller-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 25,
+        "Low": 4,
+        "Moderate": 30
+      },
+      "created": "2026-11-20",
+      "name": "eda-controller",
+      "repository": "ansible-automation-platform-25/eda-controller-rhel8",
+      "tag": "1.1.23"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/eda-controller-ui-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 19,
+        "Low": 1,
+        "Moderate": 15
+      },
+      "created": "2026-12-01",
+      "name": "eda-controller-ui",
+      "repository": "ansible-automation-platform-25/eda-controller-ui-rhel8",
+      "tag": "1.1.23"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/ee-minimal-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 19,
+        "Low": 4,
+        "Moderate": 25
+      },
+      "created": "2026-11-20",
+      "name": "ee-minimal",
+      "repository": "ansible-automation-platform-25/ee-minimal-rhel8",
+      "tag": "2.0"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/ee-minimal-rhel9",
+      "counts": {
+        "Critical": 0,
+        "Important": 29,
+        "Low": 4,
+        "Moderate": 52
+      },
+      "created": "2026-11-20",
+      "name": "ee-minimal",
+      "repository": "ansible-automation-platform-25/ee-minimal-rhel9",
+      "tag": "2.0"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/ee-supported-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
+      },
+      "created": "2026-11-25",
+      "name": "ee-supported",
+      "repository": "ansible-automation-platform-25/ee-supported-rhel8",
+      "tag": "2.0"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/ee-supported-rhel9",
+      "counts": {
+        "Critical": 0,
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
+      },
+      "created": "2026-11-20",
+      "name": "ee-supported",
+      "repository": "ansible-automation-platform-25/ee-supported-rhel9",
+      "tag": "2.0"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/gateway-proxy-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 17,
+        "Low": 3,
+        "Moderate": 19
+      },
+      "created": "2026-11-20",
+      "name": "gateway-proxy",
+      "repository": "ansible-automation-platform-25/gateway-proxy-rhel8",
+      "tag": "2.5"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/gateway-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 46,
+        "Low": 1,
+        "Moderate": 10
+      },
+      "created": "2026-12-01",
+      "name": "gateway",
+      "repository": "ansible-automation-platform-25/gateway-rhel8",
+      "tag": "2.5"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/hub-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 27,
+        "Low": 4,
+        "Moderate": 30
+      },
+      "created": "2026-11-20",
+      "name": "hub",
+      "repository": "ansible-automation-platform-25/hub-rhel8",
+      "tag": "4.10"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/hub-web-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 19,
+        "Low": 1,
+        "Moderate": 15
+      },
+      "created": "2026-12-01",
+      "name": "hub-web",
+      "repository": "ansible-automation-platform-25/hub-web-rhel8",
+      "tag": "4.10"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/lightspeed-chatbot-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 1,
+        "Low": 0,
+        "Moderate": 0
+      },
+      "created": "2026-03-31",
+      "name": "lightspeed-chatbot",
+      "repository": "ansible-automation-platform-25/lightspeed-chatbot-rhel8",
+      "tag": "2.5.260325"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/lightspeed-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 15,
+        "Low": 0,
+        "Moderate": 7
+      },
+      "created": "2026-12-01",
+      "name": "lightspeed",
+      "repository": "ansible-automation-platform-25/lightspeed-rhel8",
+      "tag": "2.5"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/platform-resource-runner-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
+      },
+      "created": "2026-11-20",
+      "name": "platform-resource-runner",
+      "repository": "ansible-automation-platform-25/platform-resource-runner-rhel8",
+      "tag": "2.5"
+    },
+    {
+      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-25/receptor-rhel8",
+      "counts": {
+        "Critical": 0,
+        "Important": 22,
+        "Low": 3,
+        "Moderate": 27
+      },
+      "created": "2026-11-20",
+      "name": "receptor",
+      "repository": "ansible-automation-platform-25/receptor-rhel8",
+      "tag": "1.6"
+    }
+  ],
+  "open_issues": [
+    {
+      "cve": "CVE-2026-139996",
+      "cvss3": 8.2,
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "react-router: Application disruption via prototype pollution during data deserialization",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-105929",
+      "cvss3": 8.1,
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "de-minimal",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "hub",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-11-17",
+      "severity": "Important",
+      "summary": "ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-137199",
+      "cvss3": 8.1,
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140097",
+      "cvss3": 8.1,
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "Vite: Remote code execution using `__vite-browser-external` virtual module",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-121520",
+      "cvss3": 7.9,
+      "open": [
+        {
+          "package": "aap-must-gather",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-11-03",
+      "severity": "Important",
+      "summary": "BuildKit: Privilege escalation via unauthorized extended file attribute modification",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-119192",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-11-17",
+      "severity": "Important",
+      "summary": "node-forge: Cryptographic signature forgery via non-canonical digest encoding",
+      "unversioned_open": [
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-123817",
+      "cvss3": 7.5,
+      "open": [
+        {
+          "package": "controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-11-09",
+      "severity": "Important",
+      "summary": "aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-aiohttp",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-aiohttp",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-aiohttp",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-aiohttp",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-133245",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-11-19",
+      "severity": "Important",
+      "summary": "parse5: Denial of Service via malformed Unicode surrogate input",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-134813",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-11-22",
+      "severity": "Important",
+      "summary": "websocket-driver: Denial of Service via decompression bomb",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-125336",
+      "cvss3": 7.4,
+      "open": [],
+      "public_date": "2026-11-10",
+      "severity": "Important",
+      "summary": "node-forge: Certificate validation bypass via unenforced X.509 name constraints",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-130644",
+      "cvss3": 8.1,
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "de-minimal",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "hub",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-11-17",
+      "severity": "Moderate",
+      "summary": "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path",
+      "unversioned_open": []
+    }
+  ],
+  "support_phase": "Maintenance Support",
+  "version": "2.5"
+}

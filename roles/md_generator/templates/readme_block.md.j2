@@ -1,0 +1,23 @@
+{% import '_macros.j2' as m with context %}
+{% set s = md_generator_index.settings %}
+| Version (click for details) | Support phase | Bulletins affecting it ({{ s.days_bulletins }} days) | Fixes released ({{ s.days_fixed }} days) | New CVEs without a fix ({{ s.days_published }} days) | Critical CVEs in current images |
+| :-- | :-- | --: | --: | --: | --: |
+{% for v in md_generator_versions %}
+{% set affecting = v.bulletins | selectattr('aap.images') | list + (v.bulletins | rejectattr('aap.images') | selectattr('aap.product') | list) %}
+| [AAP {{ v.version }}](./versions/{{ v.version }}/README.md) | {{ v.support_phase }} | {{ affecting | length if s.bulletins else 'n/a' }} | {{ v.advisories | length }} | {{ v.open_issues | length }} | {{ (v.image_findings | selectattr('severity', 'equalto', 'Critical') | list | length) if s.container_images else 'n/a' }} |
+{% endfor %}
+{% if s.bulletins and md_generator_index.bulletins %}
+
+### Recent security bulletins
+
+Whether each bulletin affects the latest AAP images or AAP packages, per version. Bulletins usually list only RHEL for packages that AAP images inherit from RHEL.
+
+| Bulletin | Severity | Published |{% for v in md_generator_versions %} AAP {{ v.version }} |{% endfor %}
+
+| :-- | :-- | :-- |{% for v in md_generator_versions %} :-- |{% endfor %}
+
+{% for b in md_generator_index.bulletins %}
+| [{{ b.id }}]({{ b.url }}) {{ m.md(b.title) }}{% if b.nickname %} ("{{ b.nickname }}"){% endif %} | {{ b.severity }} | {{ b.date }} |{% for v in md_generator_versions %}{% set vb = v.bulletins | selectattr('id', 'equalto', b.id) | first %} {% if vb.aap.images %}⚠️ {{ vb.aap.images | length }} image{{ 's' if vb.aap.images | length != 1 }}{% elif vb.aap.product %}⚠️ AAP packages{% else %}No{% endif %} |{% endfor %}
+
+{% endfor %}
+{% endif %}

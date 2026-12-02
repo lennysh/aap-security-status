@@ -1,0 +1,13 @@
+---
+# Regenerate versions/<version>/README.md and the version table in README.md
+# from versions/index.json and versions/<version>/data.json.
+
+- name: Generate Markdown for AAP security status
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  vars_files:
+    - config.yml
+
+  roles:
+    - role: md_generator
