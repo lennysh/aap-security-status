@@ -89,6 +89,7 @@ Everything is in [`config.yml`](config.yml): versions (discovered from the life 
 
 * [AAP Containerized Setup Bundle Version Matrix](https://github.com/lennysh/aap-containerized-setup-bundle-version-matrix): package and image versions inside each containerized setup bundle
 * [AAP Operator Images Version Matrix](https://github.com/lennysh/aap-operator-images-version-matrix): images shipped by each AAP operator release
+* [Red Hat CVE Checker](https://github.com/vdanen/rh-cve-checker): have vulnerability scanner results? It checks them against Red Hat's VEX data to find false positives and severity or CVSS mismatches. This repository shows what Red Hat reports for each AAP version; the checker validates what your scanner found.
 
 ## 📄 License
 
