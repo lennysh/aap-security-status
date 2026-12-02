@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Full Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 2, 2026 at 20:06 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 2, 2026 at 20:55 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -93,24 +93,24 @@ The latest `amd64` image in each `ansible-automation-platform-27/*` repository, 
 
 | Image | Tag | Built | Critical | Important | Moderate | Low |
 | :-- | :-- | :-- | --: | --: | --: | --: |
-| [controller](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/controller-rhel9) | `4.8.14` | 2026-11-20 | 3 | 56 | 32 | 1 |
-| [de-minimal](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/de-minimal-rhel9) | `1.3.2` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [de-supported](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/de-supported-rhel9) | `1.3.2` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [eda-controller](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/eda-controller-rhel9) | `1.3.15` | 2026-11-20 | 0 | 31 | 46 | 2 |
-| [eda-controller-ui](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/eda-controller-ui-rhel9) | `1.3.15` | 2026-11-20 | 3 | 26 | 30 | 0 |
-| [ee-control-plane](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/ee-control-plane-rhel9) | `2.20` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [ee-supported](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/ee-supported-rhel9) | `1.0.0-1794557042` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [gateway-proxy](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/gateway-proxy-rhel9) | `2.7.0` | 2026-11-20 | 0 | 26 | 49 | 3 |
-| [gateway](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/gateway-rhel9) | `2.7.20261116` | 2026-11-20 | 3 | 57 | 32 | 0 |
-| [hub](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/hub-rhel9) | `4.12.12` | 2026-11-20 | 0 | 34 | 46 | 2 |
-| [hub-web](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/hub-web-rhel9) | `4.12.12` | 2026-11-20 | 3 | 26 | 30 | 0 |
-| [lightspeed-chatbot](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9) | `2.7.20261019` | 2026-11-20 | 0 | 23 | 29 | 0 |
-| [lightspeed](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/lightspeed-rhel9) | `2.7.20261116` | 2026-11-20 | 3 | 29 | 42 | 1 |
-| [mcp-server](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/mcp-server-rhel9) | `2.7.20260603.2` | 2026-11-20 | 3 | 41 | 52 | 3 |
-| [mcp-tools](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/mcp-tools-rhel9) | `2.7.20261111` | 2026-11-20 | 0 | 27 | 51 | 2 |
-| [metrics-service](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/metrics-service-rhel9) | `2.7.20261116` | 2026-11-20 | 3 | 57 | 33 | 1 |
-| [platform-resource-runner](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/platform-resource-runner-rhel9) | `1.0.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [receptor](https://catalog.redhat.com/software/containers/ansible-automation-platform-27/receptor-rhel9) | `v1.6.9` | 2026-11-20 | 0 | 33 | 56 | 3 |
+| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/controller-rhel9/69fb1e31d5ea7ba39df68f2e) | `4.8.14` | 2026-11-20 | 3 | 56 | 32 | 1 |
+| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/de-minimal-rhel9/69fb1e4014ce65b274ed40df) | `1.3.2` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/de-supported-rhel9/69fb1e40334895d2d9c40cf2) | `1.3.2` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-rhel9/69fb1e38334895d2d9c40caf) | `1.3.15` | 2026-11-20 | 0 | 31 | 46 | 2 |
+| [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-ui-rhel9/69fb1e3999e6736b44831255) | `1.3.15` | 2026-11-20 | 3 | 26 | 30 | 0 |
+| [ee-control-plane](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/ee-control-plane-rhel9/6a9a4ef17c1750c52ff90c27) | `2.20` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/ee-supported-rhel9/69fb1e41580272b336c0edd1) | `1.0.0-1794557042` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [gateway-proxy](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-proxy-rhel9/69fb1e3a621dc5685caf9da7) | `2.7.0` | 2026-11-20 | 0 | 26 | 49 | 3 |
+| [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-rhel9/69fb1e39e4a1403f6ffd0731) | `2.7.20261116` | 2026-11-20 | 3 | 57 | 32 | 0 |
+| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-rhel9/69fb1e3ab676d09c25c65df6) | `4.12.12` | 2026-11-20 | 0 | 34 | 46 | 2 |
+| [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-web-rhel9/69fb1e3b99e6736b44831264) | `4.12.12` | 2026-11-20 | 3 | 26 | 30 | 0 |
+| [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9/69fb1e27c63023ff07ea7b99) | `2.7.20261019` | 2026-11-20 | 0 | 23 | 29 | 0 |
+| [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-rhel9/69fb1e2823f7b641fc14c49b) | `2.7.20261116` | 2026-11-20 | 3 | 29 | 42 | 1 |
+| [mcp-server](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03) | `2.7.20260603.2` | 2026-11-20 | 3 | 41 | 52 | 3 |
+| [mcp-tools](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-tools-rhel9/69fb1e2ad48b234d2b68757b) | `2.7.20261111` | 2026-11-20 | 0 | 27 | 51 | 2 |
+| [metrics-service](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/metrics-service-rhel9/69fb1e3f99e6736b44831289) | `2.7.20261116` | 2026-11-20 | 3 | 57 | 33 | 1 |
+| [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/platform-resource-runner-rhel9/69fb1e42c63023ff07ea7c36) | `1.0.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/receptor-rhel9/69fb1e4245f6af701dad87f0) | `v1.6.9` | 2026-11-20 | 0 | 33 | 56 | 3 |
 
 ## CVEs fixed by advisory
 

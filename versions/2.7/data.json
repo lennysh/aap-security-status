@@ -699,7 +699,7 @@
   ],
   "images": [
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/controller-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/controller-rhel9/69fb1e31d5ea7ba39df68f2e",
       "counts": {
         "Critical": 3,
         "Important": 56,
@@ -712,7 +712,7 @@
       "tag": "4.8.14"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/de-minimal-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/de-minimal-rhel9/69fb1e4014ce65b274ed40df",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -725,7 +725,7 @@
       "tag": "1.3.2"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/de-supported-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/de-supported-rhel9/69fb1e40334895d2d9c40cf2",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -738,7 +738,7 @@
       "tag": "1.3.2"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/eda-controller-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-rhel9/69fb1e38334895d2d9c40caf",
       "counts": {
         "Critical": 0,
         "Important": 31,
@@ -751,7 +751,7 @@
       "tag": "1.3.15"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/eda-controller-ui-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-ui-rhel9/69fb1e3999e6736b44831255",
       "counts": {
         "Critical": 3,
         "Important": 26,
@@ -764,7 +764,7 @@
       "tag": "1.3.15"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/ee-control-plane-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/ee-control-plane-rhel9/6a9a4ef17c1750c52ff90c27",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -777,7 +777,7 @@
       "tag": "2.20"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/ee-supported-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/ee-supported-rhel9/69fb1e41580272b336c0edd1",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -790,7 +790,7 @@
       "tag": "1.0.0-1794557042"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/gateway-proxy-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-proxy-rhel9/69fb1e3a621dc5685caf9da7",
       "counts": {
         "Critical": 0,
         "Important": 26,
@@ -803,7 +803,7 @@
       "tag": "2.7.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/gateway-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-rhel9/69fb1e39e4a1403f6ffd0731",
       "counts": {
         "Critical": 3,
         "Important": 57,
@@ -816,7 +816,7 @@
       "tag": "2.7.20261116"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/hub-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-rhel9/69fb1e3ab676d09c25c65df6",
       "counts": {
         "Critical": 0,
         "Important": 34,
@@ -829,7 +829,7 @@
       "tag": "4.12.12"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/hub-web-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-web-rhel9/69fb1e3b99e6736b44831264",
       "counts": {
         "Critical": 3,
         "Important": 26,
@@ -842,7 +842,7 @@
       "tag": "4.12.12"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9/69fb1e27c63023ff07ea7b99",
       "counts": {
         "Critical": 0,
         "Important": 23,
@@ -855,7 +855,7 @@
       "tag": "2.7.20261019"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/lightspeed-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-rhel9/69fb1e2823f7b641fc14c49b",
       "counts": {
         "Critical": 3,
         "Important": 29,
@@ -868,7 +868,7 @@
       "tag": "2.7.20261116"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/mcp-server-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03",
       "counts": {
         "Critical": 3,
         "Important": 41,
@@ -881,7 +881,7 @@
       "tag": "2.7.20260603.2"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/mcp-tools-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-tools-rhel9/69fb1e2ad48b234d2b68757b",
       "counts": {
         "Critical": 0,
         "Important": 27,
@@ -894,7 +894,7 @@
       "tag": "2.7.20261111"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/metrics-service-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/metrics-service-rhel9/69fb1e3f99e6736b44831289",
       "counts": {
         "Critical": 3,
         "Important": 57,
@@ -907,7 +907,7 @@
       "tag": "2.7.20261116"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/platform-resource-runner-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/platform-resource-runner-rhel9/69fb1e42c63023ff07ea7c36",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -920,7 +920,7 @@
       "tag": "1.0.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-27/receptor-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/receptor-rhel9/69fb1e4245f6af701dad87f0",
       "counts": {
         "Critical": 0,
         "Important": 33,
@@ -933,7 +933,7 @@
       "tag": "v1.6.9"
     }
   ],
-  "last_updated": "2026-12-02T20:06:30Z",
+  "last_updated": "2026-12-02T20:55:29Z",
   "open_issues": [
     {
       "cve": "CVE-2026-122299",

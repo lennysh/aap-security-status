@@ -296,7 +296,7 @@
   ],
   "images": [
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ansible-python-base-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-base-rhel8/63a32f65d571d0d2599b900b",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -309,7 +309,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ansible-python-base-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-base-rhel9/643d4ab0a15514f577fb619e",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -322,7 +322,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel8/63a32fff183540f5962ad154",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -335,7 +335,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel9/643d4b213e3e07dce55f772e",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -348,7 +348,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/controller-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc",
       "counts": {
         "Critical": 0,
         "Important": 52,
@@ -361,7 +361,7 @@
       "tag": "4.5"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/de-minimal-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel8/644962e15e9f6e7c2502143c",
       "counts": {
         "Critical": 0,
         "Important": 19,
@@ -374,7 +374,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/de-minimal-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel9/6449633cfb26ed69bfc5d755",
       "counts": {
         "Critical": 0,
         "Important": 8,
@@ -387,7 +387,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/de-supported-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-supported-rhel8/644963e6a123f7fc40a1ba17",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -400,7 +400,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/de-supported-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-supported-rhel9/6449642e3993031ccdf4cf19",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -413,7 +413,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/eda-controller-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-rhel8/642357ed8ba3444eae19510b",
       "counts": {
         "Critical": 0,
         "Important": 18,
@@ -426,7 +426,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044",
       "counts": {
         "Critical": 0,
         "Important": 19,
@@ -439,7 +439,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-29-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-29-rhel8/63a3322ccdc6fa07ca9d7527",
       "counts": {
         "Critical": 0,
         "Important": 2,
@@ -452,7 +452,7 @@
       "tag": "1.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-minimal-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel8/63a3338544b6f291781716c7",
       "counts": {
         "Critical": 0,
         "Important": 19,
@@ -465,7 +465,7 @@
       "tag": "2.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-minimal-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel9/643d4c13fae71880450b6108",
       "counts": {
         "Critical": 0,
         "Important": 31,
@@ -478,7 +478,7 @@
       "tag": "2.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-supported-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel8/63a333ce183540f5962ae01d",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -491,7 +491,7 @@
       "tag": "2.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-supported-rhel9",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel9/643d4c7255839fe0f27b0f30",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -504,7 +504,7 @@
       "tag": "2.0"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/hub-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580",
       "counts": {
         "Critical": 0,
         "Important": 26,
@@ -517,7 +517,7 @@
       "tag": "4.9"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/hub-web-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-web-rhel8/63a334fccdc6fa07ca9d84b5",
       "counts": {
         "Critical": 0,
         "Important": 19,
@@ -530,7 +530,7 @@
       "tag": "4.9"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/lightspeed-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/lightspeed-rhel8/665f3b2bc83b18e56fdc4725",
       "counts": {
         "Critical": 0,
         "Important": 15,
@@ -543,7 +543,7 @@
       "tag": "2.4"
     },
     {
-      "catalog_url": "https://catalog.redhat.com/software/containers/ansible-automation-platform-24/platform-resource-runner-rhel8",
+      "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/platform-resource-runner-rhel8/63a335bbfb809304c35e2a8d",
       "counts": {
         "Critical": 0,
         "Important": 0,
@@ -556,7 +556,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-02T20:06:30Z",
+  "last_updated": "2026-12-02T20:55:29Z",
   "open_issues": [
     {
       "cve": "CVE-2026-139996",

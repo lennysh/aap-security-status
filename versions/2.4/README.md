@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 2, 2026 at 20:06 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 2, 2026 at 20:55 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -83,26 +83,26 @@ The latest `amd64` image in each `ansible-automation-platform-24/*` repository, 
 
 | Image | Tag | Built | Critical | Important | Moderate | Low |
 | :-- | :-- | :-- | --: | --: | --: | --: |
-| [ansible-python-base](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ansible-python-base-rhel8) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [ansible-python-base](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ansible-python-base-rhel9) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [ansible-python-toolkit](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel8) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [ansible-python-toolkit](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel9) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [controller](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/controller-rhel8) | `4.5` | 2026-12-01 | 0 | 52 | 10 | 1 |
-| [de-minimal](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/de-minimal-rhel8) | `1.0` | 2026-12-01 | 0 | 19 | 10 | 1 |
-| [de-minimal](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/de-minimal-rhel9) | `1.0` | 2026-12-01 | 0 | 8 | 14 | 1 |
-| [de-supported](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/de-supported-rhel8) | `1.0` | 2026-12-01 | 0 | 0 | 0 | 0 |
-| [de-supported](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/de-supported-rhel9) | `1.0` | 2026-12-01 | 0 | 0 | 0 | 0 |
-| [eda-controller](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/eda-controller-rhel8) | `1.0` | 2026-12-01 | 0 | 18 | 9 | 1 |
-| [eda-controller-ui](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8) | `1.0` | 2026-12-01 | 0 | 19 | 15 | 1 |
-| [ee-29](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-29-rhel8) | `1.0` | 2025-08-20 | 0 | 2 | 4 | 0 |
-| [ee-minimal](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-minimal-rhel8) | `2.0` | 2026-11-20 | 0 | 19 | 25 | 4 |
-| [ee-minimal](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-minimal-rhel9) | `2.0` | 2026-11-20 | 0 | 31 | 59 | 4 |
-| [ee-supported](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-supported-rhel8) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [ee-supported](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/ee-supported-rhel9) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [hub](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/hub-rhel8) | `4.9` | 2026-11-20 | 0 | 26 | 30 | 4 |
-| [hub-web](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/hub-web-rhel8) | `4.9` | 2026-12-01 | 0 | 19 | 15 | 1 |
-| [lightspeed](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/lightspeed-rhel8) | `2.4` | 2026-12-01 | 0 | 15 | 9 | 1 |
-| [platform-resource-runner](https://catalog.redhat.com/software/containers/ansible-automation-platform-24/platform-resource-runner-rhel8) | `2.4` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-base-rhel8/63a32f65d571d0d2599b900b) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-base-rhel9/643d4ab0a15514f577fb619e) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel8/63a32fff183540f5962ad154) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel9/643d4b213e3e07dce55f772e) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc) | `4.5` | 2026-12-01 | 0 | 52 | 10 | 1 |
+| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel8/644962e15e9f6e7c2502143c) | `1.0` | 2026-12-01 | 0 | 19 | 10 | 1 |
+| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel9/6449633cfb26ed69bfc5d755) | `1.0` | 2026-12-01 | 0 | 8 | 14 | 1 |
+| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-supported-rhel8/644963e6a123f7fc40a1ba17) | `1.0` | 2026-12-01 | 0 | 0 | 0 | 0 |
+| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-supported-rhel9/6449642e3993031ccdf4cf19) | `1.0` | 2026-12-01 | 0 | 0 | 0 | 0 |
+| [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-rhel8/642357ed8ba3444eae19510b) | `1.0` | 2026-12-01 | 0 | 18 | 9 | 1 |
+| [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044) | `1.0` | 2026-12-01 | 0 | 19 | 15 | 1 |
+| [ee-29](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-29-rhel8/63a3322ccdc6fa07ca9d7527) | `1.0` | 2025-08-20 | 0 | 2 | 4 | 0 |
+| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel8/63a3338544b6f291781716c7) | `2.0` | 2026-11-20 | 0 | 19 | 25 | 4 |
+| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel9/643d4c13fae71880450b6108) | `2.0` | 2026-11-20 | 0 | 31 | 59 | 4 |
+| [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel8/63a333ce183540f5962ae01d) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel9/643d4c7255839fe0f27b0f30) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
+| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580) | `4.9` | 2026-11-20 | 0 | 26 | 30 | 4 |
+| [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-web-rhel8/63a334fccdc6fa07ca9d84b5) | `4.9` | 2026-12-01 | 0 | 19 | 15 | 1 |
+| [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/lightspeed-rhel8/665f3b2bc83b18e56fdc4725) | `2.4` | 2026-12-01 | 0 | 15 | 9 | 1 |
+| [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/platform-resource-runner-rhel8/63a335bbfb809304c35e2a8d) | `2.4` | 2026-11-20 | 0 | 0 | 0 | 0 |
 
 ## CVEs fixed by advisory
 

@@ -513,14 +513,19 @@ def run_module():
             explicit = p["images"].get(version)
             ns = "ansible-automation-platform-%s" % version.replace(".", "")
             if explicit:
-                return ["%s/%s" % (ns, r) if "/" not in r else r for r in explicit]
+                out = {}
+                for r in explicit:
+                    repo = "%s/%s" % (ns, r) if "/" not in r else r
+                    rec = fetch.get("%s/repositories/registry/%s/repository/%s" % (CATALOG, p["image_registry"], quote(repo, safe="/")))
+                    out[repo] = rec.get("_id", "")
+                return out
             repos = catalog_all(fetch, "/repositories", {"filter": "namespace==%s" % ns,
-                                                         "include": "data.repository,data.registry,total"}, page_size=200)
-            return sorted(r["repository"] for r in repos if r.get("registry") == p["image_registry"]
-                          and not any(x in r["repository"] for x in p["image_exclude_patterns"]))
+                                                         "include": "data._id,data.repository,data.registry,total"}, page_size=200)
+            return dict((r["repository"], r.get("_id", "")) for r in repos if r.get("registry") == p["image_registry"]
+                        and not any(x in r["repository"] for x in p["image_exclude_patterns"]))
         try:
             repo_lists = dict(zip(versions, pool.map(repos_for, versions)))
-            jobs = [(v, repo) for v in versions for repo in repo_lists[v]]
+            jobs = [(v, repo) for v in versions for repo in sorted(repo_lists[v])]
 
             def safe_latest(job):
                 try:
@@ -530,6 +535,7 @@ def run_module():
                     return None
             for (v, repo), info in zip(jobs, pool.map(safe_latest, jobs)):
                 if info:
+                    info["repository_id"] = repo_lists[v].get(repo, "")
                     images_by_version.setdefault(v, {})[repo] = info
         except Exception as e:
             warnings.append("Container Catalog unavailable: %s" % e)
@@ -602,7 +608,9 @@ def run_module():
                     f["rhel_advisories"].update(e["advisories"])
             images.append({
                 "repository": repo, "name": short_image(repo), "tag": info["tag"], "created": info["created"],
-                "catalog_url": "https://catalog.redhat.com/software/containers/%s" % repo,
+                "catalog_url": ("https://catalog.redhat.com/en/software/containers/%s/%s" % (repo, info["repository_id"])
+                                if info.get("repository_id") else
+                                "https://catalog.redhat.com/en/search?searchType=containers&q=%s" % quote(repo.split("/")[-1])),
                 "counts": dict((s, counts.get(s, 0)) for s in ("Critical", "Important", "Moderate", "Low")),
             })
         image_findings = []
