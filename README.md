@@ -52,15 +52,22 @@ Whether each bulletin affects the latest AAP images or AAP packages, per version
 
 Red Hat's CVE pages and Security Bulletins list the product that owns each affected package. When a CVE is in a RHEL package (for example nginx), RHEL is listed, and AAP is usually not, even though AAP container images include that package. The [Red Hat Container Catalog](https://catalog.redhat.com/) checks every published image against RHEL advisories, so this repository uses it to show which current AAP images still contain affected packages. Those CVEs are fixed when AAP publishes rebuilt images.
 
+## 📚 Data sources
+
+Everything comes from public Red Hat sources. No login, subscription, or API key is used.
+
+| Source | Used for | How it's read | Limitations |
+| :-- | :-- | :-- | :-- |
+| [Red Hat Product Life Cycle API](https://access.redhat.com/product-life-cycles/api/v1/products?name=Red%20Hat%20Ansible%20Automation%20Platform) | Which AAP versions are tracked, and each one's support phase | Every version not listed as End of life, from 2.4 up (configurable) | None known |
+| [Red Hat Security Data API](https://access.redhat.com/hydra/rest/securitydata/cve.json) ([about](https://access.redhat.com/security/data)) | Fixes released (grouped by advisory) and new CVEs without a fix | CVE lists filtered on the server to the AAP product, by severity and CVSS, with pagination; then each CVE's detail record (fixed releases and package states) | Lists only CVEs Red Hat files under AAP. CVEs in RHEL packages inside AAP images are filed under RHEL (see the Container Catalog row). Unfixed RPM packages are listed for "AAP 2" with no minor version |
+| [Red Hat Security Bulletins](https://access.redhat.com/security/vulnerabilities) | High-profile named vulnerabilities, and whether each affects each AAP version | The bulletin index page (ID, title, CVEs, severity, status, date), cross-checked against the other two sources | No API or feed, so the HTML page is parsed. If its layout changes, the run logs a warning and the bulletin sections are left out until it's fixed |
+| [Red Hat Container Catalog API](https://catalog.redhat.com/api/containers/v1) | CVEs in the latest AAP images, including ones inherited from RHEL packages, plus the current image list | Repositories discovered per version (`ansible-automation-platform-NN/*`, skipping operators and developer tools), then the latest `amd64` image tagged `latest` and the CVEs the catalog reports for it | Covers the **latest** image only, not older tags a customer may still run. Images built into a setup bundle may differ; see the [bundle version matrix](https://github.com/lennysh/aap-containerized-setup-bundle-version-matrix) |
+
+Red Hat's CVE pages and advisories remain the official record. If this repository disagrees with them, they're right.
+
 ## ⚙️ How It Works
 
-1. **Collect** (`security_status.yml`): the `aap_security_status` module reads
-   * the [Red Hat product life cycle API](https://access.redhat.com/product-life-cycles/api/v1/products?name=Red%20Hat%20Ansible%20Automation%20Platform) for the supported versions,
-   * the [Security Data API](https://access.redhat.com/hydra/rest/securitydata/cve.json) for AAP CVEs (product-filtered, by severity and CVSS, with pagination),
-   * the [Security Bulletins](https://access.redhat.com/security/vulnerabilities) index, and
-   * the [Container Catalog API](https://catalog.redhat.com/api/containers/v1) for the latest image in each `ansible-automation-platform-NN/*` repository and its CVEs,
-
-   and writes `versions/<version>/data.json` and `versions/index.json`. The files contain no timestamps, so they only change when the status changes.
+1. **Collect** (`security_status.yml`): the `aap_security_status` module reads the [data sources](#-data-sources) above and writes `versions/<version>/data.json` and `versions/index.json`. API responses are cached for a few hours. Each file's only timestamp is `last_updated`, which changes only when the rest of the file changes, so the files (and the workflow's commits) only change when the status changes.
 2. **Markdown** (`md_generator.yml`): renders `versions/<version>/README.md` and the table above.
 
 Do **not** edit the generated files. Run the playbooks instead.
