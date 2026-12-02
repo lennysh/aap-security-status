@@ -19,7 +19,9 @@ Whether each bulletin affects the latest AAP images or AAP packages, per version
 | :-- | :-- | :-- |{% for v in md_generator_versions %} :-- |{% endfor %}
 
 {% for b in md_generator_index.bulletins %}
-| [{{ b.id }}]({{ b.url }}) {{ m.md(b.title) }}{% if b.nickname %} ("{{ b.nickname }}"){% endif %} | {{ b.severity }} | {{ b.date }} |{% for v in md_generator_versions %}{% set vb = v.bulletins | selectattr('id', 'equalto', b.id) | first %} {% if vb.aap.images %}⚠️ {{ vb.aap.images | length }} image{{ 's' if vb.aap.images | length != 1 }}{% elif vb.aap.product %}⚠️ AAP packages{% else %}No{% endif %} |{% endfor %}
+| [{{ b.id }}]({{ b.url }}) {{ m.md(b.title) }}{% if b.nickname %} ("{{ b.nickname }}"){% endif %} | {{ b.severity }} | {{ b.date }} |{% for v in md_generator_versions %}{% set vb = v.bulletins | selectattr('id', 'equalto', b.id) | first %} {% set open = vb.aap.product | selectattr('open') | list %}{% if vb.aap.images %}⚠️ {{ vb.aap.images | length }} image{{ 's' if vb.aap.images | length != 1 }}{% elif open %}⚠️ Open in AAP packages{% elif vb.aap.product %}✅ Fixed in AAP packages{% else %}Not found{% endif %} |{% endfor %}
 
 {% endfor %}
+
+⚠️ *N images*: the latest AAP images for that version still contain affected packages. ⚠️ *Open* / ✅ *Fixed in AAP packages*: Red Hat lists AAP packages for the bulletin's CVEs. *Not found*: neither applies. That is not a Red Hat "Not affected" assessment, and RHEL hosts may still need the RHEL update.
 {% endif %}

@@ -48,7 +48,7 @@ _No bulletins in the last {{ s.days_bulletins }} days list AAP {{ v.version }} p
 {% endfor %}
 {% if other_bulletins %}
 
-<details><summary>{{ other_bulletins | length }} other bulletin{{ 's' if other_bulletins | length != 1 }} with no AAP {{ v.version }} packages or images affected</summary>
+<details><summary>{{ other_bulletins | length }} other bulletin{{ 's' if other_bulletins | length != 1 }} where no AAP {{ v.version }} packages or latest images were found affected</summary>
 
 | Bulletin | Severity | Published | Title | RHEL affected |
 | :-- | :-- | :-- | :-- | :-- |

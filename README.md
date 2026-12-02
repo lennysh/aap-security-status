@@ -33,16 +33,18 @@ Whether each bulletin affects the latest AAP images or AAP packages, per version
 
 | Bulletin | Severity | Published | AAP 2.7 | AAP 2.6 | AAP 2.5 | AAP 2.4 |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| [RHSB-2026-021](https://access.redhat.com/security/vulnerabilities/RHSB-2026-021) One-byte heap overflow - ruby ("ruby2shell") | Critical | 2026-11-19 | No | No | No | No |
-| [RHSB-2026-020](https://access.redhat.com/security/vulnerabilities/RHSB-2026-020) Multiple vulnerabilities - PHP | Critical | 2026-11-19 | No | No | No | No |
-| [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) Heap overflow - nginx HTTP/2 ("NGINX2Root") | Critical | 2026-11-18 | ⚠️ 7 images | ⚠️ 6 images | No | No |
-| [RHSB-2026-018](https://access.redhat.com/security/vulnerabilities/RHSB-2026-018) Remote Code Execution via memory corruption on x86-64 systems - OpenJDK ("java4shell") | Critical | 2026-11-17 | No | No | No | No |
-| [RHSB-2026-017](https://access.redhat.com/security/vulnerabilities/RHSB-2026-017) Remote Code Execution - Apache HTTP Server | Critical | 2026-11-11 | No | No | No | No |
-| [RHSB-2026-014](https://access.redhat.com/security/vulnerabilities/RHSB-2026-014) Multiple kernel vulnerabilities | Important | 2026-11-07 | No | No | No | No |
-| [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) Out-of-Bounds Write - Google Brotli Decoder ("node2shell") | Important | 2026-10-22 | ⚠️ AAP packages | ⚠️ AAP packages | ⚠️ AAP packages | ⚠️ AAP packages |
-| [RHSB-2026-013](https://access.redhat.com/security/vulnerabilities/RHSB-2026-013) Request handling memory corruption - php ("php2shell") | Important | 2026-10-21 | No | No | No | No |
+| [RHSB-2026-021](https://access.redhat.com/security/vulnerabilities/RHSB-2026-021) One-byte heap overflow - ruby ("ruby2shell") | Critical | 2026-11-19 | Not found | Not found | Not found | Not found |
+| [RHSB-2026-020](https://access.redhat.com/security/vulnerabilities/RHSB-2026-020) Multiple vulnerabilities - PHP | Critical | 2026-11-19 | Not found | Not found | Not found | Not found |
+| [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) Heap overflow - nginx HTTP/2 ("NGINX2Root") | Critical | 2026-11-18 | ⚠️ 7 images | ⚠️ 6 images | Not found | Not found |
+| [RHSB-2026-018](https://access.redhat.com/security/vulnerabilities/RHSB-2026-018) Remote Code Execution via memory corruption on x86-64 systems - OpenJDK ("java4shell") | Critical | 2026-11-17 | Not found | Not found | Not found | Not found |
+| [RHSB-2026-017](https://access.redhat.com/security/vulnerabilities/RHSB-2026-017) Remote Code Execution - Apache HTTP Server | Critical | 2026-11-11 | Not found | Not found | Not found | Not found |
+| [RHSB-2026-014](https://access.redhat.com/security/vulnerabilities/RHSB-2026-014) Multiple kernel vulnerabilities | Important | 2026-11-07 | Not found | Not found | Not found | Not found |
+| [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) Out-of-Bounds Write - Google Brotli Decoder ("node2shell") | Important | 2026-10-22 | ✅ Fixed in AAP packages | ✅ Fixed in AAP packages | ✅ Fixed in AAP packages | ✅ Fixed in AAP packages |
+| [RHSB-2026-013](https://access.redhat.com/security/vulnerabilities/RHSB-2026-013) Request handling memory corruption - php ("php2shell") | Important | 2026-10-21 | Not found | Not found | Not found | Not found |
 | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) Certificate compromise - eMudhra | Critical | 2026-10-20 | ⚠️ 3 images | ⚠️ 3 images | ⚠️ 1 image | ⚠️ 1 image |
-| [RHSB-2026-016](https://access.redhat.com/security/vulnerabilities/RHSB-2026-016) Use-after-free - Linux kernel IPv4 | Critical | 2026-10-15 | No | No | No | No |
+| [RHSB-2026-016](https://access.redhat.com/security/vulnerabilities/RHSB-2026-016) Use-after-free - Linux kernel IPv4 | Critical | 2026-10-15 | Not found | Not found | Not found | Not found |
+
+⚠️ *N images*: the latest AAP images for that version still contain affected packages. ⚠️ *Open* / ✅ *Fixed in AAP packages*: Red Hat lists AAP packages for the bulletin's CVEs. *Not found*: neither applies. That is not a Red Hat "Not affected" assessment, and RHEL hosts may still need the RHEL update.
 
 [comment]: <> (END Ansible Managed)
 

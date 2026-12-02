@@ -28,7 +28,7 @@ Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and abov
     - AAP 2.5 packages, [CVE-2026-111497](https://access.redhat.com/security/cve/CVE-2026-111497): fixed in [RHSA-2026:94100](https://access.redhat.com/errata/RHSA-2026:94100), [RHEA-2026:94110](https://access.redhat.com/errata/RHEA-2026:94110)
     - RHEL is affected: update the RHEL hosts AAP runs on.
 
-<details><summary>8 other bulletins with no AAP 2.5 packages or images affected</summary>
+<details><summary>8 other bulletins where no AAP 2.5 packages or latest images were found affected</summary>
 
 | Bulletin | Severity | Published | Title | RHEL affected |
 | :-- | :-- | :-- | :-- | :-- |
