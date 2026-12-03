@@ -20,6 +20,7 @@
 {% endif %}
 | [Fixes released](#fixes-released) (last {{ s.days_fixed }} days) | **{{ v.advisories | length }}** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last {{ s.days_published }} days) | **{{ v.open_issues | length }}** |
+| [All open CVEs](open-cves.md) (published in the last {{ s.days_open }} days) | **{{ v.all_open | length }}** |
 {% if s.container_images %}
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **{{ critical_images | length }}** |
 {% endif %}
@@ -77,7 +78,7 @@ _No fixes released for AAP {{ v.version }} in the last {{ s.days_fixed }} days._
 
 ## New CVEs without a fix
 
-CVEs published in the last {{ s.days_published }} days that Red Hat lists as still Affected, Fix deferred or Under investigation for AAP {{ v.version }}. "Version not specified" means RPM packages that Red Hat lists for AAP 2 as a whole.
+CVEs published in the last {{ s.days_published }} days that Red Hat lists as still Affected, Fix deferred or Under investigation for AAP {{ v.version }}. "Version not specified" means RPM packages that Red Hat lists for AAP 2 as a whole. For older CVEs that are still open, see [all open CVEs](open-cves.md).
 
 {% if v.open_issues %}
 | CVE | Severity | CVSS | Summary | Open in AAP {{ v.version }} | Version not specified |

@@ -20,6 +20,16 @@
     loop_var: v
     label: "{{ v.version }}"
 
+- name: Render versions/<version>/open-cves.md
+  ansible.builtin.template:
+    src: open_cves.md.j2
+    dest: "{{ playbook_dir }}/versions/{{ v.version }}/open-cves.md"
+    mode: "0644"
+  loop: "{{ md_generator_versions }}"
+  loop_control:
+    loop_var: v
+    label: "{{ v.version }}"
+
 - name: Update the managed block in README.md
   ansible.builtin.blockinfile:
     path: "{{ playbook_dir }}/README.md"

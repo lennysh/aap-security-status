@@ -58,6 +58,12 @@ options:
     description: Report fixes released within this many days.
     type: int
     default: 30
+  days_open:
+    description: >-
+      Report every CVE published within this many days that is still open (the "all open CVEs" list).
+      Two years captures nearly all open AAP CVEs.
+    type: int
+    default: 730
   lookback_days:
     description: How far back to look for CVEs that may have been fixed recently.
     type: int
@@ -318,6 +324,15 @@ def cve_brief(cve, d, row=None):
     }
 
 
+# Order of the "all open CVEs" groups: a fix is likely for Affected; least likely for Fix deferred.
+OPEN_GROUPS = ["Affected", "Under investigation", "Fix deferred", "Version not specified"]
+
+
+def open_group(opened):
+    states = set(o["state"] for o in opened)
+    return next((g for g in OPEN_GROUPS[:3] if g in states), "Affected")
+
+
 def rank(c):
     return (sev_rank(c["severity"]), -(c["cvss3"] or 0), c["cve"])
 
@@ -436,6 +451,7 @@ def run_module():
             min_cvss_score=dict(type="float", default=8.0),
             days_published=dict(type="int", default=30),
             days_fixed=dict(type="int", default=30),
+            days_open=dict(type="int", default=730),
             lookback_days=dict(type="int", default=180),
             unfixed_states=dict(type="list", elements="str", default=["Affected", "Fix deferred", "Under investigation"]),
             exclude_package_patterns=dict(type="list", elements="str", default=["tech-preview"]),
@@ -464,6 +480,7 @@ def run_module():
     now = datetime.now(timezone.utc)
     cut = lambda days: (now - timedelta(days=days)).strftime("%Y-%m-%d")  # noqa: E731
     published_cutoff, fixed_cutoff, bulletin_cutoff = cut(p["days_published"]), cut(p["days_fixed"]), cut(p["days_bulletins"])
+    open_cutoff = min(cut(p["days_open"]), published_cutoff)
 
     # Versions and support phase
     try:
@@ -482,7 +499,7 @@ def run_module():
 
     # 1. Security Data API candidates
     try:
-        after = cut(p["lookback_days"])
+        after = min(cut(p["lookback_days"]), open_cutoff)
         rows = {}
         queries = [dict(product=PRODUCT, after=after, severity=s) for s in sorted(set(x.lower() for x in p["severities"]))]
         if p["min_cvss_score"] > 0:
@@ -492,7 +509,7 @@ def run_module():
                 rows[r["CVE"]] = r
     except Exception as e:
         module.fail_json(msg="Security Data API query failed: %s" % e)
-    wanted_cves = set(c for c, r in rows.items() if date_only(r.get("public_date")) >= published_cutoff or r.get("advisories"))
+    wanted_cves = set(c for c, r in rows.items() if date_only(r.get("public_date")) >= open_cutoff or r.get("advisories"))
 
     # 2. Bulletins
     bulletins = []
@@ -564,7 +581,7 @@ def run_module():
     out_versions = []
     for v in versions:
         # Fixes and open issues (product-tracked)
-        groups, open_issues = {}, []
+        groups, open_issues, all_open = {}, [], []
         for cve in wanted_cves:
             if cve not in analyzed:
                 continue
@@ -576,8 +593,14 @@ def run_module():
             for adv, dt in (entry or {}).get("fixes", {}).items():
                 if dt >= fixed_cutoff:
                     groups.setdefault((adv, dt), []).append(brief)
-            if brief["public_date"] >= published_cutoff and ((entry and entry["open"]) or unversioned):
+            is_open = bool((entry and entry["open"]) or unversioned)
+            if is_open and brief["public_date"] >= published_cutoff:
                 open_issues.append(dict(brief, open=version_status(entry)["open"] if entry else [], unversioned_open=unversioned))
+            if is_open and brief["public_date"] >= open_cutoff:
+                opened = version_status(entry)["open"] if entry else []
+                all_open.append(dict(brief, open=opened, unversioned_open=unversioned,
+                                     status=open_group(opened) if opened else "Version not specified",
+                                     fixes=version_status(entry)["fixes"] if entry else []))
         merged = {}
         for (adv, dt), cves in groups.items():
             key = (dt, tuple(sorted(c["cve"] for c in cves)))
@@ -592,6 +615,7 @@ def run_module():
             advisories.append(g)
         advisories.sort(key=lambda g: (g["release_date"], g["advisories"]), reverse=True)
         open_issues.sort(key=rank)
+        all_open.sort(key=lambda c: (OPEN_GROUPS.index(c["status"]),) + rank(c))
 
         # Images
         imgs = images_by_version.get(v, {})
@@ -653,6 +677,7 @@ def run_module():
             "support_phase": phases.get(v, ""),
             "advisories": advisories,
             "open_issues": open_issues,
+            "all_open": all_open,
             "bulletins": v_bulletins,
             "images": images,
             "image_findings": image_findings,
@@ -660,6 +685,7 @@ def run_module():
 
     module.exit_json(changed=False, versions=out_versions, bulletins=bulletins, warnings_list=warnings, settings={
         "days_published": p["days_published"], "days_fixed": p["days_fixed"], "days_bulletins": p["days_bulletins"],
+        "days_open": p["days_open"],
         "severities": p["severities"], "min_cvss_score": p["min_cvss_score"],
         "image_severities": p["image_severities"], "bulletins": p["bulletins"], "container_images": p["container_images"],
     }, stats={"requests": fetch.requests, "cve_candidates": len(rows), "details": len(need), "detail_failures": failed,

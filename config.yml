@@ -16,6 +16,7 @@ aap_security_status_min_cvss_score: 8.0
 aap_security_status_days_fixed: 30       # fixes released (grouped by advisory)
 aap_security_status_days_published: 30   # newly published CVEs without a fix
 aap_security_status_days_bulletins: 90   # Security Bulletins
+aap_security_status_days_open: 730       # "all open CVEs" page: open CVEs published within this window
 
 # Security Bulletins (https://access.redhat.com/security/vulnerabilities). Set false to turn off.
 aap_security_status_bulletins: true

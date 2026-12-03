@@ -9,6 +9,7 @@
     days_fixed: "{{ aap_security_status_days_fixed }}"
     days_published: "{{ aap_security_status_days_published }}"
     days_bulletins: "{{ aap_security_status_days_bulletins }}"
+    days_open: "{{ aap_security_status_days_open }}"
     bulletins: "{{ aap_security_status_bulletins }}"
     container_images: "{{ aap_security_status_container_images }}"
     image_exclude_patterns: "{{ aap_security_status_image_exclude_patterns }}"

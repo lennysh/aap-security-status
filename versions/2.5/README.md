@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 3, 2026 at 18:39 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 3, 2026 at 20:35 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -13,6 +13,7 @@
 | [Security bulletins](#security-bulletins) affecting AAP 2.5 (last 90 days) | **2** |
 | [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **12** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **152** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -57,7 +58,7 @@ Advisories released in the last 30 days with fixes for AAP 2.5. Advisories with 
 
 ## New CVEs without a fix
 
-CVEs published in the last 30 days that Red Hat lists as still Affected, Fix deferred or Under investigation for AAP 2.5. "Version not specified" means RPM packages that Red Hat lists for AAP 2 as a whole.
+CVEs published in the last 30 days that Red Hat lists as still Affected, Fix deferred or Under investigation for AAP 2.5. "Version not specified" means RPM packages that Red Hat lists for AAP 2 as a whole. For older CVEs that are still open, see [all open CVEs](open-cves.md).
 
 | CVE | Severity | CVSS | Summary | Open in AAP 2.5 | Version not specified |
 | :-- | :-- | --: | :-- | :-- | :-- |

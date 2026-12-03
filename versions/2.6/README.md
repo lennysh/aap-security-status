@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 3, 2026 at 18:39 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 3, 2026 at 20:35 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -13,6 +13,7 @@
 | [Security bulletins](#security-bulletins) affecting AAP 2.6 (last 90 days) | **3** |
 | [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **12** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **206** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **3** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -51,13 +52,13 @@ Advisories released in the last 30 days with fixes for AAP 2.6. Advisories with 
 
 | Advisory | Released | CVEs fixed | Critical CVEs |
 | :-- | :-- | :-- | :-- |
-| [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765) | 2026-11-20 | 54 (54 Important) |  |
+| [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765) | 2026-11-20 | 55 (55 Important) |  |
 | [RHSA-2026:100715](https://access.redhat.com/errata/RHSA-2026:100715) | 2026-11-19 | 42 (42 Important) |  |
 | [RHSA-2026:99008](https://access.redhat.com/errata/RHSA-2026:99008), [RHSA-2026:99073](https://access.redhat.com/errata/RHSA-2026:99073) | 2026-11-11 | 4 (1 Critical, 3 Important) | [CVE-2026-110858](https://access.redhat.com/security/cve/CVE-2026-110858) |
 
 ## New CVEs without a fix
 
-CVEs published in the last 30 days that Red Hat lists as still Affected, Fix deferred or Under investigation for AAP 2.6. "Version not specified" means RPM packages that Red Hat lists for AAP 2 as a whole.
+CVEs published in the last 30 days that Red Hat lists as still Affected, Fix deferred or Under investigation for AAP 2.6. "Version not specified" means RPM packages that Red Hat lists for AAP 2 as a whole. For older CVEs that are still open, see [all open CVEs](open-cves.md).
 
 | CVE | Severity | CVSS | Summary | Open in AAP 2.6 | Version not specified |
 | :-- | :-- | --: | :-- | :-- | :-- |
@@ -158,6 +159,7 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | [CVE-2026-119195](https://access.redhat.com/security/cve/CVE-2026-119195) | Important | 7.5 | pyasn1: Denial of Service via quadratic processing of fragmented ASN.1 data |
 | [CVE-2026-119196](https://access.redhat.com/security/cve/CVE-2026-119196) | Important | 7.5 | pyasn1: Denial of Service via constructed bit string decoding |
 | [CVE-2026-119197](https://access.redhat.com/security/cve/CVE-2026-119197) | Important | 7.5 | pyasn1: Denial of Service via quadratic complexity in binary REAL decoding |
+| [CVE-2026-21226](https://access.redhat.com/security/cve/CVE-2026-21226) | Important | 7.5 | azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability |
 | [CVE-2026-59951](https://access.redhat.com/security/cve/CVE-2026-59951) | Important | 7.5 | mcp: Denial of Service via session memory exhaustion in streamable HTTP servers |
 | [CVE-2026-96640](https://access.redhat.com/security/cve/CVE-2026-96640) | Important | 7.5 | pillow: Denial of Service via duplicate page references in PDF files |
 | [CVE-2026-96643](https://access.redhat.com/security/cve/CVE-2026-96643) | Important | 7.5 | pillow: Denial of Service via repeated EXIF headers |

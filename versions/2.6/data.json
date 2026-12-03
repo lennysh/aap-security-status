@@ -286,6 +286,13 @@
           "summary": "pyasn1: Denial of Service via quadratic complexity in binary REAL decoding"
         },
         {
+          "cve": "CVE-2026-21226",
+          "cvss3": 7.5,
+          "public_date": "2026-01-13",
+          "severity": "Important",
+          "summary": "azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability"
+        },
+        {
           "cve": "CVE-2026-59951",
           "cvss3": 7.5,
           "public_date": "2026-10-14",
@@ -387,7 +394,7 @@
       "release_date": "2026-11-20",
       "severity_counts": [
         {
-          "count": 54,
+          "count": 55,
           "severity": "Important"
         }
       ]
@@ -744,6 +751,5960 @@
         {
           "count": 3,
           "severity": "Important"
+        }
+      ]
+    }
+  ],
+  "all_open": [
+    {
+      "cve": "CVE-2026-110858",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:99073",
+          "release_date": "2026-11-11"
+        },
+        {
+          "advisory": "RHSA-2026:99008",
+          "release_date": "2026-11-11"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-14",
+      "severity": "Critical",
+      "status": "Affected",
+      "summary": "GitPython: GitPython 3.1.30 before 3.2.0 Command Injection via Remote.pull() Refspec",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-33186",
+      "cvss3": 9.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "aap-cloud-billing-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-03-20",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "gRPC-Go: Authorization bypass due to improper HTTP/2 path validation",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-116672",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-27",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "authlib: Authorization bypass via missing client token verification",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-122299",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-04",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "dulwich: Arbitrary code execution via duplicate tree header parsing",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-15307",
+      "cvss3": 8.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        },
+        {
+          "advisory": "RHSA-2026:59155",
+          "release_date": "2026-08-24"
+        },
+        {
+          "advisory": "RHSA-2026:59136",
+          "release_date": "2026-08-24"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-04",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "django: Remote code execution via GeoDjango spatial lookups",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42203",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-05-08",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "litellm: Arbitrary code execution via unsandboxed prompt templates",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-42305",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-06-10",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "dulwich: Remote Code Execution via Malicious Git Repository",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-87817",
+      "cvss3": 8.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        },
+        {
+          "advisory": "RHSA-2026:71113",
+          "release_date": "2026-09-23"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-09",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "GitPython: Remote Code Execution via Git directory impersonation",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-89091",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "de-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "de-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-25",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "ansible-core: ansible-galaxy collection install symlink path escape allows arbitrary file write / code execution",
+      "unversioned_open": [
+        {
+          "package": "ansible-core",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-41140",
+      "cvss3": 8.7,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:24866",
+          "release_date": "2026-06-09"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-04-24",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "poetry: Path traversal vulnerability allows arbitrary file write via malicious package extraction",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-44494",
+      "cvss3": 8.7,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-06-11",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "axios: Man-in-the-Middle (MITM) attack via Prototype Pollution",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-68665",
+      "cvss3": 8.6,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2025-12-23",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "LangChain: Arbitrary Code Execution via Serialization Injection",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-44492",
+      "cvss3": 8.6,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-06-11",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "axios: Proxy bypass via IPv4-mapped IPv6 address non-normalization",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-94603",
+      "cvss3": 8.6,
+      "fixes": [],
+      "open": [
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "podman: The `podman run` command can be instructed to disable almost all sandboxing - including user-requested sandboxing - by image annotation",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-76648",
+      "cvss3": 8.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-06",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "AAP Controller: CopyAPIView.post() missing read                 authorization check enables Job Template secret                 recovery",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-92982",
+      "cvss3": 8.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "aap-cloud-billing-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-15",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "Ansible Operator Plugins: Arbitrary Code Execution via Jinja2 Template Injection",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2025-64459",
+      "cvss3": 8.3,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:1596",
+          "release_date": "2026-01-29"
+        },
+        {
+          "advisory": "RHSA-2025:23133",
+          "release_date": "2025-12-11"
+        },
+        {
+          "advisory": "RHSA-2025:23070",
+          "release_date": "2025-12-10"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2025-11-05",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "django: Django SQL injection",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2025-52881",
+      "cvss3": 8.2,
+      "fixes": [],
+      "open": [
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2025-11-05",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "opencontainers/selinux: container escape and denial of service due to arbitrary write gadgets and procfs write redirects",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2025-65106",
+      "cvss3": 8.2,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2025-11-21",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "langchain-core: LangChain Vulnerable to Template Injection via Attribute Access in Prompt Templates",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2025-69534",
+      "cvss3": 8.2,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:13508",
+          "release_date": "2026-05-04"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-03-05",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "python-markdown: denial of service via malformed HTML-like sequences",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112404",
+      "cvss3": 8.2,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via out-of-bounds read in TIFF decoding",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112896",
+      "cvss3": 8.2,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via out-of-bounds read in TIFF encoder",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-139996",
+      "cvss3": 8.2,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "react-router: Application disruption via prototype pollution during data deserialization",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-39979",
+      "cvss3": 8.2,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-04-13",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "jq: out-of-bounds read in jv_parse_sized() on error formatting for non-NUL-terminated buffers",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-105929",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-17",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112393",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-112398",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-112403",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Heap buffer overflow in ImagingJpegDecode",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-118669",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-28",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "oauthlib: privilege escalation via client identity confusion in token grant handlers",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-oauthlib",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140097",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "Vite: Remote code execution using `__vite-browser-external` virtual module",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-27459",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        },
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:13508",
+          "release_date": "2026-05-04"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-03-17",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyOpenSSL: DTLS cookie callback buffer overflow",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-33236",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "de-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-03-20",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "nltk: Arbitrary file overwrite and creation via path traversal in XML index files",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-88031",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-10",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "MongoDB Go Driver: Data deletion via query-operator injection in GridFS file IDs",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-93355",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-28",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "litellm: Privilege escalation via unverified email lookup in JWT authentication",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-96778",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-21",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Arbitrary code execution via JPEG encoder buffer overflow",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-42563",
+      "cvss3": 8.0,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-06-10",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "dulwich: Arbitrary code execution via malicious Git file paths during merge",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-8643",
+      "cvss3": 8.0,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:50479",
+          "release_date": "2026-08-04"
+        },
+        {
+          "advisory": "RHSA-2026:42079",
+          "release_date": "2026-07-20"
+        },
+        {
+          "advisory": "RHSA-2026:34374",
+          "release_date": "2026-07-01"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-05-27",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "python-pip: Path traversal via malicious entry point name in pip wheel installation allows arbitrary file overwrite",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-121520",
+      "cvss3": 7.9,
+      "fixes": [],
+      "open": [
+        {
+          "package": "aap-must-gather",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-03",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "BuildKit: Privilege escalation via unauthorized extended file attribute modification",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-102925",
+      "cvss3": 7.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "virtualenv: Arbitrary code execution via crafted paths in activation scripts",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-102937",
+      "cvss3": 7.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "virtualenv: Arbitrary code execution via unescaped prompt in Windows activation script",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-11332",
+      "cvss3": 7.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:50479",
+          "release_date": "2026-08-04"
+        },
+        {
+          "advisory": "RHSA-2026:42079",
+          "release_date": "2026-07-20"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-06-05",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "ansible-core: argument injection in ansible-galaxy role install leads to arbitrary code execution",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2024-25621",
+      "cvss3": 7.7,
+      "fixes": [],
+      "open": [
+        {
+          "package": "aap-must-gather",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2025-11-06",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "github.com/containerd/containerd: containerd local privilege escalation",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-84475",
+      "cvss3": 7.7,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-23",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "automation-controller: InventorySource.source_vars lacks prevent_search, enabling zero-privilege cross-tenant extraction of inline inventory-plugin credentials via the credential_types FieldLookupBackend count-oracle",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-89032",
+      "cvss3": 7.7,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-25",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "litellm: Information disclosure via semantic cache metadata mismatch",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2019-25781",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "python-markdown: Denial of Service via inefficient inline link parsing",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python-markdown",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-markdown",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-61729",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:1249",
+          "release_date": "2026-01-26"
+        }
+      ],
+      "open": [
+        {
+          "package": "receptor",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2025-12-02",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "golang: Denial of Service due to excessive resource consumption via crafted certificate",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2025-66418",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "de-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "de-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-ui",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2025-12-05",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "urllib3: Unbounded decompression chain leads to resource exhaustion",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2025-66471",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:3960",
+          "release_date": "2026-03-06"
+        },
+        {
+          "advisory": "RHSA-2026:1596",
+          "release_date": "2026-01-29"
+        },
+        {
+          "advisory": "RHSA-2026:1249",
+          "release_date": "2026-01-26"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-web",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2025-12-05",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "urllib3: urllib3 Streaming API improperly handles highly compressed data",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2025-69223",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:59155",
+          "release_date": "2026-08-24"
+        },
+        {
+          "advisory": "RHSA-2026:6404",
+          "release_date": "2026-04-01"
+        },
+        {
+          "advisory": "RHSA-2026:6309",
+          "release_date": "2026-03-31"
+        },
+        {
+          "advisory": "RHSA-2026:3960",
+          "release_date": "2026-03-06"
+        },
+        {
+          "advisory": "RHSA-2026:3958",
+          "release_date": "2026-03-06"
+        },
+        {
+          "advisory": "RHSA-2026:1596",
+          "release_date": "2026-01-29"
+        },
+        {
+          "advisory": "RHSA-2026:1249",
+          "release_date": "2026-01-26"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-01-05",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "aiohttp: AIOHTTP's HTTP Parser auto_decompress feature is vulnerable to zip bomb",
+      "unversioned_open": [
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.11-aiohttp",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-6985",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2025-10-06",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "langchain-text-splitters: XXE Vulnerability in langchain-text-splitters",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-0846",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-03-09",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "nltk: Arbitrary file read via improper path validation in `filestring()` function",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-0847",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-03-04",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "nltk: Arbitrary file read via path traversal vulnerability",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-102930",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "virtualenv: Arbitrary code execution via unverified downloaded seed wheels",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-110856",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        },
+        {
+          "advisory": "RHSA-2026:99073",
+          "release_date": "2026-11-11"
+        },
+        {
+          "advisory": "RHSA-2026:99008",
+          "release_date": "2026-11-11"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-14",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "GitPython: Denial of Service via regular expression backtracking in date parsing",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-110857",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        },
+        {
+          "advisory": "RHSA-2026:99073",
+          "release_date": "2026-11-11"
+        },
+        {
+          "advisory": "RHSA-2026:99008",
+          "release_date": "2026-11-11"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-14",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "GitPython: Arbitrary code execution via unsafe URL protocol handling",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-110859",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        },
+        {
+          "advisory": "RHSA-2026:99073",
+          "release_date": "2026-11-11"
+        },
+        {
+          "advisory": "RHSA-2026:99008",
+          "release_date": "2026-11-11"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-14",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "GitPython: Arbitrary file read via argument injection in branch checkout",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-111064",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:92856",
+          "release_date": "2026-10-29"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "de-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "aiohttp: Denial of Service via missing initial request timeout",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-aiohttp",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-111066",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:92856",
+          "release_date": "2026-10-29"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "de-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "aiohttp: Denial of Service via file descriptor exhaustion in multipart request processing",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-aiohttp",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-112390",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via infinite loop during crafted MIC image parsing",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112391",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via unbounded recursion in PDF parser",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112392",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via zero-size images in rank filters",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112397",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via out-of-bounds memory access on zero-width images",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112399",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of service via crafted APNG image",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112400",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via memory exhaustion from crafted GIF image",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112402",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of service via double free during image transformation",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112405",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via null pointer dereference in Image.merge()",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112406",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via infinite loop during PDF page rewriting",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112892",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via unbounded memory expansion in MSP image decoder",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112893",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via invalid pointer free during font rendering",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112894",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via crafted multi-frame image conversion",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112895",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of service via crafted PDF during append operations",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112897",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Information disclosure via uninitialized buffer in TIFF decoding",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-114136",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-21",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "djangorestframework: Denial of Service via improper charset handling in JSON parser",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-114138",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-21",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "djangorestframework: Denial of Service via unbounded Accept header parsing",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-114145",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-21",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "GitPython: arbitrary code execution via improper submodule path validation",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-114605",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-22",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "dnspython: Denial of Service via excessive DNS compression pointer traversal",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-114613",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-22",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "msgpack: Denial of Service via memory leak during map deserialization",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-115775",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-23",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "twisted: Denial of Service via memory exhaustion in XML stream parser",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-twisted",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-twisted",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-twisted",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-115776",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-23",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "twisted: Denial of Service via unbounded IRC buffer",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-twisted",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-twisted",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-twisted",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-115778",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-23",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "twisted: Denial of Service via memory exhaustion during Telnet negotiation",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-twisted",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-twisted",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-twisted",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119194",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyasn1: Denial of Service via hash collisions in schemaless decoding",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-pyasn1",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119195",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyasn1: Denial of Service via quadratic processing of fragmented ASN.1 data",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-pyasn1",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119196",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyasn1: Denial of Service via constructed bit string decoding",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-pyasn1",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-pyasn1",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119197",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyasn1: Denial of Service via quadratic complexity in binary REAL decoding",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-pyasn1",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-pyasn1",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119283",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "joserfc: Denial of Service via unbounded recipient processing during JWE decryption",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-123817",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-09",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-aiohttp",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-aiohttp",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-aiohttp",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-aiohttp",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-16221",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-07-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "fast-uri: Security policy bypass due to URL parsing inconsistency",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-21226",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-01-13",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability",
+      "unversioned_open": [
+        {
+          "package": "python3.12-azure-core",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-21441",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:3960",
+          "release_date": "2026-03-06"
+        },
+        {
+          "advisory": "RHSA-2026:1596",
+          "release_date": "2026-01-29"
+        }
+      ],
+      "open": [
+        {
+          "package": "aap-cloud-billing",
+          "state": "Affected"
+        },
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-ui",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-web",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-01-07",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "urllib3: urllib3 vulnerable to decompression-bomb safeguard bypass when following HTTP redirects (streaming API)",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.11-urllib3",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-23490",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:24866",
+          "release_date": "2026-06-09"
+        },
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:13508",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:3958",
+          "release_date": "2026-03-06"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-01-16",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyasn1: Denial of Service due to memory exhaustion from malformed RELATIVE-OID",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-30922",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:24762",
+          "release_date": "2026-06-09"
+        },
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:13508",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:6404",
+          "release_date": "2026-04-01"
+        },
+        {
+          "advisory": "RHSA-2026:6309",
+          "release_date": "2026-03-31"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-03-18",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyasn1: pyasn1 Vulnerable to Denial of Service via Unbounded Recursion",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-32283",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:24762",
+          "release_date": "2026-06-09"
+        }
+      ],
+      "open": [
+        {
+          "package": "receptor",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-04-08",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-32597",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:13508",
+          "release_date": "2026-05-04"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-03-12",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyjwt: PyJWT accepts unknown `crit` header extensions (RFC 7515 \u00a74.1.11 MUST violation)",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-33231",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-03-20",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "nltk: Denial of Service via unauthenticated remote shutdown",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-39363",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:24762",
+          "release_date": "2026-06-09"
+        }
+      ],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        },
+        {
+          "package": "mcp-server",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-04-07",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "Vite: Information disclosure via WebSocket connection bypasses access control",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-44432",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:42132",
+          "release_date": "2026-07-20"
+        },
+        {
+          "advisory": "RHSA-2026:42079",
+          "release_date": "2026-07-20"
+        },
+        {
+          "advisory": "RHSA-2026:34374",
+          "release_date": "2026-07-01"
+        },
+        {
+          "advisory": "RHSA-2026:34160",
+          "release_date": "2026-07-01"
+        }
+      ],
+      "open": [
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-05-13",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "urllib3: Denial of Service due to excessive HTTP response decompression",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-44486",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-06-11",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "axios: Information disclosure of proxy credentials via HTTP redirects",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-44496",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-06-11",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "axios: Client-side Denial of Service via unescaped regex metacharacters in XSRF cookie name",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-46625",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-06-10",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "JavaScript Cookie: Cookie attribute manipulation via prototype pollution",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-54284",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        },
+        {
+          "advisory": "RHSA-2026:71113",
+          "release_date": "2026-09-23"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-17",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "sqlparse: Denial of Service via quadratic CPU consumption in SQL parsing",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-59886",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:59155",
+          "release_date": "2026-08-24"
+        },
+        {
+          "advisory": "RHSA-2026:59136",
+          "release_date": "2026-08-24"
+        },
+        {
+          "advisory": "RHSA-2026:50479",
+          "release_date": "2026-08-04"
+        },
+        {
+          "advisory": "RHSA-2026:50336",
+          "release_date": "2026-08-04"
+        }
+      ],
+      "open": [
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-07-14",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyasn1: Denial of Service via crafted ASN.1 REAL values",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-59893",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        },
+        {
+          "advisory": "RHSA-2026:71113",
+          "release_date": "2026-09-23"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-17",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "sqlparse: Denial of Service via inefficient SQL parsing",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-6321",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:42079",
+          "release_date": "2026-07-20"
+        },
+        {
+          "advisory": "RHSA-2026:24866",
+          "release_date": "2026-06-09"
+        }
+      ],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-05-04",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "fast-uri: Path traversal vulnerability allows bypass of security policies",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-69244",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        },
+        {
+          "advisory": "RHSA-2026:59155",
+          "release_date": "2026-08-24"
+        },
+        {
+          "advisory": "RHSA-2026:59136",
+          "release_date": "2026-08-24"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "de-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "de-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-03",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "aiohttp: Denial of Service via malformed HTTP responses",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-69249",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-03",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+      "unversioned_open": [
+        {
+          "package": "python3x-cryptography",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-71491",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        },
+        {
+          "advisory": "RHSA-2026:71113",
+          "release_date": "2026-09-23"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-17",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "sqlparse: Denial of Service via quadratic CPU consumption in comment grouping",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-78677",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:59136",
+          "release_date": "2026-08-24"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-25",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "GitPython: Arbitrary Code Execution via Path Traversal",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-82397",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-31",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "Tornado: Denial of Service via excessive URL-encoded body fields",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-84445",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "aap-cloud-billing-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-14",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "gRPC-Go: Denial of Service via malformed RPC requests",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-87819",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        },
+        {
+          "advisory": "RHSA-2026:71113",
+          "release_date": "2026-09-23"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-09",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "GitPython: Denial of Service via crafted commit author field",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-91990",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-15",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "tornado: Denial of Service via memory amplification in multipart parsing",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-93599",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "de-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-18",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "rustls-webpki: Denial of Service via crafted Certificate Revocation List",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-96640",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-21",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via duplicate page references in PDF files",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-96643",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-21",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via repeated EXIF headers",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-97689",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "urllib3: Denial of Service via unbounded memory allocation in chunk parser",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-102266",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        },
+        {
+          "advisory": "RHSA-2026:87004",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-28",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyjwt: Authentication bypass via empty HMAC key acceptance",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-102267",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        },
+        {
+          "advisory": "RHSA-2026:87004",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-28",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyjwt: Verification key substitution via unvalidated JWKS redirects",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-102271",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        },
+        {
+          "advisory": "RHSA-2026:87004",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-28",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyjwt: Authentication bypass via acceptance of DER public keys as HMAC secrets",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-102272",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        },
+        {
+          "advisory": "RHSA-2026:87004",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-28",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyjwt: Token forgery via improper Unicode byte-order mark handling",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-102273",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        },
+        {
+          "advisory": "RHSA-2026:87004",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-28",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pyjwt: Token forgery via acceptance of public JWK containers as HMAC secrets",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-114137",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-21",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "djangorestframework: Unauthorized access via improper token revocation in TokenProxy",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-26007",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:6404",
+          "release_date": "2026-04-01"
+        },
+        {
+          "advisory": "RHSA-2026:6309",
+          "release_date": "2026-03-31"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-02-10",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "cryptography: cryptography Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42044",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-04-24",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "axios: Invisible JSON Response Tampering via Prototype Pollution Gadget",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42264",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-05-08",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "axios: Prototype pollution allows information disclosure and request manipulation",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-48526",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:50336",
+          "release_date": "2026-08-04"
+        },
+        {
+          "advisory": "RHSA-2026:42132",
+          "release_date": "2026-07-20"
+        },
+        {
+          "advisory": "RHSA-2026:34374",
+          "release_date": "2026-07-01"
+        },
+        {
+          "advisory": "RHSA-2026:34160",
+          "release_date": "2026-07-01"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-05-28",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "PyJWT: Authentication bypass due to forged JSON Web Tokens",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-84782",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:92856",
+          "release_date": "2026-10-29"
+        }
+      ],
+      "open": [
+        {
+          "package": "de-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        },
+        {
+          "package": "mcp-tools",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "openssl: Information disclosure via DTLS handshake retransmission",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-97687",
+      "cvss3": 7.4,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        },
+        {
+          "advisory": "RHSA-2026:87120",
+          "release_date": "2026-10-21"
+        }
+      ],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-29",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "urllib3: Traffic interception via HTTPS proxy TLS configuration override",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-112307",
+      "cvss3": 7.3,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-19",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "sqlparse: Arbitrary code execution via unescaped PHP output formatting",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-sqlparse",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-sqlparse",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-25990",
+      "cvss3": 7.3,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:6404",
+          "release_date": "2026-04-01"
+        },
+        {
+          "advisory": "RHSA-2026:6309",
+          "release_date": "2026-03-31"
+        },
+        {
+          "advisory": "RHSA-2026:6277",
+          "release_date": "2026-03-31"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-02-11",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Out-of-bounds Write via Specially Crafted PSD Image",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.11-pillow",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-85475",
+      "cvss3": 7.2,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-09-23",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "automation-controller: rsyslog configuration injection via LOG_AGGREGATOR_* settings leads to remote code execution in the control-plane rsyslog component",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-112902",
+      "cvss3": 7.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-20",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python-pillow",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-pillow",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-pillow",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-24049",
+      "cvss3": 7.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:3960",
+          "release_date": "2026-03-06"
+        },
+        {
+          "advisory": "RHSA-2026:3958",
+          "release_date": "2026-03-06"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway",
+          "state": "Affected"
+        },
+        {
+          "package": "receptor",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-01-22",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "wheel: Privilege Escalation or Arbitrary Code Execution via malicious wheel file unpacking",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-71556",
+      "cvss3": 7.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-07",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "go-git: Arbitrary file read/write via symbolic link resolution",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-96644",
+      "cvss3": 7.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        },
+        {
+          "advisory": "RHSA-2026:100715",
+          "release_date": "2026-11-19"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-21",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "pillow: Denial of Service via out-of-bounds read in metafile parser",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-130644",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "ansible-dev-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-17",
+      "severity": "Moderate",
+      "status": "Affected",
+      "summary": "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-110879",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "de-minimal",
+          "state": "Under investigation"
+        }
+      ],
+      "public_date": "2026-10-20",
+      "severity": "Important",
+      "status": "Under investigation",
+      "summary": "Jackson-databind: PolymorphicTypeValidator bypass via generic type arguments and array element types in jackson-databind allows arbitrary class instantiation (incomplete fix for CV",
+      "unversioned_open": [
+        {
+          "package": "python-drools-jpy-jar",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.11-drools-jpy-jar",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.12-drools-jpy-jar",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3x-drools-jpy-jar",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-21614",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "aap-must-gather",
+          "state": "Under investigation"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Under investigation"
+        },
+        {
+          "package": "platform-resource-runner",
+          "state": "Under investigation"
+        }
+      ],
+      "public_date": "2025-01-06",
+      "severity": "Important",
+      "status": "Under investigation",
+      "summary": "go-git: go-git clients vulnerable to DoS via maliciously crafted Git server replies",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-33814",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "receptor",
+          "state": "Under investigation"
+        }
+      ],
+      "public_date": "2026-05-07",
+      "severity": "Important",
+      "status": "Under investigation",
+      "summary": "Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway-proxy",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway-proxy-openssl30",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway-proxy-openssl32",
+          "state": "Under investigation"
+        },
+        {
+          "package": "platform-operator-bundle",
+          "state": "Under investigation"
+        },
+        {
+          "package": "receptor",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-91776",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "de-minimal",
+          "state": "Under investigation"
+        }
+      ],
+      "public_date": "2026-09-23",
+      "severity": "Important",
+      "status": "Under investigation",
+      "summary": "jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase",
+      "unversioned_open": [
+        {
+          "package": "python-drools-jpy-jar",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.11-drools-jpy-jar",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3.12-drools-jpy-jar",
+          "state": "Under investigation"
+        },
+        {
+          "package": "python3x-drools-jpy-jar",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-49468",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-06-22",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "litellm: Authentication Bypass via Host Header Injection",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-54876",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-08-05",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "OpenSSL: Memory leak leads to Denial of Service in OCSP response checking",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-59885",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:50336",
+          "release_date": "2026-08-04"
+        }
+      ],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "hub",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-07-14",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "pyasn1: Denial of Service via crafted ASN.1 OBJECT IDENTIFIER",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-1615",
+      "cvss3": 9.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:59155",
+          "release_date": "2026-08-24"
+        },
+        {
+          "advisory": "RHSA-2026:6404",
+          "release_date": "2026-04-01"
+        },
+        {
+          "advisory": "RHSA-2026:6309",
+          "release_date": "2026-03-31"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-02-09",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "jsonpath: Arbitrary Code Execution via unsafe JSON Path expression evaluation",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-27606",
+      "cvss3": 9.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:13508",
+          "release_date": "2026-05-04"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-02-25",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "rollup: Remote Code Execution via Path Traversal Vulnerability",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-35030",
+      "cvss3": 9.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-04-06",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "litellm: Authentication bypass and privilege escalation via OIDC userinfo cache key collision",
+      "unversioned_open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-54058",
+      "cvss3": 9.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:50479",
+          "release_date": "2026-08-04"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-07-14",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Pillow: Memory disclosure or denial of service via crafted McIdas AREA image",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-32023",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2025-07-07",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "redis: Redis Hyperloglog Out-of-Bounds Write Vulnerability",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-59682",
+      "cvss3": 8.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2025:19221",
+          "release_date": "2025-10-28"
+        },
+        {
+          "advisory": "RHSA-2025:19201",
+          "release_date": "2025-10-28"
+        }
+      ],
+      "open": [],
+      "public_date": "2025-10-01",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "django: Potential partial directory-traversal via archive.extract()",
+      "unversioned_open": [
+        {
+          "package": "python-django",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-61140",
+      "cvss3": 8.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:3960",
+          "release_date": "2026-03-06"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-01-28",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "jsonpath: Prototype Pollution vulnerability in the value function",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-115895",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-23",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "happy-dom: Arbitrary code execution via unvalidated ECMAScript Module import alias",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-29063",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-03-06",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Immutable.js: Arbitrary code execution via Prototype Pollution",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-35029",
+      "cvss3": 8.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-04-06",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "litellm: Remote code execution and privilege escalation via unrestricted proxy configuration endpoint",
+      "unversioned_open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-13465",
+      "cvss3": 8.2,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:3960",
+          "release_date": "2026-03-06"
+        },
+        {
+          "advisory": "RHSA-2026:3958",
+          "release_date": "2026-03-06"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-01-21",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "lodash: prototype pollution in _.unset and _.omit functions",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42041",
+      "cvss3": 8.2,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-04-24",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: Authentication bypass due to prototype pollution of HTTP error handling",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-84370",
+      "cvss3": 8.2,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-09-01",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "svgo: Arbitrary script execution via incomplete executable link filtering",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-137199",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42211",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-06-02",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "React Router: Remote Code Execution via prototype pollution in Framework Mode",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-4800",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:24762",
+          "release_date": "2026-06-09"
+        },
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-03-31",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "lodash: Arbitrary code execution via untrusted input in template imports",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-49978",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-07-14",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "dompurify: Cross-site scripting vulnerability allows code execution",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-85625",
+      "cvss3": 8.1,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-09-04",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "sift: sift 17.1.3 Prototype Pollution Remote Code Execution via $where",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-22029",
+      "cvss3": 8.0,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:3960",
+          "release_date": "2026-03-06"
+        },
+        {
+          "advisory": "RHSA-2026:3958",
+          "release_date": "2026-03-06"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-01-10",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "react-router: React Router vulnerable to XSS via Open Redirects",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-113722",
+      "cvss3": 7.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-10-20",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "virtualenv: arbitrary code execution via improperly quoted interpreter paths in script launchers",
+      "unversioned_open": [
+        {
+          "package": "python-virtualenv",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-virtualenv",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-113723",
+      "cvss3": 7.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-10-20",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "virtualenv: Arbitrary code execution via malicious prompt text",
+      "unversioned_open": [
+        {
+          "package": "python-virtualenv",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-virtualenv",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-113725",
+      "cvss3": 7.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:100765",
+          "release_date": "2026-11-20"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-10-20",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "virtualenv: arbitrary code execution via crafted environment name",
+      "unversioned_open": [
+        {
+          "package": "python-virtualenv",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-virtualenv",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-16493",
+      "cvss3": 7.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-07-21",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "ansible-core: argument injection in ansible-galaxy collection install via git clone (incomplete fix for CVE-2026-11332)",
+      "unversioned_open": [
+        {
+          "package": "ansible-core",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-47913",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2025-11-13",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "golang.org/x/crypto/ssh/agent: SSH client panic due to unexpected SSH_AGENT_SUCCESS",
+      "unversioned_open": [
+        {
+          "package": "flightctl",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-61726",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:6277",
+          "release_date": "2026-03-31"
+        },
+        {
+          "advisory": "RHSA-2026:3960",
+          "release_date": "2026-03-06"
+        },
+        {
+          "advisory": "RHSA-2026:3958",
+          "release_date": "2026-03-06"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-01-28",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "net/url: Memory exhaustion in query parameter parsing in net/url",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-69873",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:6404",
+          "release_date": "2026-04-01"
+        },
+        {
+          "advisory": "RHSA-2026:6309",
+          "release_date": "2026-03-31"
+        },
+        {
+          "advisory": "RHSA-2026:6277",
+          "release_date": "2026-03-31"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-02-11",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "ajv: ReDoS via $data reference",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-111181",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "body-parser: Denial of Service via unhandled decompression stream error",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-115907",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-26",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "zip: Denial of Service via unbounded memory preallocation",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-118779",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "node-forge: Denial of Service via inefficient regular expression in PEM decoding",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-118782",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "node-forge: Integrity verification bypass via zero iteration count in PKCS#12 handling",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119025",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "open: Arbitrary code execution via crafted URLs",
+      "unversioned_open": [
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119187",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "node-forge: Denial of Service via call stack exhaustion in TLS record processing",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119188",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "node-forge: Denial of Service via interleaved record during fragmented TLS handshake",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119191",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "node-forge: Denial of Service via nested ASN.1 BIT STRING decoding",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119192",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-17",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "node-forge: Cryptographic signature forgery via non-canonical digest encoding",
+      "unversioned_open": [
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-133245",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-19",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "parse5: Denial of Service via malformed Unicode surrogate input",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-134813",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-22",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "websocket-driver: Denial of Service via decompression bomb",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-25639",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:6404",
+          "release_date": "2026-04-01"
+        },
+        {
+          "advisory": "RHSA-2026:6309",
+          "release_date": "2026-03-31"
+        },
+        {
+          "advisory": "RHSA-2026:6277",
+          "release_date": "2026-03-31"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-02-09",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: Axios affected by Denial of Service via __proto__ Key in mergeConfig",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-29074",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:13545",
+          "release_date": "2026-05-04"
+        },
+        {
+          "advisory": "RHSA-2026:6404",
+          "release_date": "2026-04-01"
+        },
+        {
+          "advisory": "RHSA-2026:6309",
+          "release_date": "2026-03-31"
+        },
+        {
+          "advisory": "RHSA-2026:6277",
+          "release_date": "2026-03-31"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-03-06",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "svgo: Denial of Service via XML entity expansion",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-32141",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-03-12",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "flatted: Unbounded recursion DoS in parse() revive phase",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-33818",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        },
+        {
+          "advisory": "RHSA-2026:71113",
+          "release_date": "2026-09-23"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-08-13",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Go encoding/asn1: Denial of Service via excessive recursion in Unmarshal",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-33894",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-03-27",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Forge: Signature Forgery via Weak RSASSA PKCS#1 v1.5 Verification",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-34986",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-04-06",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Go JOSE: Denial of Service via crafted JSON Web Encryption (JWE) object",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-39364",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-04-07",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "vite: Information disclosure via query parameter manipulation on the development server",
+      "unversioned_open": [
+        {
+          "package": "mcp-server",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-40895",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-04-21",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "follow-redirects: Information disclosure via cross-domain redirects",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42039",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-04-24",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Axios: Denial of Service via unbounded recursion in toFormData with deeply nested request data",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-44487",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:34374",
+          "release_date": "2026-07-01"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-06-11",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: Information disclosure of proxy credentials via redirect flows",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-44488",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:34374",
+          "release_date": "2026-07-01"
+        },
+        {
+          "advisory": "RHSA-2026:34160",
+          "release_date": "2026-07-01"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-06-11",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: Denial of Service due to unenforced request and response size limits",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-54060",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:50479",
+          "release_date": "2026-08-04"
+        },
+        {
+          "advisory": "RHSA-2026:50336",
+          "release_date": "2026-08-04"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-07-06",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Pillow: Denial of Service via excessive memory allocation when processing font files",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-55379",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:50479",
+          "release_date": "2026-08-04"
+        },
+        {
+          "advisory": "RHSA-2026:50336",
+          "release_date": "2026-08-04"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-07-06",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Pillow: Denial of Service via crafted BDF font file",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-55380",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:50479",
+          "release_date": "2026-08-04"
+        },
+        {
+          "advisory": "RHSA-2026:50336",
+          "release_date": "2026-08-04"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-07-06",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Pillow: Denial of Service via crafted GD 2.x image file",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-59877",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-07-08",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "protobufjs: Denial of Service via crafted .proto schema",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-69152",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:71179",
+          "release_date": "2026-09-23"
+        },
+        {
+          "advisory": "RHSA-2026:59155",
+          "release_date": "2026-08-24"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-08-03",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-93749",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-09-18",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "source-map-js: Denial of Service via malformed indexed source maps",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-115908",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-26",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "zip: Arbitrary file overwrite via improper symbolic link validation during extraction",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-119190",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "node-forge: Server or client impersonation via improper handling of deprecated certificate extensions",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-125336",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-10",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "node-forge: Certificate validation bypass via unenforced X.509 name constraints",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42033",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-04-24",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: HTTP Transport Hijacking via Prototype Pollution",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-76844",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-08-24",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "webpack-dev-middleware: webpack-dev-middleware before 7.4.6 and 8.3.0 Path Traversal via Non-Slash-Terminated publicPath",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-39892",
+      "cvss3": 7.3,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:24866",
+          "release_date": "2026-06-09"
+        },
+        {
+          "advisory": "RHSA-2026:24762",
+          "release_date": "2026-06-09"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-04-08",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "cryptography: Buffer overflow via non-contiguous buffer in API",
+      "unversioned_open": [
+        {
+          "package": "automation-reports",
+          "state": "Affected"
+        },
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "ee-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway",
+          "state": "Affected"
+        },
+        {
+          "package": "hub",
+          "state": "Affected"
+        },
+        {
+          "package": "mcp-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "metrics-service",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42043",
+      "cvss3": 7.2,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-04-24",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: NO_PROXY bypass via crafted URL",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-62718",
+      "cvss3": 7.0,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:59155",
+          "release_date": "2026-08-24"
+        },
+        {
+          "advisory": "RHSA-2026:24866",
+          "release_date": "2026-06-09"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-04-09",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: Server-Side Request Forgery and proxy bypass due to improper hostname normalization",
+      "unversioned_open": [
+        {
+          "package": "automation-hub",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-reports",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-44495",
+      "cvss3": 7.0,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:34374",
+          "release_date": "2026-07-01"
+        },
+        {
+          "advisory": "RHSA-2026:34160",
+          "release_date": "2026-07-01"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-06-11",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "axios: Information disclosure due to prototype pollution vulnerability",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-111943",
+      "cvss3": 6.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-10-20",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
         }
       ]
     }
@@ -1363,7 +7324,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-03T18:39:28Z",
+  "last_updated": "2026-12-03T20:35:06Z",
   "open_issues": [
     {
       "cve": "CVE-2026-122299",

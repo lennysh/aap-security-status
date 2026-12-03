@@ -2,11 +2,11 @@
 {% set s = md_generator_index.settings %}
 🕒 **Last updated:** {{ m.when(md_generator_index.last_updated) }}. That's when the data last changed; it's {{ m.checked() }}.
 
-| Version (click for details) | Support phase | Bulletins affecting it ({{ s.days_bulletins }} days) | Fixes released ({{ s.days_fixed }} days) | New CVEs without a fix ({{ s.days_published }} days) | Critical CVEs in current images |
-| :-- | :-- | --: | --: | --: | --: |
+| Version (click for details) | Support phase | Bulletins affecting it ({{ s.days_bulletins }} days) | Fixes released ({{ s.days_fixed }} days) | New CVEs without a fix ({{ s.days_published }} days) | All open CVEs | Critical CVEs in current images |
+| :-- | :-- | --: | --: | --: | --: | --: |
 {% for v in md_generator_versions %}
 {% set affecting = v.bulletins | selectattr('aap.images') | list + (v.bulletins | rejectattr('aap.images') | selectattr('aap.product') | list) %}
-| [AAP {{ v.version }}](./versions/{{ v.version }}/README.md) | {{ v.support_phase }} | {{ affecting | length if s.bulletins else 'n/a' }} | {{ v.advisories | length }} | {{ v.open_issues | length }} | {{ (v.image_findings | selectattr('severity', 'equalto', 'Critical') | list | length) if s.container_images else 'n/a' }} |
+| [AAP {{ v.version }}](./versions/{{ v.version }}/README.md) | {{ v.support_phase }} | {{ affecting | length if s.bulletins else 'n/a' }} | {{ v.advisories | length }} | {{ v.open_issues | length }} | [{{ v.all_open | length }}](./versions/{{ v.version }}/open-cves.md) | {{ (v.image_findings | selectattr('severity', 'equalto', 'Critical') | list | length) if s.container_images else 'n/a' }} |
 {% endfor %}
 {% if s.bulletins and md_generator_index.bulletins %}
 
