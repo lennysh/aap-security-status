@@ -746,27 +746,6 @@
           "severity": "Important"
         }
       ]
-    },
-    {
-      "advisories": [
-        "RHSA-2026:94101"
-      ],
-      "cves": [
-        {
-          "cve": "CVE-2026-111497",
-          "cvss3": 8.1,
-          "public_date": "2026-10-22",
-          "severity": "Important",
-          "summary": "brotli: Out-of-Bounds Write in Google Brotli Decoder"
-        }
-      ],
-      "release_date": "2026-11-02",
-      "severity_counts": [
-        {
-          "count": 1,
-          "severity": "Important"
-        }
-      ]
     }
   ],
   "bulletins": [
@@ -1384,7 +1363,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-02T20:55:29Z",
+  "last_updated": "2026-12-03T18:39:28Z",
   "open_issues": [
     {
       "cve": "CVE-2026-122299",
@@ -1480,10 +1459,6 @@
         {
           "package": "automation-gateway",
           "state": "Fix deferred"
-        },
-        {
-          "package": "automation-platform-ui",
-          "state": "Affected"
         }
       ]
     },

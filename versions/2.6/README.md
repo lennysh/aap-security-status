@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 2, 2026 at 20:55 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 3, 2026 at 18:39 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,7 +11,7 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.6 (last 90 days) | **3** |
-| [Fixes released](#fixes-released) (last 30 days) | **4** advisories |
+| [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **12** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **3** |
 
@@ -54,7 +54,6 @@ Advisories released in the last 30 days with fixes for AAP 2.6. Advisories with 
 | [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765) | 2026-11-20 | 54 (54 Important) |  |
 | [RHSA-2026:100715](https://access.redhat.com/errata/RHSA-2026:100715) | 2026-11-19 | 42 (42 Important) |  |
 | [RHSA-2026:99008](https://access.redhat.com/errata/RHSA-2026:99008), [RHSA-2026:99073](https://access.redhat.com/errata/RHSA-2026:99073) | 2026-11-11 | 4 (1 Critical, 3 Important) | [CVE-2026-110858](https://access.redhat.com/security/cve/CVE-2026-110858) |
-| [RHSA-2026:94101](https://access.redhat.com/errata/RHSA-2026:94101) | 2026-11-02 | 1 (1 Important) |  |
 
 ## New CVEs without a fix
 
@@ -65,7 +64,7 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-122299](https://access.redhat.com/security/cve/CVE-2026-122299) | Important | 8.8 | dulwich: Arbitrary code execution via duplicate tree header parsing | controller, lightspeed-chatbot (Affected) |  |
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | react-router: Application disruption via prototype pollution during data deserialization | gateway (Affected) | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-105929](https://access.redhat.com/security/cve/CVE-2026-105929) | Important | 8.1 | ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory | ansible-dev-tools, controller-operator, gateway-operator, hub, hub-operator, platform-resource-operator, platform-resource-runner (Affected) |  |
-| [CVE-2026-137199](https://access.redhat.com/security/cve/CVE-2026-137199) | Important | 8.1 | cross-spawn: Command injection on Windows when spawning batch files |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-137199](https://access.redhat.com/security/cve/CVE-2026-137199) | Important | 8.1 | cross-spawn: Command injection on Windows when spawning batch files |  | automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140097](https://access.redhat.com/security/cve/CVE-2026-140097) | Important | 8.1 | Vite: Remote code execution using `__vite-browser-external` virtual module | gateway (Affected) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-121520](https://access.redhat.com/security/cve/CVE-2026-121520) | Important | 7.9 | BuildKit: Privilege escalation via unauthorized extended file attribute modification | aap-must-gather, ee-supported, platform-resource-runner (Affected) |  |
 | [CVE-2026-119192](https://access.redhat.com/security/cve/CVE-2026-119192) | Important | 7.5 | node-forge: Cryptographic signature forgery via non-canonical digest encoding |  | automation-eda-controller (Fix deferred) |
@@ -229,10 +228,4 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | [CVE-2026-110856](https://access.redhat.com/security/cve/CVE-2026-110856) | Important | 7.5 | GitPython: Denial of Service via regular expression backtracking in date parsing |
 | [CVE-2026-110857](https://access.redhat.com/security/cve/CVE-2026-110857) | Important | 7.5 | GitPython: Arbitrary code execution via unsafe URL protocol handling |
 | [CVE-2026-110859](https://access.redhat.com/security/cve/CVE-2026-110859) | Important | 7.5 | GitPython: Arbitrary file read via argument injection in branch checkout |
-
-### RHSA-2026:94101 (2026-11-02)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-111497](https://access.redhat.com/security/cve/CVE-2026-111497) | Important | 8.1 | brotli: Out-of-Bounds Write in Google Brotli Decoder |
 
