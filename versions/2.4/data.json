@@ -1339,6 +1339,59 @@
       ]
     },
     {
+      "cve": "CVE-2026-144304",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-03",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "certifi: Removal of emSign root cerificate",
+      "unversioned_open": [
+        {
+          "package": "python-certifi",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-certifi",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-certifi",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-certifi",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-76844",
       "cvss3": 7.4,
       "fixes": [],
@@ -3530,7 +3583,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-04T06:47:30Z",
+  "last_updated": "2026-12-04T15:54:06Z",
   "open_issues": [
     {
       "cve": "CVE-2026-139996",
@@ -3738,6 +3791,57 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-144304",
+      "cvss3": 7.4,
+      "open": [
+        {
+          "package": "controller-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-03",
+      "severity": "Important",
+      "summary": "certifi: Removal of emSign root cerificate",
+      "unversioned_open": [
+        {
+          "package": "python-certifi",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-certifi",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-certifi",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-certifi",
+          "state": "Fix deferred"
         }
       ]
     },

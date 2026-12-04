@@ -4514,6 +4514,63 @@
       "unversioned_open": []
     },
     {
+      "cve": "CVE-2026-144304",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-03",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "certifi: Removal of emSign root cerificate",
+      "unversioned_open": [
+        {
+          "package": "python-certifi",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-certifi",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-certifi",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-certifi",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-26007",
       "cvss3": 7.4,
       "fixes": [
@@ -7215,7 +7272,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-04T06:47:30Z",
+  "last_updated": "2026-12-04T15:54:06Z",
   "open_issues": [
     {
       "cve": "CVE-2026-122299",
@@ -7465,6 +7522,61 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-144304",
+      "cvss3": 7.4,
+      "open": [
+        {
+          "package": "controller",
+          "state": "Affected"
+        },
+        {
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "eda-controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-03",
+      "severity": "Important",
+      "summary": "certifi: Removal of emSign root cerificate",
+      "unversioned_open": [
+        {
+          "package": "python-certifi",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-certifi",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-certifi",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-certifi",
+          "state": "Fix deferred"
         }
       ]
     },

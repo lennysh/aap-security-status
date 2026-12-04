@@ -3,12 +3,12 @@
 
 [← AAP 2.4 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 4, 2026 at 06:47 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 4, 2026 at 15:54 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**130** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**131** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
@@ -16,7 +16,7 @@ This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AA
 | :-- | --: | :-- |
 | [Affected](#affected) | 10 | Red Hat lists the AAP 2.4 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 3 | Red Hat is still assessing how it affects AAP 2.4. |
-| [Fix deferred](#fix-deferred) | 31 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
+| [Fix deferred](#fix-deferred) | 32 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
 | [Version not specified](#version-not-specified) | 86 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
 
 ## Affected
@@ -80,6 +80,7 @@ Affected, but no fix is currently planned. Red Hat may still fix it later.
 | [CVE-2026-115908](https://access.redhat.com/security/cve/CVE-2026-115908) | Important | 7.4 | 2026-10-26 | zip: Arbitrary file overwrite via improper symbolic link validation during extraction | ee-supported, lightspeed (Fix deferred) | automation-dashboard (Fix deferred) |  |
 | [CVE-2026-119190](https://access.redhat.com/security/cve/CVE-2026-119190) | Important | 7.4 | 2026-10-29 | node-forge: Server or client impersonation via improper handling of deprecated certificate extensions | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |  |
 | [CVE-2026-125336](https://access.redhat.com/security/cve/CVE-2026-125336) | Important | 7.4 | 2026-11-10 | node-forge: Certificate validation bypass via unenforced X.509 name constraints | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |  |
+| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Important | 7.4 | 2026-12-03 | certifi: Removal of emSign root cerificate | controller-operator, eda-controller-operator, hub-operator, lightspeed, lightspeed-operator, platform-resource-operator (Fix deferred) | python3.11-certifi, python3.12-certifi (Affected); python-certifi, python3x-certifi (Fix deferred) |  |
 | [CVE-2026-76844](https://access.redhat.com/security/cve/CVE-2026-76844) | Important | 7.4 | 2026-08-24 | webpack-dev-middleware: webpack-dev-middleware before 7.4.6 and 8.3.0 Path Traversal via Non-Slash-Terminated publicPath | lightspeed (Fix deferred) | automation-gateway (Fix deferred) |  |
 | [CVE-2026-41481](https://access.redhat.com/security/cve/CVE-2026-41481) | Important | 6.5 | 2026-04-24 | LangChain: Information Disclosure via Server-Side Request Forgery (SSRF) Redirect Bypass | lightspeed (Fix deferred) |  |  |
 | [CVE-2026-130644](https://access.redhat.com/security/cve/CVE-2026-130644) | Moderate | 8.1 | 2026-11-17 | ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path | controller-operator, eda-controller-operator, hub-operator, lightspeed-operator, platform-resource-operator (Fix deferred) |  |  |
