@@ -3,18 +3,18 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 3, 2026 at 20:35 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 4, 2026 at 06:47 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
 
 | | |
 | :-- | --: |
-| [Security bulletins](#security-bulletins) affecting AAP 2.6 (last 90 days) | **3** |
+| [Security bulletins](#security-bulletins) affecting AAP 2.6 (last 90 days) | **2** |
 | [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **12** |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **11** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **206** |
-| [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **3** |
+| [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
 
@@ -22,22 +22,20 @@ Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and abov
 
 [Red Hat Security Bulletins](https://access.redhat.com/security/vulnerabilities) from the last 90 days. Bulletins list the products that own the affected packages, so a RHEL package inside AAP images usually appears as RHEL only. The AAP 2.6 lines below come from Red Hat's CVE data and Container Catalog.
 
-- [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) **Critical** · 2026-11-18 · Ongoing: Heap overflow - nginx HTTP/2 ("NGINX2Root") (5 CVEs)
-    - Latest AAP 2.6 images that contain affected packages: controller, eda-controller-ui, gateway, hub-web, lightspeed, mcp-server. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
-    - RHEL is affected: update the RHEL hosts AAP runs on.
 - [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) **Critical** · 2026-10-20 · Ongoing: Certificate compromise - eMudhra (4 CVEs)
-    - Latest AAP 2.6 images that contain affected packages: controller, hub, receptor. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
+    - Latest AAP 2.6 images that contain affected packages: hub, receptor. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
     - RHEL is affected: update the RHEL hosts AAP runs on.
 - [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) **Important** · 2026-10-22 · Ongoing: Out-of-Bounds Write - Google Brotli Decoder ("node2shell") (1 CVE)
     - AAP 2.6 packages, [CVE-2026-111497](https://access.redhat.com/security/cve/CVE-2026-111497): fixed in [RHSA-2026:94101](https://access.redhat.com/errata/RHSA-2026:94101), [RHSA-2026:92856](https://access.redhat.com/errata/RHSA-2026:92856)
     - RHEL is affected: update the RHEL hosts AAP runs on.
 
-<details><summary>7 other bulletins where no AAP 2.6 packages or latest images were found affected</summary>
+<details><summary>8 other bulletins where no AAP 2.6 packages or latest images were found affected</summary>
 
 | Bulletin | Severity | Published | Title | RHEL affected |
 | :-- | :-- | :-- | :-- | :-- |
 | [RHSB-2026-021](https://access.redhat.com/security/vulnerabilities/RHSB-2026-021) | Critical | 2026-11-19 | One-byte heap overflow - ruby ("ruby2shell") | Yes, update RHEL hosts |
 | [RHSB-2026-020](https://access.redhat.com/security/vulnerabilities/RHSB-2026-020) | Critical | 2026-11-19 | Multiple vulnerabilities - PHP | Yes, update RHEL hosts |
+| [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) | Critical | 2026-11-18 | Heap overflow - nginx HTTP/2 ("NGINX2Root") | Yes, update RHEL hosts |
 | [RHSB-2026-018](https://access.redhat.com/security/vulnerabilities/RHSB-2026-018) | Critical | 2026-11-17 | Remote Code Execution via memory corruption on x86-64 systems - OpenJDK ("java4shell") | Yes, update RHEL hosts |
 | [RHSB-2026-017](https://access.redhat.com/security/vulnerabilities/RHSB-2026-017) | Critical | 2026-11-11 | Remote Code Execution - Apache HTTP Server | Yes, update RHEL hosts |
 | [RHSB-2026-014](https://access.redhat.com/security/vulnerabilities/RHSB-2026-014) | Important | 2026-11-07 | Multiple kernel vulnerabilities | Yes, update RHEL hosts |
@@ -67,7 +65,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-105929](https://access.redhat.com/security/cve/CVE-2026-105929) | Important | 8.1 | ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory | ansible-dev-tools, controller-operator, gateway-operator, hub, hub-operator, platform-resource-operator, platform-resource-runner (Affected) |  |
 | [CVE-2026-137199](https://access.redhat.com/security/cve/CVE-2026-137199) | Important | 8.1 | cross-spawn: Command injection on Windows when spawning batch files |  | automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140097](https://access.redhat.com/security/cve/CVE-2026-140097) | Important | 8.1 | Vite: Remote code execution using `__vite-browser-external` virtual module | gateway (Affected) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
-| [CVE-2026-121520](https://access.redhat.com/security/cve/CVE-2026-121520) | Important | 7.9 | BuildKit: Privilege escalation via unauthorized extended file attribute modification | aap-must-gather, ee-supported, platform-resource-runner (Affected) |  |
 | [CVE-2026-119192](https://access.redhat.com/security/cve/CVE-2026-119192) | Important | 7.5 | node-forge: Cryptographic signature forgery via non-canonical digest encoding |  | automation-eda-controller (Fix deferred) |
 | [CVE-2026-123817](https://access.redhat.com/security/cve/CVE-2026-123817) | Important | 7.5 | aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly | controller, lightspeed, lightspeed-chatbot (Affected) | automation-controller (Affected); python-aiohttp, python3.11-aiohttp, python3.12-aiohttp, python3x-aiohttp (Fix deferred) |
 | [CVE-2026-133245](https://access.redhat.com/security/cve/CVE-2026-133245) | Important | 7.5 | parse5: Denial of Service via malformed Unicode surrogate input |  | automation-platform-ui (Affected) |
@@ -81,11 +78,7 @@ CVEs that the [Red Hat Container Catalog](https://catalog.redhat.com/) reports f
 
 | CVE | Severity | Package | Bulletin | RHEL fix | Images |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [CVE-2026-113425](https://access.redhat.com/security/cve/CVE-2026-113425) | Critical | nginx | [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) | [RHSA-2026:100746](https://access.redhat.com/errata/RHSA-2026:100746) | controller, eda-controller-ui, gateway, hub-web, lightspeed, mcp-server |
-| [CVE-2026-123007](https://access.redhat.com/security/cve/CVE-2026-123007) | Critical | nginx | [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) | [RHSA-2026:100746](https://access.redhat.com/errata/RHSA-2026:100746) | controller, eda-controller-ui, gateway, hub-web, lightspeed, mcp-server |
-| [CVE-2026-123633](https://access.redhat.com/security/cve/CVE-2026-123633) | Critical | nginx | [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) | [RHSA-2026:100746](https://access.redhat.com/errata/RHSA-2026:100746) | controller, eda-controller-ui, gateway, hub-web, lightspeed, mcp-server |
-| [CVE-2026-123634](https://access.redhat.com/security/cve/CVE-2026-123634) | Important | nginx | [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) | [RHSA-2026:100746](https://access.redhat.com/errata/RHSA-2026:100746) | controller, eda-controller-ui, gateway, hub-web, lightspeed, mcp-server |
-| [CVE-2026-111943](https://access.redhat.com/security/cve/CVE-2026-111943) | Important | podman, skopeo | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) | [RHSA-2026:100640](https://access.redhat.com/errata/RHSA-2026:100640), [RHSA-2026:102296](https://access.redhat.com/errata/RHSA-2026:102296) | controller, hub, receptor |
+| [CVE-2026-111943](https://access.redhat.com/security/cve/CVE-2026-111943) | Important | podman, skopeo | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) | [RHSA-2026:100640](https://access.redhat.com/errata/RHSA-2026:100640), [RHSA-2026:102296](https://access.redhat.com/errata/RHSA-2026:102296) | hub, receptor |
 
 ### Current images
 
@@ -95,20 +88,20 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | :-- | :-- | :-- | --: | --: | --: | --: |
 | [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ansible-python-base-rhel9/66fed79feb1c4cfb6b222f01) | `1.0` | 2025-10-10 | 0 | 2 | 3 | 1 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ansible-python-toolkit-rhel9/66fed7a45e3bf84c50ffbf77) | `1.0` | 2025-10-10 | 0 | 2 | 5 | 1 |
-| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/controller-rhel9/68507584f3a84ed966231f1a) | `4.7` | 2026-11-20 | 3 | 55 | 30 | 1 |
-| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-minimal-rhel9/66fed7ad6ae4c44aa5de8c72) | `1.2` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-supported-rhel9/66fed7b3b603033a6460028a) | `1.2` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-rhel9/68507797be7c37069a4bbed9) | `1.2.15` | 2026-11-20 | 0 | 34 | 60 | 4 |
-| [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-ui-rhel9/685078d6f4093b6cf60b0838) | `1.2.15` | 2026-11-20 | 3 | 26 | 30 | 0 |
+| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/controller-rhel9/68507584f3a84ed966231f1a) | `4.7` | 2026-12-03 | 0 | 33 | 5 | 0 |
+| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-minimal-rhel9/66fed7ad6ae4c44aa5de8c72) | `1.2` | 2026-12-03 | 0 | 0 | 0 | 0 |
+| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-supported-rhel9/66fed7b3b603033a6460028a) | `1.2` | 2026-12-03 | 0 | 0 | 0 | 0 |
+| [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-rhel9/68507797be7c37069a4bbed9) | `1.2.15` | 2026-12-03 | 0 | 0 | 0 | 0 |
+| [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-ui-rhel9/685078d6f4093b6cf60b0838) | `1.2.15` | 2026-12-03 | 0 | 0 | 3 | 0 |
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ee-minimal-rhel9/66fed7d0f66c01ce12ade40c) | `2.0` | 2026-11-20 | 0 | 27 | 43 | 2 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ee-supported-rhel9/66fed7d69bed203587475579) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [gateway-proxy](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/gateway-proxy-rhel9/6850793512b8d56a95ce4ef7) | `2.6` | 2026-11-20 | 0 | 22 | 26 | 0 |
-| [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/gateway-rhel9/68507981031b575063a77f4d) | `2.6` | 2026-11-20 | 3 | 55 | 29 | 0 |
+| [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/gateway-rhel9/68507981031b575063a77f4d) | `2.6` | 2026-12-03 | 0 | 4 | 9 | 0 |
 | [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/hub-rhel9/68507a333db5bf4138e3664b) | `4.11` | 2026-11-20 | 0 | 34 | 46 | 2 |
-| [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/hub-web-rhel9/68507ac93db5bf4138e3691c) | `4.11` | 2026-11-20 | 3 | 38 | 63 | 3 |
+| [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/hub-web-rhel9/68507ac93db5bf4138e3691c) | `4.11` | 2026-12-03 | 0 | 0 | 3 | 0 |
 | [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/lightspeed-chatbot-rhel9/68507b197df194ef60771596) | `2.6.20261116` | 2026-11-20 | 0 | 23 | 29 | 0 |
-| [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/lightspeed-rhel9/68507b6051c3edd7dbce9887) | `2.6` | 2026-11-20 | 3 | 29 | 42 | 1 |
-| [mcp-server](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-server-rhel9/6ab6920b4b12335f4151f33f) | `2.6.20261116` | 2026-11-20 | 3 | 41 | 52 | 3 |
+| [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/lightspeed-rhel9/68507b6051c3edd7dbce9887) | `2.6` | 2026-12-03 | 0 | 0 | 3 | 0 |
+| [mcp-server](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-server-rhel9/6ab6920b4b12335f4151f33f) | `2.6.20261116` | 2026-12-03 | 0 | 9 | 9 | 0 |
 | [mcp-tools](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-tools-rhel9/687f9784947c92cf1233f2a6) | `2.6` | 2026-11-20 | 0 | 27 | 41 | 0 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/platform-resource-runner-rhel9/68507c45031b575063a78d24) | `2.6` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/receptor-rhel9/68507c9b6546ffdb072a0fea) | `1.6` | 2026-11-20 | 0 | 29 | 30 | 0 |

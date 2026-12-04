@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 3, 2026 at 20:35 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 4, 2026 at 06:47 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -12,7 +12,7 @@
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.5 (last 90 days) | **2** |
 | [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **12** |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **11** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **152** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
@@ -66,7 +66,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-105929](https://access.redhat.com/security/cve/CVE-2026-105929) | Important | 8.1 | ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory | ansible-dev-tools, de-minimal, eda-controller, ee-minimal, hub (Fix deferred) |  |
 | [CVE-2026-137199](https://access.redhat.com/security/cve/CVE-2026-137199) | Important | 8.1 | cross-spawn: Command injection on Windows when spawning batch files |  | automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140097](https://access.redhat.com/security/cve/CVE-2026-140097) | Important | 8.1 | Vite: Remote code execution using `__vite-browser-external` virtual module |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
-| [CVE-2026-121520](https://access.redhat.com/security/cve/CVE-2026-121520) | Important | 7.9 | BuildKit: Privilege escalation via unauthorized extended file attribute modification | aap-must-gather, ee-supported (Fix deferred) |  |
 | [CVE-2026-119192](https://access.redhat.com/security/cve/CVE-2026-119192) | Important | 7.5 | node-forge: Cryptographic signature forgery via non-canonical digest encoding |  | automation-eda-controller (Fix deferred) |
 | [CVE-2026-123817](https://access.redhat.com/security/cve/CVE-2026-123817) | Important | 7.5 | aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly | controller, ee-supported, lightspeed, lightspeed-chatbot, platform-resource-runner (Fix deferred) | automation-controller (Affected); python-aiohttp, python3.11-aiohttp, python3.12-aiohttp, python3x-aiohttp (Fix deferred) |
 | [CVE-2026-126297](https://access.redhat.com/security/cve/CVE-2026-126297) | Important | 7.5 | nltk: Denial of Service via nested span rescans in ConllCorpusReader | lightspeed-chatbot (Fix deferred) |  |

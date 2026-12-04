@@ -6756,14 +6756,7 @@
     },
     {
       "aap": {
-        "images": [
-          "controller",
-          "eda-controller-ui",
-          "gateway",
-          "hub-web",
-          "lightspeed",
-          "mcp-server"
-        ],
+        "images": [],
         "images_checked": true,
         "product": [],
         "rhel_listed": true,
@@ -6901,7 +6894,6 @@
     {
       "aap": {
         "images": [
-          "controller",
           "hub",
           "receptor"
         ],
@@ -6953,112 +6945,11 @@
     {
       "aap_tracked": false,
       "bulletins": [
-        "RHSB-2026-019"
-      ],
-      "cve": "CVE-2026-113425",
-      "cvss3": 8.1,
-      "images": [
-        "controller",
-        "eda-controller-ui",
-        "gateway",
-        "hub-web",
-        "lightspeed",
-        "mcp-server"
-      ],
-      "packages": [
-        "nginx"
-      ],
-      "public_date": "2026-11-18",
-      "rhel_advisories": [
-        "RHSA-2026:100746"
-      ],
-      "severity": "Critical",
-      "summary": "nginx: NGINX use-after-free in worker process in the mail proxy server"
-    },
-    {
-      "aap_tracked": false,
-      "bulletins": [
-        "RHSB-2026-019"
-      ],
-      "cve": "CVE-2026-123007",
-      "cvss3": 8.1,
-      "images": [
-        "controller",
-        "eda-controller-ui",
-        "gateway",
-        "hub-web",
-        "lightspeed",
-        "mcp-server"
-      ],
-      "packages": [
-        "nginx"
-      ],
-      "public_date": "2026-11-18",
-      "rhel_advisories": [
-        "RHSA-2026:100746"
-      ],
-      "severity": "Critical",
-      "summary": "nginx: NGINX flow control window overflow in HTTP/2"
-    },
-    {
-      "aap_tracked": false,
-      "bulletins": [
-        "RHSB-2026-019"
-      ],
-      "cve": "CVE-2026-123633",
-      "cvss3": 8.1,
-      "images": [
-        "controller",
-        "eda-controller-ui",
-        "gateway",
-        "hub-web",
-        "lightspeed",
-        "mcp-server"
-      ],
-      "packages": [
-        "nginx"
-      ],
-      "public_date": "2026-11-18",
-      "rhel_advisories": [
-        "RHSA-2026:100746"
-      ],
-      "severity": "Critical",
-      "summary": "nginx: NGINX use-after-free in worker process when using HTTP/2"
-    },
-    {
-      "aap_tracked": false,
-      "bulletins": [
-        "RHSB-2026-019"
-      ],
-      "cve": "CVE-2026-123634",
-      "cvss3": 8.1,
-      "images": [
-        "controller",
-        "eda-controller-ui",
-        "gateway",
-        "hub-web",
-        "lightspeed",
-        "mcp-server"
-      ],
-      "packages": [
-        "nginx"
-      ],
-      "public_date": "2026-11-18",
-      "rhel_advisories": [
-        "RHSA-2026:100746"
-      ],
-      "severity": "Important",
-      "summary": "nginx: NGINX use-after-free condition in the resolver"
-    },
-    {
-      "aap_tracked": false,
-      "bulletins": [
         "RHSB-2026-012"
       ],
       "cve": "CVE-2026-111943",
       "cvss3": 6.8,
       "images": [
-        "controller",
         "hub",
         "receptor"
       ],
@@ -7105,12 +6996,12 @@
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/controller-rhel9/68507584f3a84ed966231f1a",
       "counts": {
-        "Critical": 3,
-        "Important": 55,
-        "Low": 1,
-        "Moderate": 30
+        "Critical": 0,
+        "Important": 33,
+        "Low": 0,
+        "Moderate": 5
       },
-      "created": "2026-11-20",
+      "created": "2026-12-03",
       "name": "controller",
       "repository": "ansible-automation-platform-26/controller-rhel9",
       "tag": "4.7"
@@ -7123,7 +7014,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-03",
       "name": "de-minimal",
       "repository": "ansible-automation-platform-26/de-minimal-rhel9",
       "tag": "1.2"
@@ -7136,7 +7027,7 @@
         "Low": 0,
         "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-03",
       "name": "de-supported",
       "repository": "ansible-automation-platform-26/de-supported-rhel9",
       "tag": "1.2"
@@ -7145,11 +7036,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-rhel9/68507797be7c37069a4bbed9",
       "counts": {
         "Critical": 0,
-        "Important": 34,
-        "Low": 4,
-        "Moderate": 60
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 0
       },
-      "created": "2026-11-20",
+      "created": "2026-12-03",
       "name": "eda-controller",
       "repository": "ansible-automation-platform-26/eda-controller-rhel9",
       "tag": "1.2.15"
@@ -7157,12 +7048,12 @@
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-ui-rhel9/685078d6f4093b6cf60b0838",
       "counts": {
-        "Critical": 3,
-        "Important": 26,
+        "Critical": 0,
+        "Important": 0,
         "Low": 0,
-        "Moderate": 30
+        "Moderate": 3
       },
-      "created": "2026-11-20",
+      "created": "2026-12-03",
       "name": "eda-controller-ui",
       "repository": "ansible-automation-platform-26/eda-controller-ui-rhel9",
       "tag": "1.2.15"
@@ -7209,12 +7100,12 @@
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/gateway-rhel9/68507981031b575063a77f4d",
       "counts": {
-        "Critical": 3,
-        "Important": 55,
+        "Critical": 0,
+        "Important": 4,
         "Low": 0,
-        "Moderate": 29
+        "Moderate": 9
       },
-      "created": "2026-11-20",
+      "created": "2026-12-03",
       "name": "gateway",
       "repository": "ansible-automation-platform-26/gateway-rhel9",
       "tag": "2.6"
@@ -7235,12 +7126,12 @@
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/hub-web-rhel9/68507ac93db5bf4138e3691c",
       "counts": {
-        "Critical": 3,
-        "Important": 38,
-        "Low": 3,
-        "Moderate": 63
+        "Critical": 0,
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 3
       },
-      "created": "2026-11-20",
+      "created": "2026-12-03",
       "name": "hub-web",
       "repository": "ansible-automation-platform-26/hub-web-rhel9",
       "tag": "4.11"
@@ -7261,12 +7152,12 @@
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/lightspeed-rhel9/68507b6051c3edd7dbce9887",
       "counts": {
-        "Critical": 3,
-        "Important": 29,
-        "Low": 1,
-        "Moderate": 42
+        "Critical": 0,
+        "Important": 0,
+        "Low": 0,
+        "Moderate": 3
       },
-      "created": "2026-11-20",
+      "created": "2026-12-03",
       "name": "lightspeed",
       "repository": "ansible-automation-platform-26/lightspeed-rhel9",
       "tag": "2.6"
@@ -7274,12 +7165,12 @@
     {
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-server-rhel9/6ab6920b4b12335f4151f33f",
       "counts": {
-        "Critical": 3,
-        "Important": 41,
-        "Low": 3,
-        "Moderate": 52
+        "Critical": 0,
+        "Important": 9,
+        "Low": 0,
+        "Moderate": 9
       },
-      "created": "2026-11-20",
+      "created": "2026-12-03",
       "name": "mcp-server",
       "repository": "ansible-automation-platform-26/mcp-server-rhel9",
       "tag": "2.6.20261116"
@@ -7324,7 +7215,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-03T20:35:06Z",
+  "last_updated": "2026-12-04T06:47:30Z",
   "open_issues": [
     {
       "cve": "CVE-2026-122299",
@@ -7453,28 +7344,6 @@
           "state": "Affected"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-121520",
-      "cvss3": 7.9,
-      "open": [
-        {
-          "package": "aap-must-gather",
-          "state": "Affected"
-        },
-        {
-          "package": "ee-supported",
-          "state": "Affected"
-        },
-        {
-          "package": "platform-resource-runner",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-11-03",
-      "severity": "Important",
-      "summary": "BuildKit: Privilege escalation via unauthorized extended file attribute modification",
-      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-119192",

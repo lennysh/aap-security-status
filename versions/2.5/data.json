@@ -4676,7 +4676,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-03T20:35:06Z",
+  "last_updated": "2026-12-04T06:47:30Z",
   "open_issues": [
     {
       "cve": "CVE-2026-139996",
@@ -4769,24 +4769,6 @@
           "state": "Affected"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-121520",
-      "cvss3": 7.9,
-      "open": [
-        {
-          "package": "aap-must-gather",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "ee-supported",
-          "state": "Fix deferred"
-        }
-      ],
-      "public_date": "2026-11-03",
-      "severity": "Important",
-      "summary": "BuildKit: Privilege escalation via unauthorized extended file attribute modification",
-      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-119192",
