@@ -4557,14 +4557,6 @@
           "state": "Fix deferred"
         },
         {
-          "package": "python3.11-certifi",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-certifi",
-          "state": "Affected"
-        },
-        {
           "package": "python3x-certifi",
           "state": "Fix deferred"
         }
@@ -6137,6 +6129,22 @@
       ]
     },
     {
+      "cve": "CVE-2026-138000",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-05",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "undici: Denial of Service via unhandled exception during request retry handling",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-25639",
       "cvss3": 7.5,
       "fixes": [
@@ -6583,6 +6591,22 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139849",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-05",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "undici: Man-in-the-middle traffic interception via improper TLS configuration handling",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
         }
       ]
     },
@@ -7272,26 +7296,8 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-04T15:54:06Z",
+  "last_updated": "2026-12-05T16:19:56Z",
   "open_issues": [
-    {
-      "cve": "CVE-2026-122299",
-      "cvss3": 8.8,
-      "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-11-04",
-      "severity": "Important",
-      "summary": "dulwich: Arbitrary code execution via duplicate tree header parsing",
-      "unversioned_open": []
-    },
     {
       "cve": "CVE-2026-139996",
       "cvss3": 8.2,
@@ -7500,6 +7506,20 @@
       ]
     },
     {
+      "cve": "CVE-2026-138000",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-05",
+      "severity": "Important",
+      "summary": "undici: Denial of Service via unhandled exception during request retry handling",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-125336",
       "cvss3": 7.4,
       "open": [],
@@ -7522,6 +7542,20 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139849",
+      "cvss3": 7.4,
+      "open": [],
+      "public_date": "2026-12-05",
+      "severity": "Important",
+      "summary": "undici: Man-in-the-middle traffic interception via improper TLS configuration handling",
+      "unversioned_open": [
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
         }
       ]
     },
@@ -7565,14 +7599,6 @@
         {
           "package": "python-certifi",
           "state": "Fix deferred"
-        },
-        {
-          "package": "python3.11-certifi",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-certifi",
-          "state": "Affected"
         },
         {
           "package": "python3x-certifi",

@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Full Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 4, 2026 at 15:54 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 5, 2026 at 16:19 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -12,8 +12,8 @@
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.7 (last 90 days) | **2** |
 | [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **12** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **211** |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **13** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **213** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -60,7 +60,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 
 | CVE | Severity | CVSS | Summary | Open in AAP 2.7 | Version not specified |
 | :-- | :-- | --: | :-- | :-- | :-- |
-| [CVE-2026-122299](https://access.redhat.com/security/cve/CVE-2026-122299) | Important | 8.8 | dulwich: Arbitrary code execution via duplicate tree header parsing | controller (Affected) |  |
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | react-router: Application disruption via prototype pollution during data deserialization | gateway (Affected) | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-105929](https://access.redhat.com/security/cve/CVE-2026-105929) | Important | 8.1 | ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory | aap-cloud-billing-operator, ansible-dev-tools, ansible-devspaces, controller-operator, gateway-operator, hub, hub-operator, metrics-service-operator, platform-resource-operator, platform-resource-runner (Affected) |  |
 | [CVE-2026-137199](https://access.redhat.com/security/cve/CVE-2026-137199) | Important | 8.1 | cross-spawn: Command injection on Windows when spawning batch files |  | automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
@@ -69,8 +68,10 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-123817](https://access.redhat.com/security/cve/CVE-2026-123817) | Important | 7.5 | aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly | controller, lightspeed, lightspeed-chatbot (Affected) | automation-controller (Affected); python-aiohttp, python3.11-aiohttp, python3.12-aiohttp, python3x-aiohttp (Fix deferred) |
 | [CVE-2026-133245](https://access.redhat.com/security/cve/CVE-2026-133245) | Important | 7.5 | parse5: Denial of Service via malformed Unicode surrogate input |  | automation-platform-ui (Affected) |
 | [CVE-2026-134813](https://access.redhat.com/security/cve/CVE-2026-134813) | Important | 7.5 | websocket-driver: Denial of Service via decompression bomb |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-125336](https://access.redhat.com/security/cve/CVE-2026-125336) | Important | 7.4 | node-forge: Certificate validation bypass via unenforced X.509 name constraints |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
-| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Important | 7.4 | certifi: Removal of emSign root cerificate | controller, controller-operator, eda-controller-operator, gateway-operator, hub-operator, lightspeed-operator, metrics-service-operator, platform-resource-operator (Affected) | python3.11-certifi, python3.12-certifi (Affected); python-certifi, python3x-certifi (Fix deferred) |
+| [CVE-2026-139849](https://access.redhat.com/security/cve/CVE-2026-139849) | Important | 7.4 | undici: Man-in-the-middle traffic interception via improper TLS configuration handling |  | automation-platform-ui (Under investigation) |
+| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Important | 7.4 | certifi: Removal of emSign root cerificate | controller, controller-operator, eda-controller-operator, gateway-operator, hub-operator, lightspeed-operator, metrics-service-operator, platform-resource-operator (Affected) | python-certifi, python3x-certifi (Fix deferred) |
 | [CVE-2026-130644](https://access.redhat.com/security/cve/CVE-2026-130644) | Moderate | 8.1 | ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path | aap-cloud-billing-operator, ansible-dev-tools, ansible-devspaces, controller-operator, ee-control-plane, gateway-operator, hub, hub-operator, metrics-service-operator, platform-resource-operator, platform-resource-runner (Affected) |  |
 
 ## Inherited from RHEL packages in current images
