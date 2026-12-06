@@ -132,12 +132,12 @@
       "id": "RHSB-2026-016",
       "nickname": "",
       "severity": "Critical",
-      "status": "Ongoing",
+      "status": "Resolved",
       "title": "Use-after-free - Linux kernel IPv4",
       "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-016"
     }
   ],
-  "last_updated": "2026-12-05T16:19:56Z",
+  "last_updated": "2026-12-06T16:20:46Z",
   "settings": {
     "bulletins": true,
     "container_images": true,
