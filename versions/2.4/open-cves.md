@@ -3,12 +3,12 @@
 
 [← AAP 2.4 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 6, 2026 at 16:20 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 7, 2026 at 17:27 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**133** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**134** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
@@ -17,7 +17,7 @@ This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AA
 | [Affected](#affected) | 10 | Red Hat lists the AAP 2.4 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 3 | Red Hat is still assessing how it affects AAP 2.4. |
 | [Fix deferred](#fix-deferred) | 32 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
-| [Version not specified](#version-not-specified) | 88 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
+| [Version not specified](#version-not-specified) | 89 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
 
 ## Affected
 
@@ -98,6 +98,7 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2025-59682](https://access.redhat.com/security/cve/CVE-2025-59682) | Important | 8.8 | 2025-10-01 | django: Potential partial directory-traversal via archive.extract() | python-django (Affected) |
 | [CVE-2025-61140](https://access.redhat.com/security/cve/CVE-2025-61140) | Important | 8.8 | 2026-01-28 | jsonpath: Prototype Pollution vulnerability in the value function | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-115895](https://access.redhat.com/security/cve/CVE-2026-115895) | Important | 8.8 | 2026-10-23 | happy-dom: Arbitrary code execution via unvalidated ECMAScript Module import alias | automation-gateway (Fix deferred) |
+| [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | 2026-12-02 | django: Server-side file-write via `RasterField` assignment | automation-controller, python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |
 | [CVE-2026-15307](https://access.redhat.com/security/cve/CVE-2026-15307) | Important | 8.8 | 2026-08-04 | django: Remote code execution via GeoDjango spatial lookups | automation-dashboard (Affected) |
 | [CVE-2026-29063](https://access.redhat.com/security/cve/CVE-2026-29063) | Important | 8.8 | 2026-03-06 | Immutable.js: Arbitrary code execution via Prototype Pollution | automation-dashboard (Affected) |
 | [CVE-2026-35029](https://access.redhat.com/security/cve/CVE-2026-35029) | Important | 8.8 | 2026-04-06 | litellm: Remote code execution and privilege escalation via unrestricted proxy configuration endpoint | lightspeed-chatbot (Affected) |

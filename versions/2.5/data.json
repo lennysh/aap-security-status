@@ -2526,6 +2526,34 @@
       ]
     },
     {
+      "cve": "CVE-2026-124827",
+      "cvss3": 8.8,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-02",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "django: Server-side file-write via `RasterField` assignment",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python-django",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-django",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-29063",
       "cvss3": 8.8,
       "fixes": [],
@@ -4498,7 +4526,7 @@
         "Critical": 0,
         "Important": 35,
         "Low": 1,
-        "Moderate": 6
+        "Moderate": 7
       },
       "created": "2026-12-01",
       "name": "controller",
@@ -4511,7 +4539,7 @@
         "Critical": 0,
         "Important": 19,
         "Low": 1,
-        "Moderate": 10
+        "Moderate": 11
       },
       "created": "2026-12-01",
       "name": "de-minimal",
@@ -4537,7 +4565,7 @@
         "Critical": 0,
         "Important": 19,
         "Low": 1,
-        "Moderate": 10
+        "Moderate": 11
       },
       "created": "2026-12-01",
       "name": "de-supported",
@@ -4563,7 +4591,7 @@
         "Critical": 0,
         "Important": 25,
         "Low": 4,
-        "Moderate": 30
+        "Moderate": 31
       },
       "created": "2026-11-20",
       "name": "eda-controller",
@@ -4576,7 +4604,7 @@
         "Critical": 0,
         "Important": 19,
         "Low": 1,
-        "Moderate": 15
+        "Moderate": 16
       },
       "created": "2026-12-01",
       "name": "eda-controller-ui",
@@ -4589,7 +4617,7 @@
         "Critical": 0,
         "Important": 19,
         "Low": 4,
-        "Moderate": 25
+        "Moderate": 26
       },
       "created": "2026-11-20",
       "name": "ee-minimal",
@@ -4641,7 +4669,7 @@
         "Critical": 0,
         "Important": 17,
         "Low": 3,
-        "Moderate": 19
+        "Moderate": 20
       },
       "created": "2026-11-20",
       "name": "gateway-proxy",
@@ -4654,7 +4682,7 @@
         "Critical": 0,
         "Important": 46,
         "Low": 1,
-        "Moderate": 10
+        "Moderate": 11
       },
       "created": "2026-12-01",
       "name": "gateway",
@@ -4667,7 +4695,7 @@
         "Critical": 0,
         "Important": 27,
         "Low": 4,
-        "Moderate": 30
+        "Moderate": 31
       },
       "created": "2026-11-20",
       "name": "hub",
@@ -4680,7 +4708,7 @@
         "Critical": 0,
         "Important": 19,
         "Low": 1,
-        "Moderate": 15
+        "Moderate": 16
       },
       "created": "2026-12-01",
       "name": "hub-web",
@@ -4706,7 +4734,7 @@
         "Critical": 0,
         "Important": 15,
         "Low": 0,
-        "Moderate": 7
+        "Moderate": 8
       },
       "created": "2026-12-01",
       "name": "lightspeed",
@@ -4732,7 +4760,7 @@
         "Critical": 0,
         "Important": 22,
         "Low": 3,
-        "Moderate": 27
+        "Moderate": 28
       },
       "created": "2026-11-20",
       "name": "receptor",
@@ -4740,8 +4768,34 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-06T16:20:46Z",
+  "last_updated": "2026-12-07T17:27:58Z",
   "open_issues": [
+    {
+      "cve": "CVE-2026-124827",
+      "cvss3": 8.8,
+      "open": [],
+      "public_date": "2026-12-02",
+      "severity": "Important",
+      "summary": "django: Server-side file-write via `RasterField` assignment",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-dashboard",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python-django",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-django",
+          "state": "Affected"
+        }
+      ]
+    },
     {
       "cve": "CVE-2026-139996",
       "cvss3": 8.2,

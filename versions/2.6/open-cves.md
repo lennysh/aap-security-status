@@ -3,18 +3,18 @@
 
 [← AAP 2.6 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 6, 2026 at 16:20 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 7, 2026 at 17:27 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**209** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**211** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 136 | Red Hat lists the AAP 2.6 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 138 | Red Hat lists the AAP 2.6 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 4 | Red Hat is still assessing how it affects AAP 2.6. |
 | [Fix deferred](#fix-deferred) | 3 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
 | [Version not specified](#version-not-specified) | 66 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
@@ -29,6 +29,7 @@ Red Hat lists the AAP 2.6 package or image as affected. A fix is expected.
 | [CVE-2026-33186](https://access.redhat.com/security/cve/CVE-2026-33186) | Important | 9.1 | 2026-03-20 | gRPC-Go: Authorization bypass due to improper HTTP/2 path validation | aap-cloud-billing-operator, controller-operator, eda-controller-operator, gateway-operator, hub-operator, lightspeed-operator, platform-resource-operator (Affected) |  |  |
 | [CVE-2026-116672](https://access.redhat.com/security/cve/CVE-2026-116672) | Important | 8.8 | 2026-10-27 | authlib: Authorization bypass via missing client token verification | lightspeed-chatbot (Affected) |  |  |
 | [CVE-2026-122299](https://access.redhat.com/security/cve/CVE-2026-122299) | Important | 8.8 | 2026-11-04 | dulwich: Arbitrary code execution via duplicate tree header parsing | controller, lightspeed-chatbot (Affected) |  |  |
+| [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | 2026-12-02 | django: Server-side file-write via `RasterField` assignment | controller, eda-controller, hub, lightspeed (Affected) | automation-controller, python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |  |
 | [CVE-2026-15307](https://access.redhat.com/security/cve/CVE-2026-15307) | Important | 8.8 | 2026-08-04 | django: Remote code execution via GeoDjango spatial lookups | ansible-dev-tools (Affected) | automation-dashboard (Affected) | [RHSA-2026:71179](https://access.redhat.com/errata/RHSA-2026:71179), [RHSA-2026:59155](https://access.redhat.com/errata/RHSA-2026:59155), [RHSA-2026:59136](https://access.redhat.com/errata/RHSA-2026:59136) |
 | [CVE-2026-42203](https://access.redhat.com/security/cve/CVE-2026-42203) | Important | 8.8 | 2026-05-08 | litellm: Arbitrary code execution via unsandboxed prompt templates | lightspeed-chatbot (Affected) |  |  |
 | [CVE-2026-42305](https://access.redhat.com/security/cve/CVE-2026-42305) | Important | 8.8 | 2026-06-10 | dulwich: Remote Code Execution via Malicious Git Repository | controller (Affected) |  |  |
@@ -111,6 +112,7 @@ Red Hat lists the AAP 2.6 package or image as affected. A fix is expected.
 | [CVE-2026-119197](https://access.redhat.com/security/cve/CVE-2026-119197) | Important | 7.5 | 2026-10-29 | pyasn1: Denial of Service via quadratic complexity in binary REAL decoding | controller, controller-operator, eda-controller-operator, ee-supported, gateway-operator, hub, hub-operator, lightspeed-chatbot, lightspeed-operator, platform-resource-operator (Affected) | automation-controller, python3.12-pyasn1 (Affected); python3x-pyasn1 (Fix deferred) | [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765) |
 | [CVE-2026-119283](https://access.redhat.com/security/cve/CVE-2026-119283) | Important | 7.5 | 2026-10-29 | joserfc: Denial of Service via unbounded recipient processing during JWE decryption | lightspeed-chatbot (Affected) |  |  |
 | [CVE-2026-123817](https://access.redhat.com/security/cve/CVE-2026-123817) | Important | 7.5 | 2026-11-09 | aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly | controller, lightspeed, lightspeed-chatbot (Affected) | automation-controller (Affected); python-aiohttp, python3.11-aiohttp, python3.12-aiohttp, python3x-aiohttp (Fix deferred) |  |
+| [CVE-2026-145672](https://access.redhat.com/security/cve/CVE-2026-145672) | Important | 7.5 | 2026-12-06 | litellm: BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy | lightspeed-chatbot (Affected) |  |  |
 | [CVE-2026-16221](https://access.redhat.com/security/cve/CVE-2026-16221) | Important | 7.5 | 2026-07-19 | fast-uri: Security policy bypass due to URL parsing inconsistency | gateway (Affected) | automation-platform-ui (Affected); automation-gateway (Fix deferred) |  |
 | [CVE-2026-21226](https://access.redhat.com/security/cve/CVE-2026-21226) | Important | 7.5 | 2026-01-13 | azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability | controller, ee-supported (Affected) | python3.12-azure-core (Fix deferred) | [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765) |
 | [CVE-2026-21441](https://access.redhat.com/security/cve/CVE-2026-21441) | Important | 7.5 | 2026-01-07 | urllib3: urllib3 vulnerable to decompression-bomb safeguard bypass when following HTTP redirects (streaming API) | aap-cloud-billing, ansible-dev-tools, controller, eda-controller-ui, ee-minimal, ee-supported, hub-web, platform-resource-runner (Affected) | aoc-azure-aap-installer, automation-controller, ee-minimal, python3.11-urllib3 (Affected) | [RHSA-2026:3960](https://access.redhat.com/errata/RHSA-2026:3960), [RHSA-2026:1596](https://access.redhat.com/errata/RHSA-2026:1596) |
