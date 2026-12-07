@@ -18,11 +18,11 @@ A daily, per-version summary of security information for Red Hat Ansible Automat
 Click a version to see its details. Each version also has a machine-readable `data.json`.
 
 [comment]: <> (BEGIN Ansible Managed)
-🕒 **Last updated:** December 7, 2026 at 17:27 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 7, 2026 at 20:44 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 | Version (click for details) | Support phase | Bulletins affecting it (90 days) | Fixes released (30 days) | New CVEs without a fix (30 days) | All open CVEs | Critical CVEs in current images |
 | :-- | :-- | --: | --: | --: | --: | --: |
-| [AAP 2.7](./versions/2.7/README.md) | Full Support | 2 | 3 | 15 | [215](./versions/2.7/open-cves.md) | 0 |
+| [AAP 2.7](./versions/2.7/README.md) | Full Support | 1 | 3 | 15 | [215](./versions/2.7/open-cves.md) | 0 |
 | [AAP 2.6](./versions/2.6/README.md) | Maintenance Support | 2 | 3 | 15 | [211](./versions/2.6/open-cves.md) | 0 |
 | [AAP 2.5](./versions/2.5/README.md) | Maintenance Support | 2 | 5 | 15 | [155](./versions/2.5/open-cves.md) | 0 |
 | [AAP 2.4](./versions/2.4/README.md) | Maintenance Support | 2 | 2 | 13 | [134](./versions/2.4/open-cves.md) | 0 |
@@ -41,7 +41,7 @@ Whether each bulletin affects the latest AAP images or AAP packages, per version
 | [RHSB-2026-014](https://access.redhat.com/security/vulnerabilities/RHSB-2026-014) Multiple kernel vulnerabilities | Important | 2026-11-07 | Not found | Not found | Not found | Not found |
 | [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) Out-of-Bounds Write - Google Brotli Decoder ("node2shell") | Important | 2026-10-22 | ✅ Fixed in AAP packages | ✅ Fixed in AAP packages | ✅ Fixed in AAP packages | ✅ Fixed in AAP packages |
 | [RHSB-2026-013](https://access.redhat.com/security/vulnerabilities/RHSB-2026-013) Request handling memory corruption - php ("php2shell") | Important | 2026-10-21 | Not found | Not found | Not found | Not found |
-| [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) Certificate compromise - eMudhra | Critical | 2026-10-20 | ⚠️ 2 images | ⚠️ 2 images | ⚠️ 1 image | ⚠️ 1 image |
+| [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) Certificate compromise - eMudhra | Critical | 2026-10-20 | Not found | ⚠️ 2 images | ⚠️ 1 image | ⚠️ 1 image |
 | [RHSB-2026-016](https://access.redhat.com/security/vulnerabilities/RHSB-2026-016) Use-after-free - Linux kernel IPv4 | Critical | 2026-10-15 | Not found | Not found | Not found | Not found |
 
 ⚠️ *N images*: the latest AAP images for that version still contain affected packages. ⚠️ *Open* / ✅ *Fixed in AAP packages*: Red Hat lists AAP packages for the bulletin's CVEs. *Not found*: neither applies. That is not a Red Hat "Not affected" assessment, and RHEL hosts may still need the RHEL update.
