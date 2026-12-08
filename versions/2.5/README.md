@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 8, 2026 at 14:20 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 8, 2026 at 19:29 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -96,25 +96,25 @@ The latest `amd64` image in each `ansible-automation-platform-25/*` repository, 
 | [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ansible-python-base-rhel9/650a566671ef4510aa48463c) | `1.0.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ansible-python-toolkit-rhel8/650a56689f16fe13e6c1d1f9) | `1.0.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ansible-python-toolkit-rhel9/650a5669f13c88d35568baae) | `1.0.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b) | `4.6` | 2026-12-01 | 0 | 35 | 7 | 1 |
+| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b) | `4.6` | 2026-12-01 | 0 | 34 | 7 | 1 |
 | [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel8/650a5671acdb2bef1d5d3a3b) | `1.1` | 2026-12-01 | 0 | 19 | 11 | 1 |
-| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab) | `1.1` | 2026-12-01 | 0 | 7 | 11 | 0 |
+| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab) | `1.1` | 2026-12-01 | 0 | 9 | 12 | 0 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel8/650a5673404cc95b7471f128) | `1.1` | 2026-12-01 | 0 | 19 | 11 | 1 |
-| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729) | `1.1` | 2026-12-01 | 0 | 7 | 11 | 0 |
+| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729) | `1.1` | 2026-12-01 | 0 | 9 | 12 | 0 |
 | [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-rhel8/650a56769f16fe13e6c1d254) | `1.1.23` | 2026-11-20 | 0 | 25 | 32 | 4 |
 | [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-ui-rhel8/650a5677263d8f17a6eed92c) | `1.1.23` | 2026-12-01 | 0 | 19 | 16 | 1 |
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel8/650a567e04a8acbe9995c67e) | `2.0` | 2026-11-20 | 0 | 19 | 26 | 4 |
-| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel9/650a567e82adff7ec49ffba5) | `2.0` | 2026-11-20 | 0 | 29 | 52 | 4 |
+| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel9/650a567e82adff7ec49ffba5) | `2.0` | 2026-11-20 | 0 | 29 | 53 | 5 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-supported-rhel8/650a568071ef4510aa484727) | `2.0` | 2026-11-25 | 0 | 0 | 0 | 0 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-supported-rhel9/650a56807ab682340da38ad5) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [gateway-proxy](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-proxy-rhel8/65fb2c7e00cb07a40c3a3b92) | `2.5` | 2026-11-20 | 0 | 17 | 20 | 3 |
-| [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-rhel8/65fb13bee8487e084d4a543d) | `2.5` | 2026-12-01 | 0 | 46 | 11 | 1 |
+| [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-rhel8/65fb13bee8487e084d4a543d) | `2.5` | 2026-12-01 | 0 | 45 | 11 | 1 |
 | [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-rhel8/650a5678404cc95b7471f18d) | `4.10` | 2026-11-20 | 0 | 27 | 32 | 4 |
 | [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-web-rhel8/650a56799f16fe13e6c1d279) | `4.10` | 2026-12-01 | 0 | 19 | 16 | 1 |
 | [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-chatbot-rhel8/67eefd8c315ebed53e80cd2d) | `2.5.260325` | 2026-03-31 | 0 | 1 | 0 | 0 |
 | [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-rhel8/6605905de7ac62d9c5ab01f2) | `2.5` | 2026-12-01 | 0 | 15 | 8 | 0 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/platform-resource-runner-rhel8/650a567a7ab682340da38a97) | `2.5` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d) | `1.6` | 2026-11-20 | 0 | 22 | 28 | 3 |
+| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d) | `1.6` | 2026-11-20 | 0 | 22 | 29 | 3 |
 
 ## CVEs fixed by advisory
 

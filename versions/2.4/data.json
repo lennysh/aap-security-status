@@ -3430,7 +3430,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc",
       "counts": {
         "Critical": 0,
-        "Important": 52,
+        "Important": 51,
         "Low": 1,
         "Moderate": 11
       },
@@ -3456,9 +3456,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel9/6449633cfb26ed69bfc5d755",
       "counts": {
         "Critical": 0,
-        "Important": 8,
+        "Important": 10,
         "Low": 1,
-        "Moderate": 14
+        "Moderate": 15
       },
       "created": "2026-12-01",
       "name": "de-minimal",
@@ -3548,8 +3548,8 @@
       "counts": {
         "Critical": 0,
         "Important": 31,
-        "Low": 4,
-        "Moderate": 59
+        "Low": 5,
+        "Moderate": 60
       },
       "created": "2026-11-20",
       "name": "ee-minimal",
@@ -3635,7 +3635,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-08T14:20:12Z",
+  "last_updated": "2026-12-08T19:29:31Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
