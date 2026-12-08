@@ -2,6 +2,258 @@
   "advisories": [
     {
       "advisories": [
+        "RHSA-2026:109836"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-116672",
+          "cvss3": 8.8,
+          "public_date": "2026-10-27",
+          "severity": "Important",
+          "summary": "authlib: Authorization bypass via missing client token verification"
+        },
+        {
+          "cve": "CVE-2026-92982",
+          "cvss3": 8.5,
+          "public_date": "2026-10-15",
+          "severity": "Important",
+          "summary": "Ansible Operator Plugins: Arbitrary Code Execution via Jinja2 Template Injection"
+        },
+        {
+          "cve": "CVE-2026-105929",
+          "cvss3": 8.1,
+          "public_date": "2026-11-17",
+          "severity": "Important",
+          "summary": "ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory"
+        },
+        {
+          "cve": "CVE-2026-112393",
+          "cvss3": 8.1,
+          "public_date": "2026-10-19",
+          "severity": "Important",
+          "summary": "pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO"
+        },
+        {
+          "cve": "CVE-2026-112398",
+          "cvss3": 8.1,
+          "public_date": "2026-10-19",
+          "severity": "Important",
+          "summary": "pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution"
+        },
+        {
+          "cve": "CVE-2026-112403",
+          "cvss3": 8.1,
+          "public_date": "2026-10-19",
+          "severity": "Important",
+          "summary": "pillow: Heap buffer overflow in ImagingJpegDecode"
+        },
+        {
+          "cve": "CVE-2026-118669",
+          "cvss3": 8.1,
+          "public_date": "2026-10-28",
+          "severity": "Important",
+          "summary": "oauthlib: privilege escalation via client identity confusion in token grant handlers"
+        },
+        {
+          "cve": "CVE-2026-93355",
+          "cvss3": 8.1,
+          "public_date": "2026-09-28",
+          "severity": "Important",
+          "summary": "litellm: Privilege escalation via unverified email lookup in JWT authentication"
+        },
+        {
+          "cve": "CVE-2026-96778",
+          "cvss3": 8.1,
+          "public_date": "2026-10-21",
+          "severity": "Important",
+          "summary": "pillow: Arbitrary code execution via JPEG encoder buffer overflow"
+        },
+        {
+          "cve": "CVE-2026-89032",
+          "cvss3": 7.7,
+          "public_date": "2026-09-25",
+          "severity": "Important",
+          "summary": "litellm: Information disclosure via semantic cache metadata mismatch"
+        },
+        {
+          "cve": "CVE-2019-25781",
+          "cvss3": 7.5,
+          "public_date": "2026-10-29",
+          "severity": "Important",
+          "summary": "python-markdown: Denial of Service via inefficient inline link parsing"
+        },
+        {
+          "cve": "CVE-2026-111064",
+          "cvss3": 7.5,
+          "public_date": "2026-10-19",
+          "severity": "Important",
+          "summary": "aiohttp: Denial of Service via missing initial request timeout"
+        },
+        {
+          "cve": "CVE-2026-111066",
+          "cvss3": 7.5,
+          "public_date": "2026-10-19",
+          "severity": "Important",
+          "summary": "aiohttp: Denial of Service via file descriptor exhaustion in multipart request processing"
+        },
+        {
+          "cve": "CVE-2026-112892",
+          "cvss3": 7.5,
+          "public_date": "2026-10-19",
+          "severity": "Important",
+          "summary": "pillow: Denial of Service via unbounded memory expansion in MSP image decoder"
+        },
+        {
+          "cve": "CVE-2026-114136",
+          "cvss3": 7.5,
+          "public_date": "2026-10-21",
+          "severity": "Important",
+          "summary": "djangorestframework: Denial of Service via improper charset handling in JSON parser"
+        },
+        {
+          "cve": "CVE-2026-114138",
+          "cvss3": 7.5,
+          "public_date": "2026-10-21",
+          "severity": "Important",
+          "summary": "djangorestframework: Denial of Service via unbounded Accept header parsing"
+        },
+        {
+          "cve": "CVE-2026-114605",
+          "cvss3": 7.5,
+          "public_date": "2026-10-22",
+          "severity": "Important",
+          "summary": "dnspython: Denial of Service via excessive DNS compression pointer traversal"
+        },
+        {
+          "cve": "CVE-2026-115775",
+          "cvss3": 7.5,
+          "public_date": "2026-10-23",
+          "severity": "Important",
+          "summary": "twisted: Denial of Service via memory exhaustion in XML stream parser"
+        },
+        {
+          "cve": "CVE-2026-115776",
+          "cvss3": 7.5,
+          "public_date": "2026-10-23",
+          "severity": "Important",
+          "summary": "twisted: Denial of Service via unbounded IRC buffer"
+        },
+        {
+          "cve": "CVE-2026-115778",
+          "cvss3": 7.5,
+          "public_date": "2026-10-23",
+          "severity": "Important",
+          "summary": "twisted: Denial of Service via memory exhaustion during Telnet negotiation"
+        },
+        {
+          "cve": "CVE-2026-119194",
+          "cvss3": 7.5,
+          "public_date": "2026-10-29",
+          "severity": "Important",
+          "summary": "pyasn1: Denial of Service via hash collisions in schemaless decoding"
+        },
+        {
+          "cve": "CVE-2026-119195",
+          "cvss3": 7.5,
+          "public_date": "2026-10-29",
+          "severity": "Important",
+          "summary": "pyasn1: Denial of Service via quadratic processing of fragmented ASN.1 data"
+        },
+        {
+          "cve": "CVE-2026-119196",
+          "cvss3": 7.5,
+          "public_date": "2026-10-29",
+          "severity": "Important",
+          "summary": "pyasn1: Denial of Service via constructed bit string decoding"
+        },
+        {
+          "cve": "CVE-2026-119197",
+          "cvss3": 7.5,
+          "public_date": "2026-10-29",
+          "severity": "Important",
+          "summary": "pyasn1: Denial of Service via quadratic complexity in binary REAL decoding"
+        },
+        {
+          "cve": "CVE-2026-119283",
+          "cvss3": 7.5,
+          "public_date": "2026-10-29",
+          "severity": "Important",
+          "summary": "joserfc: Denial of Service via unbounded recipient processing during JWE decryption"
+        },
+        {
+          "cve": "CVE-2026-123817",
+          "cvss3": 7.5,
+          "public_date": "2026-11-09",
+          "severity": "Important",
+          "summary": "aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly"
+        },
+        {
+          "cve": "CVE-2026-69249",
+          "cvss3": 7.5,
+          "public_date": "2026-08-03",
+          "severity": "Important",
+          "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building"
+        },
+        {
+          "cve": "CVE-2026-96640",
+          "cvss3": 7.5,
+          "public_date": "2026-10-21",
+          "severity": "Important",
+          "summary": "pillow: Denial of Service via duplicate page references in PDF files"
+        },
+        {
+          "cve": "CVE-2026-96643",
+          "cvss3": 7.5,
+          "public_date": "2026-10-21",
+          "severity": "Important",
+          "summary": "pillow: Denial of Service via repeated EXIF headers"
+        },
+        {
+          "cve": "CVE-2026-114615",
+          "cvss3": 7.4,
+          "public_date": "2026-10-22",
+          "severity": "Important",
+          "summary": "authlib: Authentication bypass via improper asymmetric key validation"
+        },
+        {
+          "cve": "CVE-2026-114616",
+          "cvss3": 7.4,
+          "public_date": "2026-10-22",
+          "severity": "Important",
+          "summary": "authlib: Authentication bypass via zero-length HMAC key"
+        },
+        {
+          "cve": "CVE-2026-112307",
+          "cvss3": 7.3,
+          "public_date": "2026-10-19",
+          "severity": "Important",
+          "summary": "sqlparse: Arbitrary code execution via unescaped PHP output formatting"
+        },
+        {
+          "cve": "CVE-2026-112902",
+          "cvss3": 7.1,
+          "public_date": "2026-10-20",
+          "severity": "Important",
+          "summary": "Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags"
+        },
+        {
+          "cve": "CVE-2026-96644",
+          "cvss3": 7.1,
+          "public_date": "2026-10-21",
+          "severity": "Important",
+          "summary": "pillow: Denial of Service via out-of-bounds read in metafile parser"
+        }
+      ],
+      "release_date": "2026-12-07",
+      "severity_counts": [
+        {
+          "count": 34,
+          "severity": "Important"
+        }
+      ]
+    },
+    {
+      "advisories": [
         "RHSA-2026:100749"
       ],
       "cves": [
@@ -339,22 +591,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-116672",
-      "cvss3": 8.8,
-      "fixes": [],
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-10-27",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "authlib: Authorization bypass via missing client token verification",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-122299",
       "cvss3": 8.8,
       "fixes": [],
@@ -631,6 +867,10 @@
       "cvss3": 8.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:87124",
           "release_date": "2026-10-21"
         }
@@ -641,27 +881,7 @@
           "state": "Affected"
         },
         {
-          "package": "controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "eda-controller-operator",
-          "state": "Affected"
-        },
-        {
           "package": "gateway-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "metrics-service-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "platform-resource-operator",
           "state": "Affected"
         }
       ],
@@ -735,7 +955,12 @@
     {
       "cve": "CVE-2026-105929",
       "cvss3": 8.1,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "aap-cloud-billing-operator",
@@ -766,10 +991,6 @@
           "state": "Affected"
         },
         {
-          "package": "metrics-service-operator",
-          "state": "Affected"
-        },
-        {
           "package": "platform-resource-operator",
           "state": "Affected"
         },
@@ -787,14 +1008,15 @@
     {
       "cve": "CVE-2026-112393",
       "cvss3": 8.1,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],
@@ -812,14 +1034,15 @@
     {
       "cve": "CVE-2026-112398",
       "cvss3": 8.1,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],
@@ -837,14 +1060,15 @@
     {
       "cve": "CVE-2026-112403",
       "cvss3": 8.1,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],
@@ -864,6 +1088,10 @@
       "cvss3": 8.1,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
@@ -871,10 +1099,6 @@
       "open": [
         {
           "package": "aap-cloud-billing-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "controller",
           "state": "Affected"
         },
         {
@@ -894,27 +1118,11 @@
           "state": "Affected"
         },
         {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        },
-        {
           "package": "lightspeed-operator",
           "state": "Affected"
         },
         {
-          "package": "metrics-service",
-          "state": "Affected"
-        },
-        {
-          "package": "metrics-service-operator",
-          "state": "Affected"
-        },
-        {
           "package": "platform-resource-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "platform-resource-runner",
           "state": "Affected"
         }
       ],
@@ -1008,32 +1216,17 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-93355",
-      "cvss3": 8.1,
-      "fixes": [],
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-09-28",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "litellm: Privilege escalation via unverified email lookup in JWT authentication",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-96778",
       "cvss3": 8.1,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],
@@ -1248,55 +1441,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-89032",
-      "cvss3": 7.7,
-      "fixes": [],
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-09-25",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "litellm: Information disclosure via semantic cache metadata mismatch",
-      "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2019-25781",
-      "cvss3": 7.5,
-      "fixes": [],
-      "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-10-29",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "python-markdown: Denial of Service via inefficient inline link parsing",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python-markdown",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3.12-markdown",
-          "state": "Fix deferred"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-102930",
       "cvss3": 7.5,
       "fixes": [
@@ -1429,15 +1573,15 @@
       "cvss3": 7.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
       ],
       "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
         {
           "package": "de-supported",
           "state": "Affected"
@@ -1452,10 +1596,6 @@
         },
         {
           "package": "ee-supported",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
           "state": "Affected"
         },
         {
@@ -1487,15 +1627,15 @@
       "cvss3": 7.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
       ],
       "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
         {
           "package": "de-supported",
           "state": "Affected"
@@ -1506,10 +1646,6 @@
         },
         {
           "package": "ee-minimal",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
           "state": "Affected"
         },
         {
@@ -1719,14 +1855,15 @@
     {
       "cve": "CVE-2026-112892",
       "cvss3": 7.5,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],
@@ -1821,15 +1958,15 @@
       "cvss3": 7.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
       ],
       "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
         {
           "package": "hub",
           "state": "Affected"
@@ -1855,15 +1992,15 @@
       "cvss3": 7.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
       ],
       "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
         {
           "package": "hub",
           "state": "Affected"
@@ -1905,27 +2042,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-114605",
-      "cvss3": 7.5,
-      "fixes": [
-        {
-          "advisory": "RHSA-2026:100749",
-          "release_date": "2026-11-20"
-        }
-      ],
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-10-22",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "dnspython: Denial of Service via excessive DNS compression pointer traversal",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-114613",
       "cvss3": 7.5,
       "fixes": [],
@@ -1953,12 +2069,13 @@
     {
       "cve": "CVE-2026-115775",
       "cvss3": 7.5,
-      "fixes": [],
-      "open": [
+      "fixes": [
         {
-          "package": "controller",
-          "state": "Affected"
-        },
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
+      "open": [
         {
           "package": "eda-controller",
           "state": "Affected"
@@ -1990,12 +2107,13 @@
     {
       "cve": "CVE-2026-115776",
       "cvss3": 7.5,
-      "fixes": [],
-      "open": [
+      "fixes": [
         {
-          "package": "controller",
-          "state": "Affected"
-        },
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
+      "open": [
         {
           "package": "eda-controller",
           "state": "Affected"
@@ -2027,12 +2145,13 @@
     {
       "cve": "CVE-2026-115778",
       "cvss3": 7.5,
-      "fixes": [],
-      "open": [
+      "fixes": [
         {
-          "package": "controller",
-          "state": "Affected"
-        },
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
+      "open": [
         {
           "package": "eda-controller",
           "state": "Affected"
@@ -2066,6 +2185,10 @@
       "cvss3": 7.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
@@ -2073,10 +2196,6 @@
       "open": [
         {
           "package": "aap-cloud-billing-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "controller",
           "state": "Affected"
         },
         {
@@ -2089,18 +2208,6 @@
         },
         {
           "package": "gateway-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         },
         {
@@ -2136,6 +2243,10 @@
       "cvss3": 7.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
@@ -2143,10 +2254,6 @@
       "open": [
         {
           "package": "aap-cloud-billing-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "controller",
           "state": "Affected"
         },
         {
@@ -2159,18 +2266,6 @@
         },
         {
           "package": "gateway-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         },
         {
@@ -2206,6 +2301,10 @@
       "cvss3": 7.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
@@ -2213,10 +2312,6 @@
       "open": [
         {
           "package": "aap-cloud-billing-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "controller",
           "state": "Affected"
         },
         {
@@ -2229,18 +2324,6 @@
         },
         {
           "package": "gateway-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         },
         {
@@ -2280,6 +2363,10 @@
       "cvss3": 7.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
@@ -2287,10 +2374,6 @@
       "open": [
         {
           "package": "aap-cloud-billing-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "controller",
           "state": "Affected"
         },
         {
@@ -2306,23 +2389,7 @@
           "state": "Affected"
         },
         {
-          "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        },
-        {
           "package": "lightspeed-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "metrics-service-operator",
           "state": "Affected"
         },
         {
@@ -2350,36 +2417,17 @@
       ]
     },
     {
-      "cve": "CVE-2026-119283",
-      "cvss3": 7.5,
-      "fixes": [],
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-10-29",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "joserfc: Denial of Service via unbounded recipient processing during JWE decryption",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-123817",
       "cvss3": 7.5,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],
@@ -2856,6 +2904,10 @@
       "cvss3": 7.5,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         },
@@ -2875,10 +2927,6 @@
         },
         {
           "package": "ee-supported",
-          "state": "Affected"
-        },
-        {
-          "package": "gateway",
           "state": "Affected"
         }
       ],
@@ -3117,14 +3165,15 @@
     {
       "cve": "CVE-2026-96640",
       "cvss3": 7.5,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],
@@ -3137,14 +3186,15 @@
     {
       "cve": "CVE-2026-96643",
       "cvss3": 7.5,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],
@@ -3423,38 +3473,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-114615",
-      "cvss3": 7.4,
-      "fixes": [],
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-10-22",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "authlib: Authentication bypass via improper asymmetric key validation",
-      "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-114616",
-      "cvss3": 7.4,
-      "fixes": [],
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-10-22",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "authlib: Authentication bypass via zero-length HMAC key",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-144304",
       "cvss3": 7.4,
       "fixes": [],
@@ -3684,6 +3702,10 @@
       "cvss3": 7.3,
       "fixes": [
         {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        },
+        {
           "advisory": "RHSA-2026:100749",
           "release_date": "2026-11-20"
         }
@@ -3691,14 +3713,6 @@
       "open": [
         {
           "package": "aap-cloud-billing",
-          "state": "Affected"
-        },
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
           "state": "Affected"
         }
       ],
@@ -3759,43 +3773,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-112902",
-      "cvss3": 7.1,
-      "fixes": [],
-      "open": [
-        {
-          "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-10-20",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
-      "unversioned_open": [
-        {
-          "package": "automation-dashboard",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python-pillow",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3.12-pillow",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3x-pillow",
-          "state": "Fix deferred"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-71556",
       "cvss3": 7.1,
       "fixes": [],
@@ -3818,14 +3795,15 @@
     {
       "cve": "CVE-2026-96644",
       "cvss3": 7.1,
-      "fixes": [],
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
       "open": [
         {
           "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],
@@ -4816,6 +4794,35 @@
         {
           "package": "automation-controller",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2019-25781",
+      "cvss3": 7.5,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-10-29",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "python-markdown: Denial of Service via inefficient inline link parsing",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python-markdown",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-markdown",
+          "state": "Fix deferred"
         }
       ]
     },
@@ -5905,6 +5912,39 @@
       ]
     },
     {
+      "cve": "CVE-2026-112902",
+      "cvss3": 7.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:109836",
+          "release_date": "2026-12-07"
+        }
+      ],
+      "open": [],
+      "public_date": "2026-10-20",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
+      "unversioned_open": [
+        {
+          "package": "automation-dashboard",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python-pillow",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-pillow",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-pillow",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2025-62718",
       "cvss3": 7.0,
       "fixes": [],
@@ -6432,7 +6472,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-07T20:44:09Z",
+  "last_updated": "2026-12-08T14:20:12Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -6537,10 +6577,6 @@
           "state": "Affected"
         },
         {
-          "package": "metrics-service-operator",
-          "state": "Affected"
-        },
-        {
           "package": "platform-resource-operator",
           "state": "Affected"
         },
@@ -6627,14 +6663,6 @@
       "open": [
         {
           "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
           "state": "Affected"
         }
       ],

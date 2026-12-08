@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 7, 2026 at 17:27 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 8, 2026 at 14:20 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -103,7 +103,7 @@ The latest `amd64` image in each `ansible-automation-platform-24/*` repository, 
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel9/643d4c13fae71880450b6108) | `2.0` | 2026-11-20 | 0 | 31 | 59 | 4 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel8/63a333ce183540f5962ae01d) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel9/643d4c7255839fe0f27b0f30) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580) | `4.9` | 2026-11-20 | 0 | 26 | 31 | 4 |
+| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580) | `4.9` | 2026-11-20 | 0 | 26 | 32 | 4 |
 | [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-web-rhel8/63a334fccdc6fa07ca9d84b5) | `4.9` | 2026-12-01 | 0 | 19 | 16 | 1 |
 | [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/lightspeed-rhel8/665f3b2bc83b18e56fdc4725) | `2.4` | 2026-12-01 | 0 | 15 | 10 | 1 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/platform-resource-runner-rhel8/63a335bbfb809304c35e2a8d) | `2.4` | 2026-11-20 | 0 | 0 | 0 | 0 |

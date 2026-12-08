@@ -3588,7 +3588,7 @@
         "Critical": 0,
         "Important": 26,
         "Low": 4,
-        "Moderate": 31
+        "Moderate": 32
       },
       "created": "2026-11-20",
       "name": "hub",
@@ -3635,7 +3635,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-07T17:27:58Z",
+  "last_updated": "2026-12-08T14:20:12Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
