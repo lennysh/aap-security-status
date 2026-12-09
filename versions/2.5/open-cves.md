@@ -3,7 +3,7 @@
 
 [← AAP 2.5 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 8, 2026 at 19:29 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 9, 2026 at 15:08 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
@@ -105,7 +105,7 @@ Affected, but no fix is currently planned. Red Hat may still fix it later.
 | [CVE-2026-21226](https://access.redhat.com/security/cve/CVE-2026-21226) | Important | 7.5 | 2026-01-13 | azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability | controller, ee-supported, platform-resource-runner (Fix deferred) | python3.12-azure-core (Fix deferred) |  |
 | [CVE-2026-59885](https://access.redhat.com/security/cve/CVE-2026-59885) | Important | 7.5 | 2026-07-14 | pyasn1: Denial of Service via crafted ASN.1 OBJECT IDENTIFIER | ee-supported, lightspeed, lightspeed-chatbot (Fix deferred) |  | [RHSA-2026:50319](https://access.redhat.com/errata/RHSA-2026:50319) |
 | [CVE-2026-115908](https://access.redhat.com/security/cve/CVE-2026-115908) | Important | 7.4 | 2026-10-26 | zip: Arbitrary file overwrite via improper symbolic link validation during extraction | ee-supported, lightspeed, lightspeed-chatbot (Fix deferred) | automation-dashboard (Fix deferred) |  |
-| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Important | 7.4 | 2026-12-03 | certifi: Removal of emSign root cerificate | controller-operator, de-minimal, eda-controller-operator, gateway-operator, hub-operator, lightspeed, lightspeed-chatbot, lightspeed-operator, platform-resource-operator (Fix deferred) | python-certifi, python3x-certifi (Fix deferred) |  |
+| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Important | 7.4 | 2026-12-03 | certifi: Removal of emSign root cerificate | controller-operator, de-minimal, eda-controller-operator, gateway-operator, hub-operator, lightspeed, lightspeed-chatbot, lightspeed-operator, platform-resource-operator (Fix deferred) | python-certifi, python3x-certifi (Fix deferred) | [RHSA-2026:107020](https://access.redhat.com/errata/RHSA-2026:107020) |
 | [CVE-2026-112902](https://access.redhat.com/security/cve/CVE-2026-112902) | Important | 7.1 | 2026-10-20 | Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags | lightspeed-chatbot (Fix deferred) | automation-dashboard, python-pillow, python3.12-pillow, python3x-pillow (Fix deferred) |  |
 | [CVE-2026-41481](https://access.redhat.com/security/cve/CVE-2026-41481) | Important | 6.5 | 2026-04-24 | LangChain: Information Disclosure via Server-Side Request Forgery (SSRF) Redirect Bypass | lightspeed, lightspeed-chatbot (Fix deferred) |  |  |
 | [CVE-2026-49476](https://access.redhat.com/security/cve/CVE-2026-49476) | Important | 5.9 | 2026-07-14 | Soupsieve: Denial of Service via crafted CSS selector string | lightspeed-chatbot (Fix deferred) |  |  |

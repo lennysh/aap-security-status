@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 8, 2026 at 19:29 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 9, 2026 at 15:08 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,10 +11,10 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.5 (last 90 days) | **2** |
-| [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
+| [Fixes released](#fixes-released) (last 30 days) | **6** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **15** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **155** |
-| [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
+| [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
 
@@ -22,11 +22,12 @@ Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and abov
 
 [Red Hat Security Bulletins](https://access.redhat.com/security/vulnerabilities) from the last 90 days. Bulletins list the products that own the affected packages, so a RHEL package inside AAP images usually appears as RHEL only. The AAP 2.5 lines below come from Red Hat's CVE data and Container Catalog.
 
-- [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) **Critical** · 2026-10-20 · Ongoing: Certificate compromise - eMudhra (4 CVEs)
-    - Latest AAP 2.5 images that contain affected packages: controller. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
-    - RHEL is affected: update the RHEL hosts AAP runs on.
 - [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) **Important** · 2026-10-22 · Ongoing: Out-of-Bounds Write - Google Brotli Decoder ("node2shell") (1 CVE)
     - AAP 2.5 packages, [CVE-2026-111497](https://access.redhat.com/security/cve/CVE-2026-111497): fixed in [RHSA-2026:94100](https://access.redhat.com/errata/RHSA-2026:94100), [RHEA-2026:94110](https://access.redhat.com/errata/RHEA-2026:94110)
+    - Latest AAP 2.5 images that contain affected packages: lightspeed-chatbot. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
+    - RHEL is affected: update the RHEL hosts AAP runs on.
+- [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) **Critical** · 2026-10-20 · Ongoing: Certificate compromise - eMudhra (4 CVEs)
+    - Latest AAP 2.5 images that contain affected packages: controller, lightspeed-chatbot. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
     - RHEL is affected: update the RHEL hosts AAP runs on.
 
 <details><summary>8 other bulletins where no AAP 2.5 packages or latest images were found affected</summary>
@@ -50,6 +51,7 @@ Advisories released in the last 30 days with fixes for AAP 2.5. Advisories with 
 
 | Advisory | Released | CVEs fixed | Critical CVEs |
 | :-- | :-- | :-- | :-- |
+| [RHSA-2026:107020](https://access.redhat.com/errata/RHSA-2026:107020) | 2026-12-02 | 1 (1 Important) |  |
 | [RHSA-2026:103519](https://access.redhat.com/errata/RHSA-2026:103519) | 2026-11-25 | 1 (1 Critical) | [CVE-2026-102268](https://access.redhat.com/security/cve/CVE-2026-102268) |
 | [RHSA-2026:100771](https://access.redhat.com/errata/RHSA-2026:100771) | 2026-11-20 | 1 (1 Important) |  |
 | [RHSA-2026:100743](https://access.redhat.com/errata/RHSA-2026:100743) | 2026-11-20 | 1 (1 Critical) | [CVE-2026-102268](https://access.redhat.com/security/cve/CVE-2026-102268) |
@@ -84,6 +86,8 @@ CVEs that the [Red Hat Container Catalog](https://catalog.redhat.com/) reports f
 
 | CVE | Severity | Package | Bulletin | RHEL fix | Images |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| [CVE-2026-114406](https://access.redhat.com/security/cve/CVE-2026-114406) | Critical | ca-certificates | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) | [RHSA-2026:88550](https://access.redhat.com/errata/RHSA-2026:88550) | lightspeed-chatbot |
+| [CVE-2026-111497](https://access.redhat.com/security/cve/CVE-2026-111497) | Important | brotli | [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) | [RHSA-2026:90501](https://access.redhat.com/errata/RHSA-2026:90501) | lightspeed-chatbot |
 | [CVE-2026-111943](https://access.redhat.com/security/cve/CVE-2026-111943) | Important | git-lfs | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) | [RHSA-2026:105916](https://access.redhat.com/errata/RHSA-2026:105916) | controller |
 
 ### Current images
@@ -111,12 +115,18 @@ The latest `amd64` image in each `ansible-automation-platform-25/*` repository, 
 | [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-rhel8/65fb13bee8487e084d4a543d) | `2.5` | 2026-12-01 | 0 | 45 | 11 | 1 |
 | [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-rhel8/650a5678404cc95b7471f18d) | `4.10` | 2026-11-20 | 0 | 27 | 32 | 4 |
 | [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-web-rhel8/650a56799f16fe13e6c1d279) | `4.10` | 2026-12-01 | 0 | 19 | 16 | 1 |
-| [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-chatbot-rhel8/67eefd8c315ebed53e80cd2d) | `2.5.260325` | 2026-03-31 | 0 | 1 | 0 | 0 |
+| [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-chatbot-rhel8/67eefd8c315ebed53e80cd2d) | `2.5.260325` | 2026-03-31 | 1 | 59 | 110 | 12 |
 | [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-rhel8/6605905de7ac62d9c5ab01f2) | `2.5` | 2026-12-01 | 0 | 15 | 8 | 0 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/platform-resource-runner-rhel8/650a567a7ab682340da38a97) | `2.5` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d) | `1.6` | 2026-11-20 | 0 | 22 | 29 | 3 |
 
 ## CVEs fixed by advisory
+
+### RHSA-2026:107020 (2026-12-02)
+
+| CVE | Severity | CVSS | Summary |
+| :-- | :-- | --: | :-- |
+| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Important | 7.4 | certifi: Removal of emSign root cerificate |
 
 ### RHSA-2026:103519 (2026-11-25)
 
