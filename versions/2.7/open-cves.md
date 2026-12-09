@@ -3,7 +3,7 @@
 
 [← AAP 2.7 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 8, 2026 at 14:20 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 9, 2026 at 22:24 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).

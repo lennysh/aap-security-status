@@ -2,6 +2,18 @@
   "bulletins": [
     {
       "cves": [
+        "CVE-2026-133354"
+      ],
+      "date": "2026-12-08",
+      "id": "RHSB-2026-022",
+      "nickname": "",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "OLMv0 role aggregation privilege escalation - Operator Lifecycle Manager Classic",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+    },
+    {
+      "cves": [
         "CVE-2026-132825"
       ],
       "date": "2026-11-19",
@@ -137,7 +149,7 @@
       "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-016"
     }
   ],
-  "last_updated": "2026-12-09T15:08:22Z",
+  "last_updated": "2026-12-09T22:24:28Z",
   "settings": {
     "bulletins": true,
     "container_images": true,

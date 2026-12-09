@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 8, 2026 at 19:29 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 9, 2026 at 22:24 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -29,10 +29,11 @@ Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and abov
     - AAP 2.6 packages, [CVE-2026-111497](https://access.redhat.com/security/cve/CVE-2026-111497): fixed in [RHSA-2026:94101](https://access.redhat.com/errata/RHSA-2026:94101), [RHSA-2026:92856](https://access.redhat.com/errata/RHSA-2026:92856)
     - RHEL is affected: update the RHEL hosts AAP runs on.
 
-<details><summary>8 other bulletins where no AAP 2.6 packages or latest images were found affected</summary>
+<details><summary>9 other bulletins where no AAP 2.6 packages or latest images were found affected</summary>
 
 | Bulletin | Severity | Published | Title | RHEL affected |
 | :-- | :-- | :-- | :-- | :-- |
+| [RHSB-2026-022](https://access.redhat.com/security/vulnerabilities/RHSB-2026-022) | Important | 2026-12-08 | OLMv0 role aggregation privilege escalation - Operator Lifecycle Manager Classic | No |
 | [RHSB-2026-021](https://access.redhat.com/security/vulnerabilities/RHSB-2026-021) | Critical | 2026-11-19 | One-byte heap overflow - ruby ("ruby2shell") | Yes, update RHEL hosts |
 | [RHSB-2026-020](https://access.redhat.com/security/vulnerabilities/RHSB-2026-020) | Critical | 2026-11-19 | Multiple vulnerabilities - PHP | Yes, update RHEL hosts |
 | [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) | Critical | 2026-11-18 | Heap overflow - nginx HTTP/2 ("NGINX2Root") | Yes, update RHEL hosts |
@@ -92,7 +93,7 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | :-- | :-- | :-- | --: | --: | --: | --: |
 | [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ansible-python-base-rhel9/66fed79feb1c4cfb6b222f01) | `1.0` | 2025-10-10 | 0 | 2 | 3 | 1 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ansible-python-toolkit-rhel9/66fed7a45e3bf84c50ffbf77) | `1.0` | 2025-10-10 | 0 | 2 | 5 | 1 |
-| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/controller-rhel9/68507584f3a84ed966231f1a) | `4.7` | 2026-12-03 | 0 | 34 | 6 | 0 |
+| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/controller-rhel9/68507584f3a84ed966231f1a) | `4.7` | 2026-12-03 | 0 | 35 | 6 | 0 |
 | [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-minimal-rhel9/66fed7ad6ae4c44aa5de8c72) | `1.2` | 2026-12-03 | 0 | 0 | 0 | 0 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-supported-rhel9/66fed7b3b603033a6460028a) | `1.2` | 2026-12-03 | 0 | 0 | 0 | 0 |
 | [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-rhel9/68507797be7c37069a4bbed9) | `1.2.15` | 2026-12-03 | 0 | 1 | 1 | 0 |

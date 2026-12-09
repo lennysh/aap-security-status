@@ -6857,6 +6857,25 @@
         "images": [],
         "images_checked": true,
         "product": [],
+        "rhel_listed": false,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-133354"
+      ],
+      "date": "2026-12-08",
+      "id": "RHSB-2026-022",
+      "nickname": "",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "OLMv0 role aggregation privilege escalation - Operator Lifecycle Manager Classic",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
         "rhel_listed": true,
         "unversioned_open": []
       },
@@ -7139,7 +7158,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/controller-rhel9/68507584f3a84ed966231f1a",
       "counts": {
         "Critical": 0,
-        "Important": 34,
+        "Important": 35,
         "Low": 0,
         "Moderate": 6
       },
@@ -7357,7 +7376,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-08T19:29:31Z",
+  "last_updated": "2026-12-09T22:24:28Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

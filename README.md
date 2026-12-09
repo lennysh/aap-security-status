@@ -18,7 +18,7 @@ A daily, per-version summary of security information for Red Hat Ansible Automat
 Click a version to see its details. Each version also has a machine-readable `data.json`.
 
 [comment]: <> (BEGIN Ansible Managed)
-🕒 **Last updated:** December 9, 2026 at 15:08 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 9, 2026 at 22:24 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 | Version (click for details) | Support phase | Bulletins affecting it (90 days) | Fixes released (30 days) | New CVEs without a fix (30 days) | All open CVEs | Critical CVEs in current images |
 | :-- | :-- | --: | --: | --: | --: | --: |
@@ -33,6 +33,7 @@ Whether each bulletin affects the latest AAP images or AAP packages, per version
 
 | Bulletin | Severity | Published | AAP 2.7 | AAP 2.6 | AAP 2.5 | AAP 2.4 |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| [RHSB-2026-022](https://access.redhat.com/security/vulnerabilities/RHSB-2026-022) OLMv0 role aggregation privilege escalation - Operator Lifecycle Manager Classic | Important | 2026-12-08 | Not found | Not found | Not found | Not found |
 | [RHSB-2026-021](https://access.redhat.com/security/vulnerabilities/RHSB-2026-021) One-byte heap overflow - ruby ("ruby2shell") | Critical | 2026-11-19 | Not found | Not found | Not found | Not found |
 | [RHSB-2026-020](https://access.redhat.com/security/vulnerabilities/RHSB-2026-020) Multiple vulnerabilities - PHP | Critical | 2026-11-19 | Not found | Not found | Not found | Not found |
 | [RHSB-2026-019](https://access.redhat.com/security/vulnerabilities/RHSB-2026-019) Heap overflow - nginx HTTP/2 ("NGINX2Root") | Critical | 2026-11-18 | Not found | Not found | Not found | Not found |
