@@ -3,21 +3,21 @@
 
 [← AAP 2.5 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 9, 2026 at 22:24 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 10, 2026 at 16:59 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**155** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.5: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**161** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.5: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 43 | Red Hat lists the AAP 2.5 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 44 | Red Hat lists the AAP 2.5 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 3 | Red Hat is still assessing how it affects AAP 2.5. |
-| [Fix deferred](#fix-deferred) | 25 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
-| [Version not specified](#version-not-specified) | 84 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
+| [Fix deferred](#fix-deferred) | 24 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
+| [Version not specified](#version-not-specified) | 90 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
 
 ## Affected
 
@@ -25,6 +25,7 @@ Red Hat lists the AAP 2.5 package or image as affected. A fix is expected.
 
 | CVE | Severity | CVSS | Published | Summary | Open in AAP 2.5 | Also open (version not specified) | Fixed so far |
 | :-- | :-- | --: | :-- | :-- | :-- | :-- | :-- |
+| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Critical | 6.8 | 2026-10-20 | Certifi: Distrust eMudhra intermediate CA certificates due to security concerns | gateway-operator, hub-operator, lightspeed-operator, platform-resource-operator (Affected); de-minimal, ee-supported, lightspeed, lightspeed-chatbot (Fix deferred) | python-certifi, python3x-certifi (Fix deferred) | [RHSA-2026:107020](https://access.redhat.com/errata/RHSA-2026:107020) |
 | [CVE-2026-28498](https://access.redhat.com/security/cve/CVE-2026-28498) | Important | 9.1 | 2026-03-16 | authlib: Authentication bypass via forged OpenID Connect ID Tokens | lightspeed-chatbot (Affected) |  |  |
 | [CVE-2026-33186](https://access.redhat.com/security/cve/CVE-2026-33186) | Important | 9.1 | 2026-03-20 | gRPC-Go: Authorization bypass due to improper HTTP/2 path validation | controller-operator, eda-controller-operator, gateway-operator, hub-operator, lightspeed-operator, platform-resource-operator (Affected) |  |  |
 | [CVE-2025-32023](https://access.redhat.com/security/cve/CVE-2025-32023) | Important | 8.8 | 2025-07-07 | redis: Redis Hyperloglog Out-of-Bounds Write Vulnerability | aap-cloud-metrics-collector (Affected) | automation-controller (Affected) |  |
@@ -63,7 +64,7 @@ Red Hat lists the AAP 2.5 package or image as affected. A fix is expected.
 | [CVE-2026-102267](https://access.redhat.com/security/cve/CVE-2026-102267) | Important | 7.4 | 2026-09-28 | pyjwt: Verification key substitution via unvalidated JWKS redirects | hub (Affected) |  |  |
 | [CVE-2026-102273](https://access.redhat.com/security/cve/CVE-2026-102273) | Important | 7.4 | 2026-09-28 | pyjwt: Token forgery via acceptance of public JWK containers as HMAC secrets | gateway (Affected) | automation-dashboard (Affected) | [RHSA-2026:100771](https://access.redhat.com/errata/RHSA-2026:100771) |
 | [CVE-2026-84782](https://access.redhat.com/security/cve/CVE-2026-84782) | Important | 7.4 | 2026-09-29 | openssl: Information disclosure via DTLS handshake retransmission | ee-supported (Affected) |  |  |
-| [CVE-2026-112307](https://access.redhat.com/security/cve/CVE-2026-112307) | Important | 7.3 | 2026-10-19 | sqlparse: Arbitrary code execution via unescaped PHP output formatting | controller (Affected) | automation-controller, python-sqlparse, python3.12-sqlparse (Affected) |  |
+| [CVE-2026-112307](https://access.redhat.com/security/cve/CVE-2026-112307) | Important | 7.3 | 2026-10-19 | sqlparse: Arbitrary code execution via unescaped PHP output formatting | controller (Affected) | automation-controller (Affected) |  |
 | [CVE-2026-39892](https://access.redhat.com/security/cve/CVE-2026-39892) | Important | 7.3 | 2026-04-08 | cryptography: Buffer overflow via non-contiguous buffer in API | lightspeed-chatbot (Affected) | automation-reports, controller, eda-controller, ee-supported, gateway, hub, mcp-tools, metrics-service (Affected) | [RHSA-2026:24761](https://access.redhat.com/errata/RHSA-2026:24761) |
 | [CVE-2025-57833](https://access.redhat.com/security/cve/CVE-2025-57833) | Important | 7.1 | 2025-09-03 | django: Django SQL injection in FilteredRelation column aliases | lightspeed (Affected) |  | [RHSA-2025:16514](https://access.redhat.com/errata/RHSA-2025:16514), [RHSA-2025:16487](https://access.redhat.com/errata/RHSA-2025:16487) |
 | [CVE-2026-24049](https://access.redhat.com/security/cve/CVE-2026-24049) | Important | 7.1 | 2026-01-22 | wheel: Privilege Escalation or Arbitrary Code Execution via malicious wheel file unpacking | controller (Affected) |  | [RHSA-2026:3959](https://access.redhat.com/errata/RHSA-2026:3959) |
@@ -105,7 +106,6 @@ Affected, but no fix is currently planned. Red Hat may still fix it later.
 | [CVE-2026-21226](https://access.redhat.com/security/cve/CVE-2026-21226) | Important | 7.5 | 2026-01-13 | azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability | controller, ee-supported, platform-resource-runner (Fix deferred) | python3.12-azure-core (Fix deferred) |  |
 | [CVE-2026-59885](https://access.redhat.com/security/cve/CVE-2026-59885) | Important | 7.5 | 2026-07-14 | pyasn1: Denial of Service via crafted ASN.1 OBJECT IDENTIFIER | ee-supported, lightspeed, lightspeed-chatbot (Fix deferred) |  | [RHSA-2026:50319](https://access.redhat.com/errata/RHSA-2026:50319) |
 | [CVE-2026-115908](https://access.redhat.com/security/cve/CVE-2026-115908) | Important | 7.4 | 2026-10-26 | zip: Arbitrary file overwrite via improper symbolic link validation during extraction | ee-supported, lightspeed, lightspeed-chatbot (Fix deferred) | automation-dashboard (Fix deferred) |  |
-| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Important | 7.4 | 2026-12-03 | certifi: Removal of emSign root cerificate | controller-operator, de-minimal, eda-controller-operator, gateway-operator, hub-operator, lightspeed, lightspeed-chatbot, lightspeed-operator, platform-resource-operator (Fix deferred) | python-certifi, python3x-certifi (Fix deferred) | [RHSA-2026:107020](https://access.redhat.com/errata/RHSA-2026:107020) |
 | [CVE-2026-112902](https://access.redhat.com/security/cve/CVE-2026-112902) | Important | 7.1 | 2026-10-20 | Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags | lightspeed-chatbot (Fix deferred) | automation-dashboard, python-pillow, python3.12-pillow, python3x-pillow (Fix deferred) |  |
 | [CVE-2026-41481](https://access.redhat.com/security/cve/CVE-2026-41481) | Important | 6.5 | 2026-04-24 | LangChain: Information Disclosure via Server-Side Request Forgery (SSRF) Redirect Bypass | lightspeed, lightspeed-chatbot (Fix deferred) |  |  |
 | [CVE-2026-49476](https://access.redhat.com/security/cve/CVE-2026-49476) | Important | 5.9 | 2026-07-14 | Soupsieve: Denial of Service via crafted CSS selector string | lightspeed-chatbot (Fix deferred) |  |  |
@@ -132,9 +132,9 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-76648](https://access.redhat.com/security/cve/CVE-2026-76648) | Important | 8.5 | 2026-09-06 | AAP Controller: CopyAPIView.post() missing read                 authorization check enables Job Template secret                 recovery | automation-controller (Affected) |
 | [CVE-2025-13465](https://access.redhat.com/security/cve/CVE-2025-13465) | Important | 8.2 | 2026-01-21 | lodash: prototype pollution in _.unset and _.omit functions | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | 2026-11-30 | react-router: Application disruption via prototype pollution during data deserialization | aoc-azure-aap-installer (Affected) |
+| [CVE-2026-140004](https://access.redhat.com/security/cve/CVE-2026-140004) | Important | 8.2 | 2026-11-30 | websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-42041](https://access.redhat.com/security/cve/CVE-2026-42041) | Important | 8.2 | 2026-04-24 | axios: Authentication bypass due to prototype pollution of HTTP error handling | automation-dashboard (Affected) |
 | [CVE-2026-118669](https://access.redhat.com/security/cve/CVE-2026-118669) | Important | 8.1 | 2026-10-28 | oauthlib: privilege escalation via client identity confusion in token grant handlers | automation-controller, python3.12-oauthlib (Affected) |
-| [CVE-2026-137199](https://access.redhat.com/security/cve/CVE-2026-137199) | Important | 8.1 | 2026-11-30 | cross-spawn: Command injection on Windows when spawning batch files | automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140097](https://access.redhat.com/security/cve/CVE-2026-140097) | Important | 8.1 | 2026-11-30 | Vite: Remote code execution using `__vite-browser-external` virtual module | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-42211](https://access.redhat.com/security/cve/CVE-2026-42211) | Important | 8.1 | 2026-06-02 | React Router: Remote Code Execution via prototype pollution in Framework Mode | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-4800](https://access.redhat.com/security/cve/CVE-2026-4800) | Important | 8.1 | 2026-03-31 | lodash: Arbitrary code execution via untrusted input in template imports | aoc-azure-aap-installer, automation-dashboard, automation-hub (Affected) |
@@ -164,6 +164,11 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-133245](https://access.redhat.com/security/cve/CVE-2026-133245) | Important | 7.5 | 2026-11-19 | parse5: Denial of Service via malformed Unicode surrogate input | automation-platform-ui (Affected) |
 | [CVE-2026-134813](https://access.redhat.com/security/cve/CVE-2026-134813) | Important | 7.5 | 2026-11-22 | websocket-driver: Denial of Service via decompression bomb | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | 2026-12-05 | undici: Denial of Service via unhandled exception during request retry handling | automation-platform-ui (Under investigation) |
+| [CVE-2026-140000](https://access.redhat.com/security/cve/CVE-2026-140000) | Important | 7.5 | 2026-11-30 | websocket-driver: Denial of Service via improper memory buffer retention | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140001](https://access.redhat.com/security/cve/CVE-2026-140001) | Important | 7.5 | 2026-11-30 | websocket-driver: Denial of Service via memory exhaustion from incomplete message fragments | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140002](https://access.redhat.com/security/cve/CVE-2026-140002) | Important | 7.5 | 2026-11-30 | websocket-driver: Denial of Service via memory exhaustion on closed connections | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140003](https://access.redhat.com/security/cve/CVE-2026-140003) | Important | 7.5 | 2026-11-30 | websocket-driver: Denial of Service via improper WebSocket handshake key parsing | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140005](https://access.redhat.com/security/cve/CVE-2026-140005) | Important | 7.5 | 2026-11-30 | websocket-driver: Denial of Service via improper pong payload handling | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-25639](https://access.redhat.com/security/cve/CVE-2026-25639) | Important | 7.5 | 2026-02-09 | axios: Axios affected by Denial of Service via __proto__ Key in mergeConfig | automation-dashboard (Affected) |
 | [CVE-2026-29074](https://access.redhat.com/security/cve/CVE-2026-29074) | Important | 7.5 | 2026-03-06 | svgo: Denial of Service via XML entity expansion | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-32141](https://access.redhat.com/security/cve/CVE-2026-32141) | Important | 7.5 | 2026-03-12 | flatted: Unbounded recursion DoS in parse() revive phase | aoc-azure-aap-installer (Affected) |
@@ -182,6 +187,7 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-55379](https://access.redhat.com/security/cve/CVE-2026-55379) | Important | 7.5 | 2026-07-06 | Pillow: Denial of Service via crafted BDF font file | automation-dashboard (Affected) |
 | [CVE-2026-55380](https://access.redhat.com/security/cve/CVE-2026-55380) | Important | 7.5 | 2026-07-06 | Pillow: Denial of Service via crafted GD 2.x image file | automation-dashboard (Affected) |
 | [CVE-2026-59877](https://access.redhat.com/security/cve/CVE-2026-59877) | Important | 7.5 | 2026-07-08 | protobufjs: Denial of Service via crafted .proto schema | automation-platform-ui (Affected) |
+| [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion | python-bracex, python3.11-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-6321](https://access.redhat.com/security/cve/CVE-2026-6321) | Important | 7.5 | 2026-05-04 | fast-uri: Path traversal vulnerability allows bypass of security policies | automation-dashboard (Affected) |
 | [CVE-2026-69152](https://access.redhat.com/security/cve/CVE-2026-69152) | Important | 7.5 | 2026-08-03 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation | automation-platform-ui (Affected) |
 | [CVE-2026-69249](https://access.redhat.com/security/cve/CVE-2026-69249) | Important | 7.5 | 2026-08-03 | python-cryptography: Duplicate self-signed intermediates can cause exponential path-building | python3x-cryptography (Fix deferred) |

@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 9, 2026 at 22:24 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 10, 2026 at 16:59 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -12,8 +12,8 @@
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.4 (last 90 days) | **2** |
 | [Fixes released](#fixes-released) (last 30 days) | **2** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **13** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **134** |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **17** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **140** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -52,7 +52,7 @@ Advisories released in the last 30 days with fixes for AAP 2.4. Advisories with 
 | Advisory | Released | CVEs fixed | Critical CVEs |
 | :-- | :-- | :-- | :-- |
 | [RHSA-2026:100740](https://access.redhat.com/errata/RHSA-2026:100740), [RHSA-2026:100742](https://access.redhat.com/errata/RHSA-2026:100742) | 2026-11-20 | 1 (1 Critical) | [CVE-2026-102268](https://access.redhat.com/security/cve/CVE-2026-102268) |
-| [RHSA-2026:99006](https://access.redhat.com/errata/RHSA-2026:99006), [RHSA-2026:99079](https://access.redhat.com/errata/RHSA-2026:99079) | 2026-11-11 | 1 (1 Critical) | [CVE-2026-110858](https://access.redhat.com/security/cve/CVE-2026-110858) |
+| [RHSA-2026:99006](https://access.redhat.com/errata/RHSA-2026:99006), [RHSA-2026:99079](https://access.redhat.com/errata/RHSA-2026:99079) | 2026-11-11 | 1 (1 Important) |  |
 
 ## New CVEs without a fix
 
@@ -62,16 +62,20 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | :-- | :-- | --: | :-- | :-- | :-- |
 | [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | django: Server-side file-write via `RasterField` assignment |  | automation-controller, python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | react-router: Application disruption via prototype pollution during data deserialization |  | aoc-azure-aap-installer (Affected) |
-| [CVE-2026-137199](https://access.redhat.com/security/cve/CVE-2026-137199) | Important | 8.1 | cross-spawn: Command injection on Windows when spawning batch files | lightspeed (Fix deferred) | automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140004](https://access.redhat.com/security/cve/CVE-2026-140004) | Important | 8.2 | websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140097](https://access.redhat.com/security/cve/CVE-2026-140097) | Important | 8.1 | Vite: Remote code execution using `__vite-browser-external` virtual module |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-119192](https://access.redhat.com/security/cve/CVE-2026-119192) | Important | 7.5 | node-forge: Cryptographic signature forgery via non-canonical digest encoding | lightspeed (Fix deferred) | automation-eda-controller (Fix deferred) |
-| [CVE-2026-123817](https://access.redhat.com/security/cve/CVE-2026-123817) | Important | 7.5 | aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly | controller, ee-supported, lightspeed, platform-resource-runner (Fix deferred) | automation-controller (Affected); python-aiohttp, python3.11-aiohttp, python3.12-aiohttp, python3x-aiohttp (Fix deferred) |
 | [CVE-2026-133245](https://access.redhat.com/security/cve/CVE-2026-133245) | Important | 7.5 | parse5: Denial of Service via malformed Unicode surrogate input |  | automation-platform-ui (Affected) |
 | [CVE-2026-134813](https://access.redhat.com/security/cve/CVE-2026-134813) | Important | 7.5 | websocket-driver: Denial of Service via decompression bomb | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
+| [CVE-2026-140000](https://access.redhat.com/security/cve/CVE-2026-140000) | Important | 7.5 | websocket-driver: Denial of Service via improper memory buffer retention | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140001](https://access.redhat.com/security/cve/CVE-2026-140001) | Important | 7.5 | websocket-driver: Denial of Service via memory exhaustion from incomplete message fragments | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140002](https://access.redhat.com/security/cve/CVE-2026-140002) | Important | 7.5 | websocket-driver: Denial of Service via memory exhaustion on closed connections | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140003](https://access.redhat.com/security/cve/CVE-2026-140003) | Important | 7.5 | websocket-driver: Denial of Service via improper WebSocket handshake key parsing | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140005](https://access.redhat.com/security/cve/CVE-2026-140005) | Important | 7.5 | websocket-driver: Denial of Service via improper pong payload handling | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion |  | python-bracex, python3.11-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-125336](https://access.redhat.com/security/cve/CVE-2026-125336) | Important | 7.4 | node-forge: Certificate validation bypass via unenforced X.509 name constraints | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-139849](https://access.redhat.com/security/cve/CVE-2026-139849) | Important | 7.4 | undici: Man-in-the-middle traffic interception via improper TLS configuration handling |  | automation-platform-ui (Under investigation) |
-| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Important | 7.4 | certifi: Removal of emSign root cerificate | controller-operator, eda-controller-operator, hub-operator, lightspeed, lightspeed-operator, platform-resource-operator (Fix deferred) | python-certifi, python3x-certifi (Fix deferred) |
 | [CVE-2026-130644](https://access.redhat.com/security/cve/CVE-2026-130644) | Moderate | 8.1 | ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path | controller-operator, eda-controller-operator, hub-operator, lightspeed-operator, platform-resource-operator (Fix deferred) |  |
 
 ## Inherited from RHEL packages in current images
@@ -93,7 +97,7 @@ The latest `amd64` image in each `ansible-automation-platform-24/*` repository, 
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel8/63a32fff183540f5962ad154) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel9/643d4b213e3e07dce55f772e) | `1.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc) | `4.5` | 2026-12-01 | 0 | 52 | 11 | 1 |
-| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel8/644962e15e9f6e7c2502143c) | `1.0` | 2026-12-01 | 0 | 19 | 11 | 1 |
+| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel8/644962e15e9f6e7c2502143c) | `1.0` | 2026-12-01 | 0 | 20 | 12 | 1 |
 | [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel9/6449633cfb26ed69bfc5d755) | `1.0` | 2026-12-01 | 0 | 10 | 15 | 1 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-supported-rhel8/644963e6a123f7fc40a1ba17) | `1.0` | 2026-12-01 | 0 | 0 | 0 | 0 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-supported-rhel9/6449642e3993031ccdf4cf19) | `1.0` | 2026-12-01 | 0 | 0 | 0 | 0 |
@@ -121,5 +125,5 @@ The latest `amd64` image in each `ansible-automation-platform-24/*` repository, 
 
 | CVE | Severity | CVSS | Summary |
 | :-- | :-- | --: | :-- |
-| [CVE-2026-110858](https://access.redhat.com/security/cve/CVE-2026-110858) | Critical | 8.1 | GitPython: GitPython 3.1.30 before 3.2.0 Command Injection via Remote.pull() Refspec |
+| [CVE-2026-110858](https://access.redhat.com/security/cve/CVE-2026-110858) | Important | 8.1 | GitPython: GitPython 3.1.30 before 3.2.0 Command Injection via Remote.pull() Refspec |
 

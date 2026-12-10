@@ -717,7 +717,7 @@
           "cve": "CVE-2026-110858",
           "cvss3": 8.1,
           "public_date": "2026-10-14",
-          "severity": "Critical",
+          "severity": "Important",
           "summary": "GitPython: GitPython 3.1.30 before 3.2.0 Command Injection via Remote.pull() Refspec"
         },
         {
@@ -745,11 +745,7 @@
       "release_date": "2026-11-11",
       "severity_counts": [
         {
-          "count": 1,
-          "severity": "Critical"
-        },
-        {
-          "count": 3,
+          "count": 4,
           "severity": "Important"
         }
       ]
@@ -757,29 +753,57 @@
   ],
   "all_open": [
     {
-      "cve": "CVE-2026-110858",
-      "cvss3": 8.1,
-      "fixes": [
-        {
-          "advisory": "RHSA-2026:99073",
-          "release_date": "2026-11-11"
-        },
-        {
-          "advisory": "RHSA-2026:99008",
-          "release_date": "2026-11-11"
-        }
-      ],
+      "cve": "CVE-2026-144304",
+      "cvss3": 6.8,
+      "fixes": [],
       "open": [
         {
-          "package": "hub",
+          "package": "controller-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "de-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "de-supported",
+          "state": "Affected"
+        },
+        {
+          "package": "gateway-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "hub-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "lightspeed-operator",
+          "state": "Affected"
+        },
+        {
+          "package": "mcp-tools",
+          "state": "Affected"
+        },
+        {
+          "package": "platform-resource-operator",
           "state": "Affected"
         }
       ],
-      "public_date": "2026-10-14",
+      "public_date": "2026-10-20",
       "severity": "Critical",
       "status": "Affected",
-      "summary": "GitPython: GitPython 3.1.30 before 3.2.0 Command Injection via Remote.pull() Refspec",
-      "unversioned_open": []
+      "summary": "Certifi: Distrust eMudhra intermediate CA certificates due to security concerns",
+      "unversioned_open": [
+        {
+          "package": "python-certifi",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-certifi",
+          "state": "Fix deferred"
+        }
+      ]
     },
     {
       "cve": "CVE-2026-33186",
@@ -864,10 +888,6 @@
       "open": [
         {
           "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "eda-controller",
           "state": "Affected"
         },
         {
@@ -1430,14 +1450,6 @@
           "state": "Affected"
         },
         {
-          "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
           "package": "platform-resource-operator",
           "state": "Affected"
         },
@@ -1450,6 +1462,31 @@
       "severity": "Important",
       "status": "Affected",
       "summary": "ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-110858",
+      "cvss3": 8.1,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:99073",
+          "release_date": "2026-11-11"
+        },
+        {
+          "advisory": "RHSA-2026:99008",
+          "release_date": "2026-11-11"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-10-14",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "GitPython: GitPython 3.1.30 before 3.2.0 Command Injection via Remote.pull() Refspec",
       "unversioned_open": []
     },
     {
@@ -4007,6 +4044,35 @@
       ]
     },
     {
+      "cve": "CVE-2026-62981",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "bracex: Denial of Service via improper handling of empty comma slots in brace expansion",
+      "unversioned_open": [
+        {
+          "package": "python-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.11-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-bracex",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-6321",
       "cvss3": 7.5,
       "fixes": [
@@ -4086,10 +4152,6 @@
       "cvss3": 7.5,
       "fixes": [],
       "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
         {
           "package": "eda-controller",
           "state": "Affected"
@@ -4575,55 +4637,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-144304",
-      "cvss3": 7.4,
-      "fixes": [],
-      "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "eda-controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "gateway-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "platform-resource-operator",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-03",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "certifi: Removal of emSign root cerificate",
-      "unversioned_open": [
-        {
-          "package": "python-certifi",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3x-certifi",
-          "state": "Fix deferred"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-26007",
       "cvss3": 7.4,
       "fixes": [
@@ -4888,14 +4901,6 @@
       "unversioned_open": [
         {
           "package": "automation-controller",
-          "state": "Affected"
-        },
-        {
-          "package": "python-sqlparse",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-sqlparse",
           "state": "Affected"
         }
       ]
@@ -5587,6 +5592,34 @@
       ]
     },
     {
+      "cve": "CVE-2026-140004",
+      "cvss3": 8.2,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-42041",
       "cvss3": 8.2,
       "fixes": [],
@@ -5627,30 +5660,6 @@
         {
           "package": "automation-platform-ui",
           "state": "Under investigation"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-137199",
-      "cvss3": 8.1,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-11-30",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "cross-spawn: Command injection on Windows when spawning batch files",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Fix deferred"
         }
       ]
     },
@@ -6202,6 +6211,146 @@
         {
           "package": "automation-platform-ui",
           "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140000",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "websocket-driver: Denial of Service via improper memory buffer retention",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140001",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "websocket-driver: Denial of Service via memory exhaustion from incomplete message fragments",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140002",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "websocket-driver: Denial of Service via memory exhaustion on closed connections",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140003",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "websocket-driver: Denial of Service via improper WebSocket handshake key parsing",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140005",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "websocket-driver: Denial of Service via improper pong payload handling",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
         }
       ]
     },
@@ -7055,8 +7204,7 @@
     {
       "aap": {
         "images": [
-          "hub",
-          "receptor"
+          "hub"
         ],
         "images_checked": true,
         "product": [],
@@ -7111,17 +7259,14 @@
       "cve": "CVE-2026-111943",
       "cvss3": 6.8,
       "images": [
-        "hub",
-        "receptor"
+        "hub"
       ],
       "packages": [
-        "podman",
         "skopeo"
       ],
       "public_date": "2026-10-20",
       "rhel_advisories": [
-        "RHSA-2026:100640",
-        "RHSA-2026:102296"
+        "RHSA-2026:100640"
       ],
       "severity": "Important",
       "summary": "crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
@@ -7158,9 +7303,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/controller-rhel9/68507584f3a84ed966231f1a",
       "counts": {
         "Critical": 0,
-        "Important": 35,
-        "Low": 0,
-        "Moderate": 6
+        "Important": 36,
+        "Low": 4,
+        "Moderate": 18
       },
       "created": "2026-12-03",
       "name": "controller",
@@ -7197,9 +7342,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-rhel9/68507797be7c37069a4bbed9",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 0,
-        "Moderate": 1
+        "Important": 2,
+        "Low": 4,
+        "Moderate": 13
       },
       "created": "2026-12-03",
       "name": "eda-controller",
@@ -7327,9 +7472,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-server-rhel9/6ab6920b4b12335f4151f33f",
       "counts": {
         "Critical": 0,
-        "Important": 10,
-        "Low": 0,
-        "Moderate": 10
+        "Important": 11,
+        "Low": 4,
+        "Moderate": 22
       },
       "created": "2026-12-03",
       "name": "mcp-server",
@@ -7340,9 +7485,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-tools-rhel9/687f9784947c92cf1233f2a6",
       "counts": {
         "Critical": 0,
-        "Important": 27,
-        "Low": 1,
-        "Moderate": 42
+        "Important": 28,
+        "Low": 5,
+        "Moderate": 54
       },
       "created": "2026-11-20",
       "name": "mcp-tools",
@@ -7367,8 +7512,8 @@
       "counts": {
         "Critical": 0,
         "Important": 30,
-        "Low": 0,
-        "Moderate": 31
+        "Low": 4,
+        "Moderate": 43
       },
       "created": "2026-11-20",
       "name": "receptor",
@@ -7376,7 +7521,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-09T22:24:28Z",
+  "last_updated": "2026-12-10T16:59:31Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -7384,10 +7529,6 @@
       "open": [
         {
           "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "eda-controller",
           "state": "Affected"
         },
         {
@@ -7441,6 +7582,32 @@
       ]
     },
     {
+      "cve": "CVE-2026-140004",
+      "cvss3": 8.2,
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-105929",
       "cvss3": 8.1,
       "open": [
@@ -7457,14 +7624,6 @@
           "state": "Affected"
         },
         {
-          "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
           "package": "platform-resource-operator",
           "state": "Affected"
         },
@@ -7477,28 +7636,6 @@
       "severity": "Important",
       "summary": "ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
       "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-137199",
-      "cvss3": 8.1,
-      "open": [],
-      "public_date": "2026-11-30",
-      "severity": "Important",
-      "summary": "cross-spawn: Command injection on Windows when spawning batch files",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Fix deferred"
-        }
-      ]
     },
     {
       "cve": "CVE-2026-140097",
@@ -7541,49 +7678,6 @@
       "unversioned_open": [
         {
           "package": "automation-eda-controller",
-          "state": "Fix deferred"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-123817",
-      "cvss3": 7.5,
-      "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-11-09",
-      "severity": "Important",
-      "summary": "aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Affected"
-        },
-        {
-          "package": "python-aiohttp",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3.11-aiohttp",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3.12-aiohttp",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3x-aiohttp",
           "state": "Fix deferred"
         }
       ]
@@ -7643,6 +7737,136 @@
       ]
     },
     {
+      "cve": "CVE-2026-140000",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "websocket-driver: Denial of Service via improper memory buffer retention",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140001",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "websocket-driver: Denial of Service via memory exhaustion from incomplete message fragments",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140002",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "websocket-driver: Denial of Service via memory exhaustion on closed connections",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140003",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "websocket-driver: Denial of Service via improper WebSocket handshake key parsing",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140005",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "websocket-driver: Denial of Service via improper pong payload handling",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-145672",
       "cvss3": 7.5,
       "open": [
@@ -7655,6 +7879,33 @@
       "severity": "Important",
       "summary": "litellm: BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy",
       "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-62981",
+      "cvss3": 7.5,
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "summary": "bracex: Denial of Service via improper handling of empty comma slots in brace expansion",
+      "unversioned_open": [
+        {
+          "package": "python-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.11-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-bracex",
+          "state": "Affected"
+        }
+      ]
     },
     {
       "cve": "CVE-2026-125336",
@@ -7693,53 +7944,6 @@
         {
           "package": "automation-platform-ui",
           "state": "Under investigation"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-144304",
-      "cvss3": 7.4,
-      "open": [
-        {
-          "package": "controller",
-          "state": "Affected"
-        },
-        {
-          "package": "controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "eda-controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "gateway-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "platform-resource-operator",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-03",
-      "severity": "Important",
-      "summary": "certifi: Removal of emSign root cerificate",
-      "unversioned_open": [
-        {
-          "package": "python-certifi",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python3x-certifi",
-          "state": "Fix deferred"
         }
       ]
     },
