@@ -4764,9 +4764,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b",
       "counts": {
         "Critical": 0,
-        "Important": 35,
+        "Important": 36,
         "Low": 1,
-        "Moderate": 7
+        "Moderate": 8
       },
       "created": "2026-12-01",
       "name": "controller",
@@ -4777,9 +4777,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel8/650a5671acdb2bef1d5d3a3b",
       "counts": {
         "Critical": 0,
-        "Important": 19,
+        "Important": 20,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-01",
       "name": "de-minimal",
@@ -4790,9 +4790,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab",
       "counts": {
         "Critical": 0,
-        "Important": 9,
-        "Low": 0,
-        "Moderate": 12
+        "Important": 10,
+        "Low": 4,
+        "Moderate": 24
       },
       "created": "2026-12-01",
       "name": "de-minimal",
@@ -4803,9 +4803,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel8/650a5673404cc95b7471f128",
       "counts": {
         "Critical": 0,
-        "Important": 19,
+        "Important": 20,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-01",
       "name": "de-supported",
@@ -4816,9 +4816,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729",
       "counts": {
         "Critical": 0,
-        "Important": 9,
-        "Low": 0,
-        "Moderate": 12
+        "Important": 10,
+        "Low": 4,
+        "Moderate": 24
       },
       "created": "2026-12-01",
       "name": "de-supported",
@@ -4855,9 +4855,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel8/650a567e04a8acbe9995c67e",
       "counts": {
         "Critical": 0,
-        "Important": 19,
+        "Important": 20,
         "Low": 4,
-        "Moderate": 26
+        "Moderate": 27
       },
       "created": "2026-11-20",
       "name": "ee-minimal",
@@ -4868,9 +4868,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel9/650a567e82adff7ec49ffba5",
       "counts": {
         "Critical": 0,
-        "Important": 29,
-        "Low": 5,
-        "Moderate": 53
+        "Important": 30,
+        "Low": 9,
+        "Moderate": 65
       },
       "created": "2026-11-20",
       "name": "ee-minimal",
@@ -4907,9 +4907,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-proxy-rhel8/65fb2c7e00cb07a40c3a3b92",
       "counts": {
         "Critical": 0,
-        "Important": 17,
+        "Important": 18,
         "Low": 3,
-        "Moderate": 20
+        "Moderate": 21
       },
       "created": "2026-11-20",
       "name": "gateway-proxy",
@@ -4920,9 +4920,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-rhel8/65fb13bee8487e084d4a543d",
       "counts": {
         "Critical": 0,
-        "Important": 46,
+        "Important": 47,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-01",
       "name": "gateway",
@@ -4933,9 +4933,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-rhel8/650a5678404cc95b7471f18d",
       "counts": {
         "Critical": 0,
-        "Important": 27,
+        "Important": 28,
         "Low": 4,
-        "Moderate": 32
+        "Moderate": 33
       },
       "created": "2026-11-20",
       "name": "hub",
@@ -4972,9 +4972,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-rhel8/6605905de7ac62d9c5ab01f2",
       "counts": {
         "Critical": 0,
-        "Important": 15,
+        "Important": 16,
         "Low": 0,
-        "Moderate": 8
+        "Moderate": 9
       },
       "created": "2026-12-01",
       "name": "lightspeed",
@@ -4998,9 +4998,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d",
       "counts": {
         "Critical": 0,
-        "Important": 22,
+        "Important": 23,
         "Low": 3,
-        "Moderate": 29
+        "Moderate": 30
       },
       "created": "2026-11-20",
       "name": "receptor",
@@ -5008,7 +5008,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-10T16:59:31Z",
+  "last_updated": "2026-12-11T00:02:29Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -5362,32 +5362,6 @@
         },
         {
           "package": "python3.12-bracex",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-125336",
-      "cvss3": 7.4,
-      "open": [],
-      "public_date": "2026-11-10",
-      "severity": "Important",
-      "summary": "node-forge: Certificate validation bypass via unenforced X.509 name constraints",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-platform-ui",
           "state": "Affected"
         }
       ]

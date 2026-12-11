@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 10, 2026 at 16:59 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 11, 2026 at 00:02 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -12,7 +12,7 @@
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.5 (last 90 days) | **2** |
 | [Fixes released](#fixes-released) (last 30 days) | **6** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **19** |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **18** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **161** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
@@ -81,7 +81,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-140003](https://access.redhat.com/security/cve/CVE-2026-140003) | Important | 7.5 | websocket-driver: Denial of Service via improper WebSocket handshake key parsing |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140005](https://access.redhat.com/security/cve/CVE-2026-140005) | Important | 7.5 | websocket-driver: Denial of Service via improper pong payload handling |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion |  | python-bracex, python3.11-bracex, python3.12-bracex (Affected) |
-| [CVE-2026-125336](https://access.redhat.com/security/cve/CVE-2026-125336) | Important | 7.4 | node-forge: Certificate validation bypass via unenforced X.509 name constraints |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-139849](https://access.redhat.com/security/cve/CVE-2026-139849) | Important | 7.4 | undici: Man-in-the-middle traffic interception via improper TLS configuration handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-130644](https://access.redhat.com/security/cve/CVE-2026-130644) | Moderate | 8.1 | ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path | ansible-dev-tools, controller-operator, de-minimal, eda-controller, eda-controller-operator, ee-minimal, gateway-operator, hub, hub-operator, lightspeed-operator, platform-resource-operator (Fix deferred) |  |
 
@@ -105,25 +104,25 @@ The latest `amd64` image in each `ansible-automation-platform-25/*` repository, 
 | [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ansible-python-base-rhel9/650a566671ef4510aa48463c) | `1.0.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ansible-python-toolkit-rhel8/650a56689f16fe13e6c1d1f9) | `1.0.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ansible-python-toolkit-rhel9/650a5669f13c88d35568baae) | `1.0.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b) | `4.6` | 2026-12-01 | 0 | 35 | 7 | 1 |
-| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel8/650a5671acdb2bef1d5d3a3b) | `1.1` | 2026-12-01 | 0 | 19 | 11 | 1 |
-| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab) | `1.1` | 2026-12-01 | 0 | 9 | 12 | 0 |
-| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel8/650a5673404cc95b7471f128) | `1.1` | 2026-12-01 | 0 | 19 | 11 | 1 |
-| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729) | `1.1` | 2026-12-01 | 0 | 9 | 12 | 0 |
+| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b) | `4.6` | 2026-12-01 | 0 | 36 | 8 | 1 |
+| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel8/650a5671acdb2bef1d5d3a3b) | `1.1` | 2026-12-01 | 0 | 20 | 12 | 1 |
+| [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab) | `1.1` | 2026-12-01 | 0 | 10 | 24 | 4 |
+| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel8/650a5673404cc95b7471f128) | `1.1` | 2026-12-01 | 0 | 20 | 12 | 1 |
+| [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729) | `1.1` | 2026-12-01 | 0 | 10 | 24 | 4 |
 | [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-rhel8/650a56769f16fe13e6c1d254) | `1.1.23` | 2026-11-20 | 0 | 26 | 33 | 4 |
 | [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-ui-rhel8/650a5677263d8f17a6eed92c) | `1.1.23` | 2026-12-01 | 0 | 20 | 17 | 1 |
-| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel8/650a567e04a8acbe9995c67e) | `2.0` | 2026-11-20 | 0 | 19 | 26 | 4 |
-| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel9/650a567e82adff7ec49ffba5) | `2.0` | 2026-11-20 | 0 | 29 | 53 | 5 |
+| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel8/650a567e04a8acbe9995c67e) | `2.0` | 2026-11-20 | 0 | 20 | 27 | 4 |
+| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel9/650a567e82adff7ec49ffba5) | `2.0` | 2026-11-20 | 0 | 30 | 65 | 9 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-supported-rhel8/650a568071ef4510aa484727) | `2.0` | 2026-11-25 | 0 | 0 | 0 | 0 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-supported-rhel9/650a56807ab682340da38ad5) | `2.0` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [gateway-proxy](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-proxy-rhel8/65fb2c7e00cb07a40c3a3b92) | `2.5` | 2026-11-20 | 0 | 17 | 20 | 3 |
-| [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-rhel8/65fb13bee8487e084d4a543d) | `2.5` | 2026-12-01 | 0 | 46 | 11 | 1 |
-| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-rhel8/650a5678404cc95b7471f18d) | `4.10` | 2026-11-20 | 0 | 27 | 32 | 4 |
+| [gateway-proxy](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-proxy-rhel8/65fb2c7e00cb07a40c3a3b92) | `2.5` | 2026-11-20 | 0 | 18 | 21 | 3 |
+| [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-rhel8/65fb13bee8487e084d4a543d) | `2.5` | 2026-12-01 | 0 | 47 | 12 | 1 |
+| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-rhel8/650a5678404cc95b7471f18d) | `4.10` | 2026-11-20 | 0 | 28 | 33 | 4 |
 | [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-web-rhel8/650a56799f16fe13e6c1d279) | `4.10` | 2026-12-01 | 0 | 20 | 17 | 1 |
 | [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-chatbot-rhel8/67eefd8c315ebed53e80cd2d) | `2.5.260325` | 2026-03-31 | 1 | 59 | 110 | 12 |
-| [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-rhel8/6605905de7ac62d9c5ab01f2) | `2.5` | 2026-12-01 | 0 | 15 | 8 | 0 |
+| [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-rhel8/6605905de7ac62d9c5ab01f2) | `2.5` | 2026-12-01 | 0 | 16 | 9 | 0 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/platform-resource-runner-rhel8/650a567a7ab682340da38a97) | `2.5` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d) | `1.6` | 2026-11-20 | 0 | 22 | 29 | 3 |
+| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d) | `1.6` | 2026-11-20 | 0 | 23 | 30 | 3 |
 
 ## CVEs fixed by advisory
 

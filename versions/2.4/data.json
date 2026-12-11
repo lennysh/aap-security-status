@@ -3626,9 +3626,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc",
       "counts": {
         "Critical": 0,
-        "Important": 52,
+        "Important": 53,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-01",
       "name": "controller",
@@ -3652,9 +3652,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel9/6449633cfb26ed69bfc5d755",
       "counts": {
         "Critical": 0,
-        "Important": 10,
-        "Low": 1,
-        "Moderate": 15
+        "Important": 11,
+        "Low": 5,
+        "Moderate": 27
       },
       "created": "2026-12-01",
       "name": "de-minimal",
@@ -3691,9 +3691,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-rhel8/642357ed8ba3444eae19510b",
       "counts": {
         "Critical": 0,
-        "Important": 18,
+        "Important": 19,
         "Low": 1,
-        "Moderate": 10
+        "Moderate": 11
       },
       "created": "2026-12-01",
       "name": "eda-controller",
@@ -3704,9 +3704,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044",
       "counts": {
         "Critical": 0,
-        "Important": 19,
+        "Important": 20,
         "Low": 1,
-        "Moderate": 16
+        "Moderate": 17
       },
       "created": "2026-12-01",
       "name": "eda-controller-ui",
@@ -3730,9 +3730,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel8/63a3338544b6f291781716c7",
       "counts": {
         "Critical": 0,
-        "Important": 19,
+        "Important": 20,
         "Low": 4,
-        "Moderate": 26
+        "Moderate": 27
       },
       "created": "2026-11-20",
       "name": "ee-minimal",
@@ -3743,9 +3743,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel9/643d4c13fae71880450b6108",
       "counts": {
         "Critical": 0,
-        "Important": 31,
-        "Low": 5,
-        "Moderate": 60
+        "Important": 32,
+        "Low": 9,
+        "Moderate": 72
       },
       "created": "2026-11-20",
       "name": "ee-minimal",
@@ -3782,9 +3782,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580",
       "counts": {
         "Critical": 0,
-        "Important": 26,
+        "Important": 27,
         "Low": 4,
-        "Moderate": 32
+        "Moderate": 33
       },
       "created": "2026-11-20",
       "name": "hub",
@@ -3795,9 +3795,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-web-rhel8/63a334fccdc6fa07ca9d84b5",
       "counts": {
         "Critical": 0,
-        "Important": 19,
+        "Important": 20,
         "Low": 1,
-        "Moderate": 16
+        "Moderate": 17
       },
       "created": "2026-12-01",
       "name": "hub-web",
@@ -3808,9 +3808,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/lightspeed-rhel8/665f3b2bc83b18e56fdc4725",
       "counts": {
         "Critical": 0,
-        "Important": 15,
+        "Important": 16,
         "Low": 1,
-        "Moderate": 10
+        "Moderate": 11
       },
       "created": "2026-12-01",
       "name": "lightspeed",
@@ -3831,7 +3831,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-10T16:59:31Z",
+  "last_updated": "2026-12-11T00:02:29Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -4181,37 +4181,6 @@
         },
         {
           "package": "python3.12-bracex",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-125336",
-      "cvss3": 7.4,
-      "open": [
-        {
-          "package": "lightspeed",
-          "state": "Fix deferred"
-        }
-      ],
-      "public_date": "2026-11-10",
-      "severity": "Important",
-      "summary": "node-forge: Certificate validation bypass via unenforced X.509 name constraints",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-platform-ui",
           "state": "Affected"
         }
       ]

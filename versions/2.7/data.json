@@ -6411,9 +6411,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/controller-rhel9/69fb1e31d5ea7ba39df68f2e",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 0,
-        "Moderate": 1
+        "Important": 4,
+        "Low": 4,
+        "Moderate": 13
       },
       "created": "2026-12-07",
       "name": "controller",
@@ -6450,9 +6450,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-rhel9/69fb1e38334895d2d9c40caf",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 0,
-        "Moderate": 1
+        "Important": 2,
+        "Low": 4,
+        "Moderate": 13
       },
       "created": "2026-12-07",
       "name": "eda-controller",
@@ -6463,9 +6463,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-ui-rhel9/69fb1e3999e6736b44831255",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 0,
-        "Moderate": 4
+        "Important": 3,
+        "Low": 4,
+        "Moderate": 16
       },
       "created": "2026-12-07",
       "name": "eda-controller-ui",
@@ -6515,9 +6515,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-rhel9/69fb1e39e4a1403f6ffd0731",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 0,
-        "Moderate": 1
+        "Important": 2,
+        "Low": 4,
+        "Moderate": 13
       },
       "created": "2026-12-07",
       "name": "gateway",
@@ -6528,9 +6528,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-rhel9/69fb1e3ab676d09c25c65df6",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 0,
-        "Moderate": 1
+        "Important": 2,
+        "Low": 4,
+        "Moderate": 13
       },
       "created": "2026-12-07",
       "name": "hub",
@@ -6541,9 +6541,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-web-rhel9/69fb1e3b99e6736b44831264",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 0,
-        "Moderate": 4
+        "Important": 3,
+        "Low": 4,
+        "Moderate": 16
       },
       "created": "2026-12-07",
       "name": "hub-web",
@@ -6567,9 +6567,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-rhel9/69fb1e2823f7b641fc14c49b",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 0,
-        "Moderate": 1
+        "Important": 2,
+        "Low": 4,
+        "Moderate": 13
       },
       "created": "2026-12-07",
       "name": "lightspeed",
@@ -6580,9 +6580,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 0,
-        "Moderate": 4
+        "Important": 2,
+        "Low": 4,
+        "Moderate": 16
       },
       "created": "2026-12-07",
       "name": "mcp-server",
@@ -6593,9 +6593,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-tools-rhel9/69fb1e2ad48b234d2b68757b",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 0,
-        "Moderate": 4
+        "Important": 3,
+        "Low": 4,
+        "Moderate": 16
       },
       "created": "2026-12-07",
       "name": "mcp-tools",
@@ -6632,9 +6632,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/receptor-rhel9/69fb1e4245f6af701dad87f0",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 0,
-        "Moderate": 1
+        "Important": 2,
+        "Low": 4,
+        "Moderate": 13
       },
       "created": "2026-12-07",
       "name": "receptor",
@@ -6642,7 +6642,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-10T16:59:31Z",
+  "last_updated": "2026-12-11T00:02:29Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -7035,32 +7035,6 @@
         },
         {
           "package": "python3.12-bracex",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-125336",
-      "cvss3": 7.4,
-      "open": [],
-      "public_date": "2026-11-10",
-      "severity": "Important",
-      "summary": "node-forge: Certificate validation bypass via unenforced X.509 name constraints",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-platform-ui",
           "state": "Affected"
         }
       ]
