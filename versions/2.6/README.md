@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 11, 2026 at 00:02 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 12, 2026 at 00:26 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,10 +11,10 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.6 (last 90 days) | **2** |
-| [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **18** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **217** |
-| [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
+| [Fixes released](#fixes-released) (last 30 days) | **2** advisories |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **21** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **220** |
+| [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
 
@@ -23,7 +23,7 @@ Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and abov
 [Red Hat Security Bulletins](https://access.redhat.com/security/vulnerabilities) from the last 90 days. Bulletins list the products that own the affected packages, so a RHEL package inside AAP images usually appears as RHEL only. The AAP 2.6 lines below come from Red Hat's CVE data and Container Catalog.
 
 - [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) **Critical** · 2026-10-20 · Ongoing: Certificate compromise - eMudhra (4 CVEs)
-    - Latest AAP 2.6 images that contain affected packages: hub. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
+    - Latest AAP 2.6 images that contain affected packages: ansible-python-base, ansible-python-toolkit, hub, receptor. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
     - RHEL is affected: update the RHEL hosts AAP runs on.
 - [RHSB-2026-015](https://access.redhat.com/security/vulnerabilities/RHSB-2026-015) **Important** · 2026-10-22 · Ongoing: Out-of-Bounds Write - Google Brotli Decoder ("node2shell") (1 CVE)
     - AAP 2.6 packages, [CVE-2026-111497](https://access.redhat.com/security/cve/CVE-2026-111497): fixed in [RHSA-2026:94101](https://access.redhat.com/errata/RHSA-2026:94101), [RHSA-2026:92856](https://access.redhat.com/errata/RHSA-2026:92856)
@@ -53,7 +53,6 @@ Advisories released in the last 30 days with fixes for AAP 2.6. Advisories with 
 | :-- | :-- | :-- | :-- |
 | [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765) | 2026-11-20 | 55 (55 Important) |  |
 | [RHSA-2026:100715](https://access.redhat.com/errata/RHSA-2026:100715) | 2026-11-19 | 42 (42 Important) |  |
-| [RHSA-2026:99008](https://access.redhat.com/errata/RHSA-2026:99008), [RHSA-2026:99073](https://access.redhat.com/errata/RHSA-2026:99073) | 2026-11-11 | 4 (4 Important) |  |
 
 ## New CVEs without a fix
 
@@ -61,7 +60,7 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 
 | CVE | Severity | CVSS | Summary | Open in AAP 2.6 | Version not specified |
 | :-- | :-- | --: | :-- | :-- | :-- |
-| [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | django: Server-side file-write via `RasterField` assignment | controller, hub, lightspeed (Affected) | automation-controller, python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |
+| [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | django: Server-side file-write via `RasterField` assignment | hub, lightspeed (Affected) | python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | react-router: Application disruption via prototype pollution during data deserialization | gateway (Affected) | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-140004](https://access.redhat.com/security/cve/CVE-2026-140004) | Important | 8.2 | websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-105929](https://access.redhat.com/security/cve/CVE-2026-105929) | Important | 8.1 | ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory | ansible-dev-tools, controller-operator, gateway-operator, platform-resource-operator, platform-resource-runner (Affected) |  |
@@ -70,12 +69,15 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-133245](https://access.redhat.com/security/cve/CVE-2026-133245) | Important | 7.5 | parse5: Denial of Service via malformed Unicode surrogate input |  | automation-platform-ui (Affected) |
 | [CVE-2026-134813](https://access.redhat.com/security/cve/CVE-2026-134813) | Important | 7.5 | websocket-driver: Denial of Service via decompression bomb |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
+| [CVE-2026-139998](https://access.redhat.com/security/cve/CVE-2026-139998) | Important | 7.5 | react-router: Denial of Service via regular expression route matching | gateway (Affected) | aoc-azure-aap-installer, automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway, automation-hub, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Fix deferred) |
 | [CVE-2026-140000](https://access.redhat.com/security/cve/CVE-2026-140000) | Important | 7.5 | websocket-driver: Denial of Service via improper memory buffer retention |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140001](https://access.redhat.com/security/cve/CVE-2026-140001) | Important | 7.5 | websocket-driver: Denial of Service via memory exhaustion from incomplete message fragments |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140002](https://access.redhat.com/security/cve/CVE-2026-140002) | Important | 7.5 | websocket-driver: Denial of Service via memory exhaustion on closed connections |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140003](https://access.redhat.com/security/cve/CVE-2026-140003) | Important | 7.5 | websocket-driver: Denial of Service via improper WebSocket handshake key parsing |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140005](https://access.redhat.com/security/cve/CVE-2026-140005) | Important | 7.5 | websocket-driver: Denial of Service via improper pong payload handling |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
+| [CVE-2026-140009](https://access.redhat.com/security/cve/CVE-2026-140009) | Important | 7.5 | ws: Denial of Service via unbounded Pong response buffering | gateway (Affected) | automation-platform-ui (Affected); automation-controller, automation-eda-controller (Fix deferred) |
 | [CVE-2026-145672](https://access.redhat.com/security/cve/CVE-2026-145672) | Important | 7.5 | litellm: BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy | lightspeed-chatbot (Affected) |  |
+| [CVE-2026-62980](https://access.redhat.com/security/cve/CVE-2026-62980) | Important | 7.5 | bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion | ansible-dev-tools, hub, lightspeed (Affected) | python-bracex, python3.11-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion | lightspeed (Affected) | python-bracex, python3.11-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-139849](https://access.redhat.com/security/cve/CVE-2026-139849) | Important | 7.4 | undici: Man-in-the-middle traffic interception via improper TLS configuration handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-130644](https://access.redhat.com/security/cve/CVE-2026-130644) | Moderate | 8.1 | ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path | ansible-dev-tools, controller-operator, gateway-operator, hub, hub-operator, platform-resource-operator, platform-resource-runner (Affected) |  |
@@ -86,7 +88,8 @@ CVEs that the [Red Hat Container Catalog](https://catalog.redhat.com/) reports f
 
 | CVE | Severity | Package | Bulletin | RHEL fix | Images |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [CVE-2026-111943](https://access.redhat.com/security/cve/CVE-2026-111943) | Important | skopeo | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) | [RHSA-2026:100640](https://access.redhat.com/errata/RHSA-2026:100640) | hub |
+| [CVE-2026-114406](https://access.redhat.com/security/cve/CVE-2026-114406) | Critical | ca-certificates | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) | [RHSA-2026:88459](https://access.redhat.com/errata/RHSA-2026:88459) | ansible-python-base, ansible-python-toolkit |
+| [CVE-2026-111943](https://access.redhat.com/security/cve/CVE-2026-111943) | Important | podman, skopeo | [RHSB-2026-012](https://access.redhat.com/security/vulnerabilities/RHSB-2026-012) | [RHSA-2026:100640](https://access.redhat.com/errata/RHSA-2026:100640), [RHSA-2026:102296](https://access.redhat.com/errata/RHSA-2026:102296) | hub, receptor |
 
 ### Current images
 
@@ -94,8 +97,8 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 
 | Image | Tag | Built | Critical | Important | Moderate | Low |
 | :-- | :-- | :-- | --: | --: | --: | --: |
-| [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ansible-python-base-rhel9/66fed79feb1c4cfb6b222f01) | `1.0` | 2025-10-10 | 0 | 2 | 3 | 1 |
-| [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ansible-python-toolkit-rhel9/66fed7a45e3bf84c50ffbf77) | `1.0` | 2025-10-10 | 0 | 2 | 5 | 1 |
+| [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ansible-python-base-rhel9/66fed79feb1c4cfb6b222f01) | `1.0` | 2025-10-10 | 1 | 64 | 144 | 46 |
+| [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ansible-python-toolkit-rhel9/66fed7a45e3bf84c50ffbf77) | `1.0` | 2025-10-10 | 1 | 72 | 163 | 53 |
 | [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/controller-rhel9/68507584f3a84ed966231f1a) | `4.7` | 2026-12-03 | 0 | 37 | 18 | 4 |
 | [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-minimal-rhel9/66fed7ad6ae4c44aa5de8c72) | `1.2` | 2026-12-03 | 0 | 0 | 0 | 0 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-supported-rhel9/66fed7b3b603033a6460028a) | `1.2` | 2026-12-03 | 0 | 0 | 0 | 0 |
@@ -112,7 +115,7 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | [mcp-server](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-server-rhel9/6ab6920b4b12335f4151f33f) | `2.6.20261116` | 2026-12-03 | 0 | 11 | 22 | 4 |
 | [mcp-tools](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-tools-rhel9/687f9784947c92cf1233f2a6) | `2.6` | 2026-11-20 | 0 | 28 | 54 | 5 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/platform-resource-runner-rhel9/68507c45031b575063a78d24) | `2.6` | 2026-11-20 | 0 | 0 | 0 | 0 |
-| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/receptor-rhel9/68507c9b6546ffdb072a0fea) | `1.6` | 2026-11-20 | 0 | 30 | 43 | 4 |
+| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/receptor-rhel9/68507c9b6546ffdb072a0fea) | `1.6` | 2026-11-20 | 0 | 31 | 43 | 4 |
 
 ## CVEs fixed by advisory
 
@@ -222,13 +225,4 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | [CVE-2026-97687](https://access.redhat.com/security/cve/CVE-2026-97687) | Important | 7.4 | urllib3: Traffic interception via HTTPS proxy TLS configuration override |
 | [CVE-2026-96644](https://access.redhat.com/security/cve/CVE-2026-96644) | Important | 7.1 | pillow: Denial of Service via out-of-bounds read in metafile parser |
 | [CVE-2026-102278](https://access.redhat.com/security/cve/CVE-2026-102278) | Important | 6.5 | brace-expansion: Denial of Service via uncontrolled recursion in nested brace patterns |
-
-### RHSA-2026:99008, RHSA-2026:99073 (2026-11-11)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-110858](https://access.redhat.com/security/cve/CVE-2026-110858) | Important | 8.1 | GitPython: GitPython 3.1.30 before 3.2.0 Command Injection via Remote.pull() Refspec |
-| [CVE-2026-110856](https://access.redhat.com/security/cve/CVE-2026-110856) | Important | 7.5 | GitPython: Denial of Service via regular expression backtracking in date parsing |
-| [CVE-2026-110857](https://access.redhat.com/security/cve/CVE-2026-110857) | Important | 7.5 | GitPython: Arbitrary code execution via unsafe URL protocol handling |
-| [CVE-2026-110859](https://access.redhat.com/security/cve/CVE-2026-110859) | Important | 7.5 | GitPython: Arbitrary file read via argument injection in branch checkout |
 

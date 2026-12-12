@@ -545,27 +545,6 @@
           "severity": "Important"
         }
       ]
-    },
-    {
-      "advisories": [
-        "RHSA-2026:99039"
-      ],
-      "cves": [
-        {
-          "cve": "CVE-2026-110858",
-          "cvss3": 8.1,
-          "public_date": "2026-10-14",
-          "severity": "Important",
-          "summary": "GitPython: GitPython 3.1.30 before 3.2.0 Command Injection via Remote.pull() Refspec"
-        }
-      ],
-      "release_date": "2026-11-11",
-      "severity_counts": [
-        {
-          "count": 1,
-          "severity": "Important"
-        }
-      ]
     }
   ],
   "all_open": [
@@ -660,10 +639,6 @@
           "state": "Affected"
         },
         {
-          "package": "controller",
-          "state": "Affected"
-        },
-        {
           "package": "hub",
           "state": "Affected"
         },
@@ -681,10 +656,6 @@
       "status": "Affected",
       "summary": "django: Server-side file-write via `RasterField` assignment",
       "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Affected"
-        },
         {
           "package": "automation-dashboard",
           "state": "Fix deferred"
@@ -2466,6 +2437,92 @@
         {
           "package": "python3x-pyasn1",
           "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139998",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "react-router: Denial of Service via regular expression route matching",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140009",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "ws: Denial of Service via unbounded Pong response buffering",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
         }
       ]
     },
@@ -5076,10 +5133,6 @@
       "summary": "aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly",
       "unversioned_open": [
         {
-          "package": "automation-controller",
-          "state": "Affected"
-        },
-        {
           "package": "python-aiohttp",
           "state": "Fix deferred"
         },
@@ -5703,6 +5756,30 @@
       "unversioned_open": [
         {
           "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-62980",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion",
+      "unversioned_open": [
+        {
+          "package": "python-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.11-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-bracex",
           "state": "Affected"
         }
       ]
@@ -6642,7 +6719,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-11T00:02:29Z",
+  "last_updated": "2026-12-12T00:26:57Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -6650,10 +6727,6 @@
       "open": [
         {
           "package": "aap-cloud-billing",
-          "state": "Affected"
-        },
-        {
-          "package": "controller",
           "state": "Affected"
         },
         {
@@ -6673,10 +6746,6 @@
       "severity": "Important",
       "summary": "django: Server-side file-write via `RasterField` assignment",
       "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Affected"
-        },
         {
           "package": "automation-dashboard",
           "state": "Fix deferred"
@@ -6874,6 +6943,61 @@
       ]
     },
     {
+      "cve": "CVE-2026-139998",
+      "cvss3": 7.5,
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "react-router: Denial of Service via regular expression route matching",
+      "unversioned_open": [
+        {
+          "package": "aoc-azure-aap-installer",
+          "state": "Affected"
+        },
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-140000",
       "cvss3": 7.5,
       "open": [],
@@ -7004,6 +7128,33 @@
       ]
     },
     {
+      "cve": "CVE-2026-140009",
+      "cvss3": 7.5,
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-30",
+      "severity": "Important",
+      "summary": "ws: Denial of Service via unbounded Pong response buffering",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-145672",
       "cvss3": 7.5,
       "open": [
@@ -7016,6 +7167,28 @@
       "severity": "Important",
       "summary": "litellm: BerriAI LiteLLM before 1.103.10 Unauthenticated File Read on Enterprise Proxy",
       "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-62980",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "summary": "bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion",
+      "unversioned_open": [
+        {
+          "package": "python-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.11-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-bracex",
+          "state": "Affected"
+        }
+      ]
     },
     {
       "cve": "CVE-2026-62981",
