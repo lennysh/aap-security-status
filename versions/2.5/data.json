@@ -2261,10 +2261,6 @@
           "state": "Fix deferred"
         },
         {
-          "package": "python3.11-drools-jpy-jar",
-          "state": "Affected"
-        },
-        {
           "package": "python3.12-drools-jpy-jar",
           "state": "Fix deferred"
         },
@@ -3589,6 +3585,46 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-147505",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-08",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "jsdiff: Denial of Service via uncontrolled recursion in patch processing",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Fix deferred"
         }
       ]
     },
@@ -5140,7 +5176,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-16T17:56:18Z",
+  "last_updated": "2026-12-17T14:17:13Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
@@ -5567,6 +5603,44 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-147505",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-08",
+      "severity": "Important",
+      "summary": "jsdiff: Denial of Service via uncontrolled recursion in patch processing",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Fix deferred"
         }
       ]
     },

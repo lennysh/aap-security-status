@@ -18,14 +18,14 @@ A daily, per-version summary of security information for Red Hat Ansible Automat
 Click a version to see its details. Each version also has a machine-readable `data.json`.
 
 [comment]: <> (BEGIN Ansible Managed)
-🕒 **Last updated:** December 16, 2026 at 17:56 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 17, 2026 at 14:17 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 | Version (click for details) | Support phase | Bulletins affecting it (90 days) | Fixes released (30 days) | New CVEs without a fix (30 days) | All open CVEs | Critical CVEs in current images |
 | :-- | :-- | --: | --: | --: | --: | --: |
-| [AAP 2.7](./versions/2.7/README.md) | Full Support | 1 | 5 | 23 | [216](./versions/2.7/open-cves.md) | 0 |
-| [AAP 2.6](./versions/2.6/README.md) | Maintenance Support | 2 | 3 | 23 | [215](./versions/2.6/open-cves.md) | 1 |
-| [AAP 2.5](./versions/2.5/README.md) | Maintenance Support | 2 | 5 | 25 | [168](./versions/2.5/open-cves.md) | 1 |
-| [AAP 2.4](./versions/2.4/README.md) | Maintenance Support | 2 | 1 | 23 | [144](./versions/2.4/open-cves.md) | 1 |
+| [AAP 2.7](./versions/2.7/README.md) | Full Support | 1 | 5 | 25 | [218](./versions/2.7/open-cves.md) | 0 |
+| [AAP 2.6](./versions/2.6/README.md) | Maintenance Support | 2 | 3 | 25 | [217](./versions/2.6/open-cves.md) | 1 |
+| [AAP 2.5](./versions/2.5/README.md) | Maintenance Support | 2 | 5 | 26 | [169](./versions/2.5/open-cves.md) | 1 |
+| [AAP 2.4](./versions/2.4/README.md) | Maintenance Support | 2 | 1 | 24 | [145](./versions/2.4/open-cves.md) | 1 |
 
 ### Recent security bulletins
 

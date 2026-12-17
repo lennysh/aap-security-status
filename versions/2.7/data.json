@@ -3776,6 +3776,22 @@
       ]
     },
     {
+      "cve": "CVE-2026-136535",
+      "cvss3": 7.2,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-24",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "litellm: Arbitrary code execution via command injection in MCP stdio configuration",
+      "unversioned_open": []
+    },
+    {
       "cve": "CVE-2026-34993",
       "cvss3": 7.2,
       "fixes": [
@@ -5346,6 +5362,46 @@
       ]
     },
     {
+      "cve": "CVE-2026-147505",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-08",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "jsdiff: Denial of Service via uncontrolled recursion in patch processing",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-151515",
       "cvss3": 7.5,
       "fixes": [],
@@ -5951,10 +6007,6 @@
         {
           "package": "python-drools-jpy-jar",
           "state": "Fix deferred"
-        },
-        {
-          "package": "python3.11-drools-jpy-jar",
-          "state": "Affected"
         },
         {
           "package": "python3.12-drools-jpy-jar",
@@ -6785,7 +6837,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9/69fb1e27c63023ff07ea7b99",
       "counts": {
         "Critical": 0,
-        "Important": 18,
+        "Important": 21,
         "Low": 6,
         "Moderate": 26
       },
@@ -6811,9 +6863,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03",
       "counts": {
         "Critical": 0,
-        "Important": 3,
+        "Important": 5,
         "Low": 5,
-        "Moderate": 12
+        "Moderate": 13
       },
       "created": "2026-12-16",
       "name": "mcp-server",
@@ -6873,7 +6925,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-16T17:56:18Z",
+  "last_updated": "2026-12-17T14:17:13Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
@@ -7313,6 +7365,44 @@
       ]
     },
     {
+      "cve": "CVE-2026-147505",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-08",
+      "severity": "Important",
+      "summary": "jsdiff: Denial of Service via uncontrolled recursion in patch processing",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-hub",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Affected"
+        },
+        {
+          "package": "python-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.12-galaxy-ng",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3x-galaxy-ng",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-151515",
       "cvss3": 7.5,
       "open": [],
@@ -7407,6 +7497,20 @@
           "state": "Under investigation"
         }
       ]
+    },
+    {
+      "cve": "CVE-2026-136535",
+      "cvss3": 7.2,
+      "open": [
+        {
+          "package": "lightspeed-chatbot",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-24",
+      "severity": "Important",
+      "summary": "litellm: Arbitrary code execution via command injection in MCP stdio configuration",
+      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-119380",
