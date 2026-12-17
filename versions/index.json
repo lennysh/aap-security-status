@@ -1,6 +1,16 @@
 {
   "bulletins": [
     {
+      "cves": [],
+      "date": "2026-12-17",
+      "id": "RHSB-2026-023",
+      "nickname": "",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "Multiple vulnerabilities, December 2026 release - PHP",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-023"
+    },
+    {
       "cves": [
         "CVE-2026-133354"
       ],
@@ -149,7 +159,7 @@
       "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-016"
     }
   ],
-  "last_updated": "2026-12-17T14:17:13Z",
+  "last_updated": "2026-12-17T21:39:48Z",
   "settings": {
     "bulletins": true,
     "container_images": true,
