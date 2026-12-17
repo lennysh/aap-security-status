@@ -48,7 +48,7 @@
     aap_security_status_versions_out: "{{ aap_security_status_versions_out | default([]) + [item | combine({'last_updated': __stamp})] }}"
   vars:
     __old_raw: "{{ lookup('ansible.builtin.file', playbook_dir ~ '/versions/' ~ item.version ~ '/data.json', errors='ignore') }}"
-    __old: "{{ (__old_raw | from_json) if __old_raw else {} }}"
+    __old: "{{ (__old_raw | from_json) if (__old_raw is string and __old_raw | trim != '') else (__old_raw if __old_raw is mapping else {}) }}"
     __same: "{{ (__old | dict2items | rejectattr('key', 'equalto', 'last_updated') | items2dict) == item }}"
     __stamp: "{{ __old.last_updated if (__same and __old.last_updated is defined) else aap_security_status_now }}"
   loop: "{{ aap_security_status_result.versions }}"
@@ -71,7 +71,7 @@
     mode: "0644"
   vars:
     __old_raw: "{{ lookup('ansible.builtin.file', playbook_dir ~ '/versions/index.json', errors='ignore') }}"
-    __old: "{{ (__old_raw | from_json) if __old_raw else {} }}"
+    __old: "{{ (__old_raw | from_json) if (__old_raw is string and (__old_raw | trim | length > 0)) else (__old_raw if __old_raw is mapping else {}) }}"
     __same: "{{ (__old | dict2items | rejectattr('key', 'equalto', 'last_updated') | items2dict) == __index }}"
     __own: "{{ __old.last_updated if (__same and __old.last_updated is defined) else aap_security_status_now }}"
     # The index is as new as its newest version.
