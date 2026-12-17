@@ -24,6 +24,7 @@
     msg:
       - "Requests: {{ __stats.requests }}, CVE details: {{ __stats.details }}, images: {{ __stats.images }}"
       - "Versions: {{ aap_security_status_result.versions | map(attribute='version') | join(', ') }}"
+      - "CVE detail failures: {{ __stats.detail_failures | default([]) | join(', ') | default('none', true) }}"
       - "Warnings: {{ aap_security_status_result.warnings_list | default([]) | join('; ') | default('none', true) }}"
   vars:
     __stats: "{{ aap_security_status_result.stats }}"

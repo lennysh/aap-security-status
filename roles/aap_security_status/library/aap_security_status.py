@@ -569,7 +569,8 @@ def run_module():
 
     def detail(cve):
         try:
-            return fetch.get("%s/cve/%s.json" % (SECDATA, cve))
+            d = fetch.get("%s/cve/%s.json" % (SECDATA, cve))
+            return d if isinstance(d, dict) else None
         except Exception:
             return None
     details = dict(zip(need, pool.map(detail, need)))
