@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Full Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 17, 2026 at 21:39 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 18, 2026 at 13:48 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -12,8 +12,8 @@
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.7 (last 90 days) | **1** |
 | [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **25** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **218** |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **24** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **220** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -66,9 +66,7 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | django: Server-side file-write via `RasterField` assignment | aap-cloud-billing, hub (Affected) | python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | react-router: Application disruption via prototype pollution during data deserialization |  | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-140004](https://access.redhat.com/security/cve/CVE-2026-140004) | Important | 8.2 | websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
-| [CVE-2026-105929](https://access.redhat.com/security/cve/CVE-2026-105929) | Important | 8.1 | ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory | aap-cloud-billing-operator, ansible-dev-tools, controller-operator, gateway-operator, platform-resource-operator, platform-resource-runner (Affected) |  |
 | [CVE-2026-140097](https://access.redhat.com/security/cve/CVE-2026-140097) | Important | 8.1 | Vite: Remote code execution using `__vite-browser-external` virtual module |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
-| [CVE-2026-119192](https://access.redhat.com/security/cve/CVE-2026-119192) | Important | 7.5 | node-forge: Cryptographic signature forgery via non-canonical digest encoding |  | automation-eda-controller (Fix deferred) |
 | [CVE-2026-133245](https://access.redhat.com/security/cve/CVE-2026-133245) | Important | 7.5 | parse5: Denial of Service via malformed Unicode surrogate input |  | automation-platform-ui (Affected) |
 | [CVE-2026-134813](https://access.redhat.com/security/cve/CVE-2026-134813) | Important | 7.5 | websocket-driver: Denial of Service via decompression bomb |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
@@ -83,10 +81,11 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-151515](https://access.redhat.com/security/cve/CVE-2026-151515) | Important | 7.5 | axios: Denial of service via large numeric array indices in FormData JSON conversion |  | automation-controller, automation-dashboard, automation-gateway, automation-hub, automation-platform-ui, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Under investigation) |
 | [CVE-2026-62980](https://access.redhat.com/security/cve/CVE-2026-62980) | Important | 7.5 | bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion |  | python-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion |  | python-bracex, python3.12-bracex (Affected) |
+| [CVE-2026-97044](https://access.redhat.com/security/cve/CVE-2026-97044) | Important | 7.5 | golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |  | automation-gateway-proxy, receptor (Affected) |
 | [CVE-2026-139849](https://access.redhat.com/security/cve/CVE-2026-139849) | Important | 7.4 | undici: Man-in-the-middle traffic interception via improper TLS configuration handling |  | automation-platform-ui (Under investigation) |
+| [CVE-2026-152871](https://access.redhat.com/security/cve/CVE-2026-152871) | Important | 7.4 | python3-saml: Authentication bypass via improper metadata signature validation | gateway (Affected) | automation-controller, python3.11-python3-saml, python3.12-python3-saml (Affected); python-python3-saml, python3x-python3-saml (Fix deferred) |
 | [CVE-2026-136535](https://access.redhat.com/security/cve/CVE-2026-136535) | Important | 7.2 | litellm: Arbitrary code execution via command injection in MCP stdio configuration | lightspeed-chatbot (Affected) |  |
 | [CVE-2026-119380](https://access.redhat.com/security/cve/CVE-2026-119380) | Important | 7.1 | pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle |  | python-pulpcore, python3.11-pulpcore, python3.12-pulpcore, python3x-pulpcore (Fix deferred) |
-| [CVE-2026-130644](https://access.redhat.com/security/cve/CVE-2026-130644) | Moderate | 8.1 | ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path | aap-cloud-billing-operator, ansible-dev-tools, ansible-devspaces, controller-operator, ee-control-plane, gateway-operator, hub, hub-operator, platform-resource-operator, platform-resource-runner (Affected) |  |
 
 ## Inherited from RHEL packages in current images
 
@@ -113,7 +112,7 @@ The latest `amd64` image in each `ansible-automation-platform-27/*` repository, 
 | [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-web-rhel9/69fb1e3b99e6736b44831264) | `4.12.14` | 2026-12-16 | 0 | 9 | 14 | 5 |
 | [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9/69fb1e27c63023ff07ea7b99) | `2.7.20261208` | 2026-12-16 | 0 | 21 | 26 | 6 |
 | [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-rhel9/69fb1e2823f7b641fc14c49b) | `2.7.20261207.1` | 2026-12-16 | 0 | 2 | 1 | 1 |
-| [mcp-server](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03) | `2.7.20260603.2` | 2026-12-16 | 0 | 5 | 13 | 5 |
+| [mcp-server](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03) | `2.7.20260603.2` | 2026-12-16 | 0 | 9 | 13 | 5 |
 | [mcp-tools](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-tools-rhel9/69fb1e2ad48b234d2b68757b) | `2.7.20261111` | 2026-12-16 | 0 | 1 | 1 | 1 |
 | [metrics-service](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/metrics-service-rhel9/69fb1e3f99e6736b44831289) | `2.7.20261207` | 2026-12-16 | 0 | 2 | 1 | 1 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/platform-resource-runner-rhel9/69fb1e42c63023ff07ea7c36) | `1.0.0` | 2026-12-16 | 0 | 0 | 0 | 0 |

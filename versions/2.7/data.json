@@ -3574,6 +3574,43 @@
       "unversioned_open": []
     },
     {
+      "cve": "CVE-2026-152871",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "python3-saml: Authentication bypass via improper metadata signature validation",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-python3-saml",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-python3-saml",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-48526",
       "cvss3": 7.4,
       "fixes": [
@@ -3606,6 +3643,26 @@
           "state": "Affected"
         }
       ]
+    },
+    {
+      "cve": "CVE-2026-59650",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "de-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "de-supported",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-03",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "Bouncy Castle for Java: Cryptographic key compromise due to unvalidated Diffie-Hellman peer value",
+      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-84782",
@@ -3658,6 +3715,26 @@
       "severity": "Important",
       "status": "Affected",
       "summary": "openssl: Information disclosure via DTLS handshake retransmission",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-8763",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "de-minimal",
+          "state": "Affected"
+        },
+        {
+          "package": "de-supported",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-08-03",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "Bouncy Castle for Java: Name Constraints bypass via trailing dot in rfc822Name and URI",
       "unversioned_open": []
     },
     {
@@ -4141,46 +4218,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-59650",
-      "cvss3": 7.4,
-      "fixes": [],
-      "open": [
-        {
-          "package": "de-minimal",
-          "state": "Under investigation"
-        },
-        {
-          "package": "de-supported",
-          "state": "Under investigation"
-        }
-      ],
-      "public_date": "2026-08-03",
-      "severity": "Important",
-      "status": "Under investigation",
-      "summary": "Bouncy Castle for Java: Cryptographic key compromise due to unvalidated Diffie-Hellman peer value",
-      "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-8763",
-      "cvss3": 7.4,
-      "fixes": [],
-      "open": [
-        {
-          "package": "de-minimal",
-          "state": "Under investigation"
-        },
-        {
-          "package": "de-supported",
-          "state": "Under investigation"
-        }
-      ],
-      "public_date": "2026-08-03",
-      "severity": "Important",
-      "status": "Under investigation",
-      "summary": "Bouncy Castle for Java: Name Constraints bypass via trailing dot in rfc822Name and URI",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-49468",
       "cvss3": 8.1,
       "fixes": [],
@@ -4622,34 +4659,6 @@
         {
           "package": "automation-dashboard",
           "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-84370",
-      "cvss3": 8.2,
-      "fixes": [],
-      "open": [],
-      "public_date": "2026-09-01",
-      "severity": "Important",
-      "status": "Version not specified",
-      "summary": "svgo: Arbitrary script execution via incomplete executable link filtering",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-platform-ui",
-          "state": "Under investigation"
         }
       ]
     },
@@ -6019,6 +6028,26 @@
       ]
     },
     {
+      "cve": "CVE-2026-97044",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-10",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway-proxy",
+          "state": "Affected"
+        },
+        {
+          "package": "receptor",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-115908",
       "cvss3": 7.4,
       "fixes": [],
@@ -6440,6 +6469,34 @@
         {
           "package": "aoc-azure-aap-installer",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-84370",
+      "cvss3": null,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-09-01",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "svgo: Arbitrary script execution via incomplete executable link filtering",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-platform-ui",
+          "state": "Under investigation"
         }
       ]
     }
@@ -6880,7 +6937,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03",
       "counts": {
         "Critical": 0,
-        "Important": 5,
+        "Important": 9,
         "Low": 5,
         "Moderate": 13
       },
@@ -6942,7 +6999,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-17T21:39:48Z",
+  "last_updated": "2026-12-18T13:48:27Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
@@ -7042,40 +7099,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-105929",
-      "cvss3": 8.1,
-      "open": [
-        {
-          "package": "aap-cloud-billing-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "ansible-dev-tools",
-          "state": "Affected"
-        },
-        {
-          "package": "controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "gateway-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "platform-resource-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "platform-resource-runner",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-11-17",
-      "severity": "Important",
-      "summary": "ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-140097",
       "cvss3": 8.1,
       "open": [],
@@ -7098,20 +7121,6 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-119192",
-      "cvss3": 7.5,
-      "open": [],
-      "public_date": "2026-11-17",
-      "severity": "Important",
-      "summary": "node-forge: Cryptographic signature forgery via non-canonical digest encoding",
-      "unversioned_open": [
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
         }
       ]
     },
@@ -7502,6 +7511,24 @@
       ]
     },
     {
+      "cve": "CVE-2026-97044",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-10",
+      "severity": "Important",
+      "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway-proxy",
+          "state": "Affected"
+        },
+        {
+          "package": "receptor",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-139849",
       "cvss3": 7.4,
       "open": [],
@@ -7512,6 +7539,41 @@
         {
           "package": "automation-platform-ui",
           "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-152871",
+      "cvss3": 7.4,
+      "open": [
+        {
+          "package": "gateway",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "summary": "python3-saml: Authentication bypass via improper metadata signature validation",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-python3-saml",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-python3-saml",
+          "state": "Fix deferred"
         }
       ]
     },
@@ -7554,56 +7616,6 @@
           "state": "Fix deferred"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-130644",
-      "cvss3": 8.1,
-      "open": [
-        {
-          "package": "aap-cloud-billing-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "ansible-dev-tools",
-          "state": "Affected"
-        },
-        {
-          "package": "ansible-devspaces",
-          "state": "Affected"
-        },
-        {
-          "package": "controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "ee-control-plane",
-          "state": "Affected"
-        },
-        {
-          "package": "gateway-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "platform-resource-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "platform-resource-runner",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-11-17",
-      "severity": "Moderate",
-      "summary": "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path",
-      "unversioned_open": []
     }
   ],
   "support_phase": "Full Support",

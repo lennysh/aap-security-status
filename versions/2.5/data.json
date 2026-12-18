@@ -1456,39 +1456,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-84370",
-      "cvss3": 8.2,
-      "fixes": [],
-      "open": [
-        {
-          "package": "lightspeed",
-          "state": "Under investigation"
-        }
-      ],
-      "public_date": "2026-09-01",
-      "severity": "Important",
-      "status": "Under investigation",
-      "summary": "svgo: Arbitrary script execution via incomplete executable link filtering",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-platform-ui",
-          "state": "Under investigation"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-110879",
       "cvss3": 8.1,
       "fixes": [],
@@ -1517,6 +1484,39 @@
         },
         {
           "package": "python3x-drools-jpy-jar",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-84370",
+      "cvss3": null,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Under investigation"
+        }
+      ],
+      "public_date": "2026-09-01",
+      "severity": "Important",
+      "status": "Under investigation",
+      "summary": "svgo: Arbitrary script execution via incomplete executable link filtering",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-platform-ui",
           "state": "Under investigation"
         }
       ]
@@ -2315,6 +2315,43 @@
       "unversioned_open": [
         {
           "package": "automation-dashboard",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-152871",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "python3-saml: Authentication bypass via improper metadata signature validation",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-python3-saml",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-python3-saml",
           "state": "Fix deferred"
         }
       ]
@@ -4203,6 +4240,26 @@
       ]
     },
     {
+      "cve": "CVE-2026-97044",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-10",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway-proxy",
+          "state": "Affected"
+        },
+        {
+          "package": "receptor",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-119190",
       "cvss3": 7.4,
       "fixes": [],
@@ -4949,7 +5006,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b",
       "counts": {
         "Critical": 0,
-        "Important": 5,
+        "Important": 8,
         "Low": 0,
         "Moderate": 5
       },
@@ -5027,7 +5084,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-ui-rhel8/650a5677263d8f17a6eed92c",
       "counts": {
         "Critical": 0,
-        "Important": 3,
+        "Important": 4,
         "Low": 0,
         "Moderate": 6
       },
@@ -5131,7 +5188,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-web-rhel8/650a56799f16fe13e6c1d279",
       "counts": {
         "Critical": 0,
-        "Important": 3,
+        "Important": 4,
         "Low": 0,
         "Moderate": 7
       },
@@ -5193,7 +5250,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-17T21:39:48Z",
+  "last_updated": "2026-12-18T13:48:27Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
@@ -5280,36 +5337,6 @@
       ]
     },
     {
-      "cve": "CVE-2026-105929",
-      "cvss3": 8.1,
-      "open": [
-        {
-          "package": "ansible-dev-tools",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "de-minimal",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "eda-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "ee-minimal",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "hub",
-          "state": "Fix deferred"
-        }
-      ],
-      "public_date": "2026-11-17",
-      "severity": "Important",
-      "summary": "ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
-      "unversioned_open": []
-    },
-    {
       "cve": "CVE-2026-120506",
       "cvss3": 8.1,
       "open": [
@@ -5350,20 +5377,6 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-119192",
-      "cvss3": 7.5,
-      "open": [],
-      "public_date": "2026-11-17",
-      "severity": "Important",
-      "summary": "node-forge: Cryptographic signature forgery via non-canonical digest encoding",
-      "unversioned_open": [
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
         }
       ]
     },
@@ -5744,6 +5757,24 @@
       ]
     },
     {
+      "cve": "CVE-2026-97044",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-10",
+      "severity": "Important",
+      "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway-proxy",
+          "state": "Affected"
+        },
+        {
+          "package": "receptor",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-111182",
       "cvss3": 7.4,
       "open": [
@@ -5776,6 +5807,41 @@
       ]
     },
     {
+      "cve": "CVE-2026-152871",
+      "cvss3": 7.4,
+      "open": [
+        {
+          "package": "controller",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "summary": "python3-saml: Authentication bypass via improper metadata signature validation",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-python3-saml",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-python3-saml",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-119380",
       "cvss3": 7.1,
       "open": [],
@@ -5800,60 +5866,6 @@
           "state": "Fix deferred"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-130644",
-      "cvss3": 8.1,
-      "open": [
-        {
-          "package": "ansible-dev-tools",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "controller-operator",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "de-minimal",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "eda-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "eda-controller-operator",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "ee-minimal",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "gateway-operator",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "hub",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "lightspeed-operator",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "platform-resource-operator",
-          "state": "Fix deferred"
-        }
-      ],
-      "public_date": "2026-11-17",
-      "severity": "Moderate",
-      "summary": "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path",
-      "unversioned_open": []
     }
   ],
   "support_phase": "Maintenance Support",

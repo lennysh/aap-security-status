@@ -318,39 +318,6 @@
       "unversioned_open": []
     },
     {
-      "cve": "CVE-2026-84370",
-      "cvss3": 8.2,
-      "fixes": [],
-      "open": [
-        {
-          "package": "lightspeed",
-          "state": "Under investigation"
-        }
-      ],
-      "public_date": "2026-09-01",
-      "severity": "Important",
-      "status": "Under investigation",
-      "summary": "svgo: Arbitrary script execution via incomplete executable link filtering",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-platform-ui",
-          "state": "Under investigation"
-        }
-      ]
-    },
-    {
       "cve": "CVE-2026-110879",
       "cvss3": 8.1,
       "fixes": [],
@@ -379,6 +346,39 @@
         },
         {
           "package": "python3x-drools-jpy-jar",
+          "state": "Under investigation"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-84370",
+      "cvss3": null,
+      "fixes": [],
+      "open": [
+        {
+          "package": "lightspeed",
+          "state": "Under investigation"
+        }
+      ],
+      "public_date": "2026-09-01",
+      "severity": "Important",
+      "status": "Under investigation",
+      "summary": "svgo: Arbitrary script execution via incomplete executable link filtering",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-eda-controller",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-gateway",
+          "state": "Under investigation"
+        },
+        {
+          "package": "automation-platform-ui",
           "state": "Under investigation"
         }
       ]
@@ -1580,6 +1580,43 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-152871",
+      "cvss3": 7.4,
+      "fixes": [],
+      "open": [
+        {
+          "package": "controller",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "status": "Fix deferred",
+      "summary": "python3-saml: Authentication bypass via improper metadata signature validation",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-python3-saml",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-python3-saml",
+          "state": "Fix deferred"
         }
       ]
     },
@@ -3100,6 +3137,26 @@
       ]
     },
     {
+      "cve": "CVE-2026-97044",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [],
+      "public_date": "2026-12-10",
+      "severity": "Important",
+      "status": "Version not specified",
+      "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway-proxy",
+          "state": "Affected"
+        },
+        {
+          "package": "receptor",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-102273",
       "cvss3": 7.4,
       "fixes": [],
@@ -3824,7 +3881,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc",
       "counts": {
         "Critical": 0,
-        "Important": 5,
+        "Important": 8,
         "Low": 0,
         "Moderate": 5
       },
@@ -3902,7 +3959,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044",
       "counts": {
         "Critical": 0,
-        "Important": 3,
+        "Important": 4,
         "Low": 0,
         "Moderate": 6
       },
@@ -3993,7 +4050,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-web-rhel8/63a334fccdc6fa07ca9d84b5",
       "counts": {
         "Critical": 0,
-        "Important": 3,
+        "Important": 4,
         "Low": 0,
         "Moderate": 6
       },
@@ -4029,7 +4086,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-17T21:39:48Z",
+  "last_updated": "2026-12-18T13:48:27Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
@@ -4143,25 +4200,6 @@
         {
           "package": "automation-platform-ui",
           "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-119192",
-      "cvss3": 7.5,
-      "open": [
-        {
-          "package": "lightspeed",
-          "state": "Fix deferred"
-        }
-      ],
-      "public_date": "2026-11-17",
-      "severity": "Important",
-      "summary": "node-forge: Cryptographic signature forgery via non-canonical digest encoding",
-      "unversioned_open": [
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
         }
       ]
     },
@@ -4577,6 +4615,24 @@
       ]
     },
     {
+      "cve": "CVE-2026-97044",
+      "cvss3": 7.5,
+      "open": [],
+      "public_date": "2026-12-10",
+      "severity": "Important",
+      "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
+      "unversioned_open": [
+        {
+          "package": "automation-gateway-proxy",
+          "state": "Affected"
+        },
+        {
+          "package": "receptor",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-111182",
       "cvss3": 7.4,
       "open": [
@@ -4605,6 +4661,41 @@
       ]
     },
     {
+      "cve": "CVE-2026-152871",
+      "cvss3": 7.4,
+      "open": [
+        {
+          "package": "controller",
+          "state": "Fix deferred"
+        }
+      ],
+      "public_date": "2026-12-15",
+      "severity": "Important",
+      "summary": "python3-saml: Authentication bypass via improper metadata signature validation",
+      "unversioned_open": [
+        {
+          "package": "automation-controller",
+          "state": "Affected"
+        },
+        {
+          "package": "python-python3-saml",
+          "state": "Fix deferred"
+        },
+        {
+          "package": "python3.11-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-python3-saml",
+          "state": "Affected"
+        },
+        {
+          "package": "python3x-python3-saml",
+          "state": "Fix deferred"
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-119380",
       "cvss3": 7.1,
       "open": [],
@@ -4629,36 +4720,6 @@
           "state": "Fix deferred"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-130644",
-      "cvss3": 8.1,
-      "open": [
-        {
-          "package": "controller-operator",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "eda-controller-operator",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "lightspeed-operator",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "platform-resource-operator",
-          "state": "Fix deferred"
-        }
-      ],
-      "public_date": "2026-11-17",
-      "severity": "Moderate",
-      "summary": "ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path",
-      "unversioned_open": []
     }
   ],
   "support_phase": "Maintenance Support",
