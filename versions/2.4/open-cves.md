@@ -3,18 +3,18 @@
 
 [← AAP 2.4 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 18, 2026 at 13:48 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 19, 2026 at 13:11 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**147** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**146** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 12 | Red Hat lists the AAP 2.4 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 11 | Red Hat lists the AAP 2.4 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 2 | Red Hat is still assessing how it affects AAP 2.4. |
 | [Fix deferred](#fix-deferred) | 40 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
 | [Version not specified](#version-not-specified) | 93 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
@@ -26,7 +26,6 @@ Red Hat lists the AAP 2.4 package or image as affected. A fix is expected.
 | CVE | Severity | CVSS | Published | Summary | Open in AAP 2.4 | Also open (version not specified) | Fixed so far |
 | :-- | :-- | --: | :-- | :-- | :-- | :-- | :-- |
 | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Critical | 6.8 | 2026-10-20 | Certifi: Distrust eMudhra intermediate CA certificates due to security concerns | hub-operator, lightspeed-operator, platform-resource-operator (Affected); lightspeed (Fix deferred) | python-certifi, python3x-certifi (Fix deferred) |  |
-| [CVE-2026-151681](https://access.redhat.com/security/cve/CVE-2026-151681) | Important | 9.9 | 2026-12-09 | ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation | controller-operator, eda-controller-operator, hub-operator (Affected) |  |  |
 | [CVE-2026-1615](https://access.redhat.com/security/cve/CVE-2026-1615) | Important | 9.8 | 2026-02-09 | jsonpath: Arbitrary Code Execution via unsafe JSON Path expression evaluation | lightspeed (Affected) | aoc-azure-aap-installer (Affected) |  |
 | [CVE-2026-33186](https://access.redhat.com/security/cve/CVE-2026-33186) | Important | 9.1 | 2026-03-20 | gRPC-Go: Authorization bypass due to improper HTTP/2 path validation | aap-must-gather, controller-operator, eda-controller-operator, hub-operator, platform-resource-operator (Affected) |  |  |
 | [CVE-2026-89091](https://access.redhat.com/security/cve/CVE-2026-89091) | Important | 8.8 | 2026-09-25 | ansible-core: ansible-galaxy collection install symlink path escape allows arbitrary file write / code execution | ee-minimal, hub (Affected) | ansible-core (Affected) |  |

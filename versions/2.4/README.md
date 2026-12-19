@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 18, 2026 at 13:48 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 19, 2026 at 13:11 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,9 +11,9 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.4 (last 90 days) | **2** |
-| [Fixes released](#fixes-released) (last 30 days) | **1** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **24** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **147** |
+| [Fixes released](#fixes-released) (last 30 days) | **2** advisories |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **23** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **146** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -30,11 +30,12 @@ Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and abov
     - Latest AAP 2.4 images that contain affected packages: ee-29. See [inherited CVEs](#inherited-from-rhel-packages-in-current-images) for the RHEL fix.
     - RHEL is affected: update the RHEL hosts AAP runs on.
 
-<details><summary>10 other bulletins where no AAP 2.4 packages or latest images were found affected</summary>
+<details><summary>11 other bulletins where no AAP 2.4 packages or latest images were found affected</summary>
 
 | Bulletin | Severity | Published | Title | RHEL affected |
 | :-- | :-- | :-- | :-- | :-- |
 | [RHSB-2026-023](https://access.redhat.com/security/vulnerabilities/RHSB-2026-023) | Important | 2026-12-17 | Multiple vulnerabilities, December 2026 release - PHP | No |
+| [RHSB-2026-024](https://access.redhat.com/security/vulnerabilities/RHSB-2026-024) | Important | 2026-12-16 | kTLS Local Privilege Escalation - Linux Kernel ("DirtyWrap") | Yes, update RHEL hosts |
 | [RHSB-2026-022](https://access.redhat.com/security/vulnerabilities/RHSB-2026-022) | Important | 2026-12-08 | OLMv0 role aggregation privilege escalation - Operator Lifecycle Manager Classic | No |
 | [RHSB-2026-021](https://access.redhat.com/security/vulnerabilities/RHSB-2026-021) | Critical | 2026-11-19 | One-byte heap overflow - ruby ("ruby2shell") | Yes, update RHEL hosts |
 | [RHSB-2026-020](https://access.redhat.com/security/vulnerabilities/RHSB-2026-020) | Critical | 2026-11-19 | Multiple vulnerabilities - PHP | Yes, update RHEL hosts |
@@ -53,6 +54,7 @@ Advisories released in the last 30 days with fixes for AAP 2.4. Advisories with 
 
 | Advisory | Released | CVEs fixed | Critical CVEs |
 | :-- | :-- | :-- | :-- |
+| [RHSA-2026:118704](https://access.redhat.com/errata/RHSA-2026:118704) | 2026-12-18 | 1 (1 Important) |  |
 | [RHSA-2026:100740](https://access.redhat.com/errata/RHSA-2026:100740), [RHSA-2026:100742](https://access.redhat.com/errata/RHSA-2026:100742) | 2026-11-20 | 1 (1 Critical) | [CVE-2026-102268](https://access.redhat.com/security/cve/CVE-2026-102268) |
 
 ## New CVEs without a fix
@@ -61,7 +63,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 
 | CVE | Severity | CVSS | Summary | Open in AAP 2.4 | Version not specified |
 | :-- | :-- | --: | :-- | :-- | :-- |
-| [CVE-2026-151681](https://access.redhat.com/security/cve/CVE-2026-151681) | Important | 9.9 | ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation | controller-operator, eda-controller-operator, hub-operator (Affected) |  |
 | [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | django: Server-side file-write via `RasterField` assignment |  | python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | react-router: Application disruption via prototype pollution during data deserialization |  | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-140004](https://access.redhat.com/security/cve/CVE-2026-140004) | Important | 8.2 | websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
@@ -123,6 +124,12 @@ The latest `amd64` image in each `ansible-automation-platform-24/*` repository, 
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/platform-resource-runner-rhel8/63a335bbfb809304c35e2a8d) | `2.4` | 2026-12-14 | 0 | 0 | 0 | 0 |
 
 ## CVEs fixed by advisory
+
+### RHSA-2026:118704 (2026-12-18)
+
+| CVE | Severity | CVSS | Summary |
+| :-- | :-- | --: | :-- |
+| [CVE-2026-151681](https://access.redhat.com/security/cve/CVE-2026-151681) | Important | 9.9 | ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation |
 
 ### RHSA-2026:100740, RHSA-2026:100742 (2026-11-20)
 

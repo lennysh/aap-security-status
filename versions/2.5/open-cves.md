@@ -3,7 +3,7 @@
 
 [← AAP 2.5 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 18, 2026 at 13:48 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 19, 2026 at 13:11 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
@@ -26,7 +26,7 @@ Red Hat lists the AAP 2.5 package or image as affected. A fix is expected.
 | CVE | Severity | CVSS | Published | Summary | Open in AAP 2.5 | Also open (version not specified) | Fixed so far |
 | :-- | :-- | --: | :-- | :-- | :-- | :-- | :-- |
 | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Critical | 6.8 | 2026-10-20 | Certifi: Distrust eMudhra intermediate CA certificates due to security concerns | gateway-operator, hub-operator, lightspeed-operator, platform-resource-operator (Affected); de-minimal, ee-supported, lightspeed, lightspeed-chatbot (Fix deferred) | python-certifi, python3x-certifi (Fix deferred) | [RHSA-2026:107020](https://access.redhat.com/errata/RHSA-2026:107020) |
-| [CVE-2026-151681](https://access.redhat.com/security/cve/CVE-2026-151681) | Important | 9.9 | 2026-12-09 | ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation | controller-operator, eda-controller-operator, hub-operator (Affected) |  |  |
+| [CVE-2026-151681](https://access.redhat.com/security/cve/CVE-2026-151681) | Important | 9.9 | 2026-12-09 | ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation | controller-operator, eda-controller-operator, hub-operator (Affected) |  | [RHSA-2026:118706](https://access.redhat.com/errata/RHSA-2026:118706) |
 | [CVE-2026-28498](https://access.redhat.com/security/cve/CVE-2026-28498) | Important | 9.1 | 2026-03-16 | authlib: Authentication bypass via forged OpenID Connect ID Tokens | lightspeed-chatbot (Affected) |  |  |
 | [CVE-2026-33186](https://access.redhat.com/security/cve/CVE-2026-33186) | Important | 9.1 | 2026-03-20 | gRPC-Go: Authorization bypass due to improper HTTP/2 path validation | controller-operator, eda-controller-operator, gateway-operator, hub-operator, lightspeed-operator, platform-resource-operator (Affected) |  |  |
 | [CVE-2025-32023](https://access.redhat.com/security/cve/CVE-2025-32023) | Important | 8.8 | 2025-07-07 | redis: Redis Hyperloglog Out-of-Bounds Write Vulnerability | aap-cloud-metrics-collector (Affected) | automation-controller (Affected) |  |

@@ -18,14 +18,14 @@ A daily, per-version summary of security information for Red Hat Ansible Automat
 Click a version to see its details. Each version also has a machine-readable `data.json`.
 
 [comment]: <> (BEGIN Ansible Managed)
-🕒 **Last updated:** December 18, 2026 at 13:48 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 19, 2026 at 13:11 UTC. That's when the data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 | Version (click for details) | Support phase | Bulletins affecting it (90 days) | Fixes released (30 days) | New CVEs without a fix (30 days) | All open CVEs | Critical CVEs in current images |
 | :-- | :-- | --: | --: | --: | --: | --: |
-| [AAP 2.7](./versions/2.7/README.md) | Full Support | 1 | 5 | 24 | [220](./versions/2.7/open-cves.md) | 0 |
-| [AAP 2.6](./versions/2.6/README.md) | Maintenance Support | 2 | 3 | 24 | [219](./versions/2.6/open-cves.md) | 1 |
-| [AAP 2.5](./versions/2.5/README.md) | Maintenance Support | 2 | 5 | 25 | [171](./versions/2.5/open-cves.md) | 1 |
-| [AAP 2.4](./versions/2.4/README.md) | Maintenance Support | 2 | 1 | 24 | [147](./versions/2.4/open-cves.md) | 1 |
+| [AAP 2.7](./versions/2.7/README.md) | Full Support | 1 | 6 | 23 | [219](./versions/2.7/open-cves.md) | 0 |
+| [AAP 2.6](./versions/2.6/README.md) | Maintenance Support | 2 | 5 | 23 | [218](./versions/2.6/open-cves.md) | 1 |
+| [AAP 2.5](./versions/2.5/README.md) | Maintenance Support | 2 | 6 | 25 | [171](./versions/2.5/open-cves.md) | 1 |
+| [AAP 2.4](./versions/2.4/README.md) | Maintenance Support | 2 | 2 | 23 | [146](./versions/2.4/open-cves.md) | 1 |
 
 ### Recent security bulletins
 
@@ -34,6 +34,7 @@ Whether each bulletin affects the latest AAP images or AAP packages, per version
 | Bulletin | Severity | Published | AAP 2.7 | AAP 2.6 | AAP 2.5 | AAP 2.4 |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | [RHSB-2026-023](https://access.redhat.com/security/vulnerabilities/RHSB-2026-023) Multiple vulnerabilities, December 2026 release - PHP | Important | 2026-12-17 | Not found | Not found | Not found | Not found |
+| [RHSB-2026-024](https://access.redhat.com/security/vulnerabilities/RHSB-2026-024) kTLS Local Privilege Escalation - Linux Kernel ("DirtyWrap") | Important | 2026-12-16 | Not found | Not found | Not found | Not found |
 | [RHSB-2026-022](https://access.redhat.com/security/vulnerabilities/RHSB-2026-022) OLMv0 role aggregation privilege escalation - Operator Lifecycle Manager Classic | Important | 2026-12-08 | Not found | Not found | Not found | Not found |
 | [RHSB-2026-021](https://access.redhat.com/security/vulnerabilities/RHSB-2026-021) One-byte heap overflow - ruby ("ruby2shell") | Critical | 2026-11-19 | Not found | Not found | Not found | Not found |
 | [RHSB-2026-020](https://access.redhat.com/security/vulnerabilities/RHSB-2026-020) Multiple vulnerabilities - PHP | Critical | 2026-11-19 | Not found | Not found | Not found | Not found |

@@ -2,6 +2,55 @@
   "advisories": [
     {
       "advisories": [
+        "RHSA-2026:118913"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-151697",
+          "cvss3": 8.8,
+          "public_date": "2026-12-18",
+          "severity": "Important",
+          "summary": "aap-gateway: incorrect privilege assignment and denial of access after AAP upgrade due to unset object_ansible_id on imported role assignments"
+        }
+      ],
+      "release_date": "2026-12-18",
+      "severity_counts": [
+        {
+          "count": 1,
+          "severity": "Important"
+        }
+      ]
+    },
+    {
+      "advisories": [
+        "RHSA-2026:118847"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-151681",
+          "cvss3": 9.9,
+          "public_date": "2026-12-09",
+          "severity": "Important",
+          "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation"
+        },
+        {
+          "cve": "CVE-2026-151697",
+          "cvss3": 8.8,
+          "public_date": "2026-12-18",
+          "severity": "Important",
+          "summary": "aap-gateway: incorrect privilege assignment and denial of access after AAP upgrade due to unset object_ansible_id on imported role assignments"
+        }
+      ],
+      "release_date": "2026-12-18",
+      "severity_counts": [
+        {
+          "count": 2,
+          "severity": "Important"
+        }
+      ]
+    },
+    {
+      "advisories": [
         "RHSA-2026:116197"
       ],
       "cves": [
@@ -1020,34 +1069,6 @@
           "state": "Fix deferred"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-151681",
-      "cvss3": 9.9,
-      "fixes": [],
-      "open": [
-        {
-          "package": "controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "eda-controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-operator",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-09",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
-      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-33186",
@@ -7273,6 +7294,25 @@
         "images": [],
         "images_checked": true,
         "product": [],
+        "rhel_listed": true,
+        "unversioned_open": []
+      },
+      "cves": [
+        "CVE-2026-145930"
+      ],
+      "date": "2026-12-16",
+      "id": "RHSB-2026-024",
+      "nickname": "DirtyWrap",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "kTLS Local Privilege Escalation - Linux Kernel",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-024"
+    },
+    {
+      "aap": {
+        "images": [],
+        "images_checked": true,
+        "product": [],
         "rhel_listed": false,
         "unversioned_open": []
       },
@@ -7676,11 +7716,11 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/gateway-rhel9/68507981031b575063a77f4d",
       "counts": {
         "Critical": 0,
-        "Important": 2,
+        "Important": 0,
         "Low": 1,
-        "Moderate": 1
+        "Moderate": 0
       },
-      "created": "2026-12-16",
+      "created": "2026-12-18",
       "name": "gateway",
       "repository": "ansible-automation-platform-26/gateway-rhel9",
       "tag": "2.6"
@@ -7742,8 +7782,8 @@
       "counts": {
         "Critical": 0,
         "Important": 8,
-        "Low": 5,
-        "Moderate": 12
+        "Low": 6,
+        "Moderate": 21
       },
       "created": "2026-12-16",
       "name": "mcp-server",
@@ -7790,34 +7830,8 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-18T13:48:27Z",
+  "last_updated": "2026-12-19T13:11:26Z",
   "open_issues": [
-    {
-      "cve": "CVE-2026-151681",
-      "cvss3": 9.9,
-      "open": [
-        {
-          "package": "controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "eda-controller-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "hub-operator",
-          "state": "Affected"
-        },
-        {
-          "package": "lightspeed-operator",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-09",
-      "severity": "Important",
-      "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
-      "unversioned_open": []
-    },
     {
       "cve": "CVE-2026-124827",
       "cvss3": 8.8,

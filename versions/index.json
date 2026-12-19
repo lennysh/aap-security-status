@@ -12,6 +12,18 @@
     },
     {
       "cves": [
+        "CVE-2026-145930"
+      ],
+      "date": "2026-12-16",
+      "id": "RHSB-2026-024",
+      "nickname": "DirtyWrap",
+      "severity": "Important",
+      "status": "Ongoing",
+      "title": "kTLS Local Privilege Escalation - Linux Kernel",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-024"
+    },
+    {
+      "cves": [
         "CVE-2026-133354"
       ],
       "date": "2026-12-08",
@@ -159,7 +171,7 @@
       "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-016"
     }
   ],
-  "last_updated": "2026-12-18T13:48:27Z",
+  "last_updated": "2026-12-19T13:11:26Z",
   "settings": {
     "bulletins": true,
     "container_images": true,
