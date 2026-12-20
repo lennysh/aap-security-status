@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 19, 2026 at 13:11 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 20, 2026 at 13:14 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -12,7 +12,7 @@
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.4 (last 90 days) | **2** |
 | [Fixes released](#fixes-released) (last 30 days) | **2** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **23** |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **22** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **146** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
@@ -67,7 +67,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | react-router: Application disruption via prototype pollution during data deserialization |  | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-140004](https://access.redhat.com/security/cve/CVE-2026-140004) | Important | 8.2 | websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140097](https://access.redhat.com/security/cve/CVE-2026-140097) | Important | 8.1 | Vite: Remote code execution using `__vite-browser-external` virtual module |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
-| [CVE-2026-133245](https://access.redhat.com/security/cve/CVE-2026-133245) | Important | 7.5 | parse5: Denial of Service via malformed Unicode surrogate input |  | automation-platform-ui (Affected) |
 | [CVE-2026-134813](https://access.redhat.com/security/cve/CVE-2026-134813) | Important | 7.5 | websocket-driver: Denial of Service via decompression bomb | lightspeed (Fix deferred) | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-139998](https://access.redhat.com/security/cve/CVE-2026-139998) | Important | 7.5 | react-router: Denial of Service via regular expression route matching |  | aoc-azure-aap-installer, automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway, automation-hub, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Fix deferred) |

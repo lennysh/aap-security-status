@@ -3,18 +3,18 @@
 
 [← AAP 2.6 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 19, 2026 at 13:11 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 20, 2026 at 13:14 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**218** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**217** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 126 | Red Hat lists the AAP 2.6 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 125 | Red Hat lists the AAP 2.6 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 3 | Red Hat is still assessing how it affects AAP 2.6. |
 | [Fix deferred](#fix-deferred) | 3 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
 | [Version not specified](#version-not-specified) | 86 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
@@ -30,7 +30,6 @@ Red Hat lists the AAP 2.6 package or image as affected. A fix is expected.
 | [CVE-2026-122299](https://access.redhat.com/security/cve/CVE-2026-122299) | Important | 8.8 | 2026-11-04 | dulwich: Arbitrary code execution via duplicate tree header parsing | controller (Affected) |  | [RHSA-2026:116197](https://access.redhat.com/errata/RHSA-2026:116197) |
 | [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | 2026-12-02 | django: Server-side file-write via `RasterField` assignment | hub (Affected) | python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) | [RHSA-2026:116197](https://access.redhat.com/errata/RHSA-2026:116197) |
 | [CVE-2026-15307](https://access.redhat.com/security/cve/CVE-2026-15307) | Important | 8.8 | 2026-08-04 | django: Remote code execution via GeoDjango spatial lookups | ansible-dev-tools (Affected) | automation-dashboard (Affected) | [RHSA-2026:71179](https://access.redhat.com/errata/RHSA-2026:71179), [RHSA-2026:59155](https://access.redhat.com/errata/RHSA-2026:59155), [RHSA-2026:59136](https://access.redhat.com/errata/RHSA-2026:59136) |
-| [CVE-2026-42203](https://access.redhat.com/security/cve/CVE-2026-42203) | Important | 8.8 | 2026-05-08 | litellm: Arbitrary code execution via unsandboxed prompt templates | lightspeed-chatbot (Affected) |  |  |
 | [CVE-2026-42305](https://access.redhat.com/security/cve/CVE-2026-42305) | Important | 8.8 | 2026-06-10 | dulwich: Remote Code Execution via Malicious Git Repository | controller (Affected) |  |  |
 | [CVE-2026-87817](https://access.redhat.com/security/cve/CVE-2026-87817) | Important | 8.8 | 2026-09-09 | GitPython: Remote Code Execution via Git directory impersonation | hub (Affected) |  | [RHSA-2026:71179](https://access.redhat.com/errata/RHSA-2026:71179), [RHSA-2026:71113](https://access.redhat.com/errata/RHSA-2026:71113) |
 | [CVE-2026-89091](https://access.redhat.com/security/cve/CVE-2026-89091) | Important | 8.8 | 2026-09-25 | ansible-core: ansible-galaxy collection install symlink path escape allows arbitrary file write / code execution | ansible-dev-tools, controller-operator, de-minimal, de-supported, eda-controller, eda-controller-operator, ee-minimal, ee-supported, gateway-operator, hub, hub-operator, lightspeed-operator, platform-resource-operator, platform-resource-runner (Affected) | ansible-core (Affected) |  |

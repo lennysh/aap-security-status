@@ -4102,7 +4102,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-19T13:11:26Z",
+  "last_updated": "2026-12-20T13:14:32Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -4191,20 +4191,6 @@
           "package": "automation-gateway",
           "state": "Fix deferred"
         },
-        {
-          "package": "automation-platform-ui",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-133245",
-      "cvss3": 7.5,
-      "open": [],
-      "public_date": "2026-11-19",
-      "severity": "Important",
-      "summary": "parse5: Denial of Service via malformed Unicode surrogate input",
-      "unversioned_open": [
         {
           "package": "automation-platform-ui",
           "state": "Affected"

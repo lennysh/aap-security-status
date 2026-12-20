@@ -647,83 +647,6 @@
           "severity": "Important"
         }
       ]
-    },
-    {
-      "advisories": [
-        "RHSA-2026:100716"
-      ],
-      "cves": [
-        {
-          "cve": "CVE-2026-102925",
-          "cvss3": 7.8,
-          "public_date": "2026-09-29",
-          "severity": "Important",
-          "summary": "virtualenv: Arbitrary code execution via crafted paths in activation scripts"
-        },
-        {
-          "cve": "CVE-2026-102937",
-          "cvss3": 7.8,
-          "public_date": "2026-09-29",
-          "severity": "Important",
-          "summary": "virtualenv: Arbitrary code execution via unescaped prompt in Windows activation script"
-        },
-        {
-          "cve": "CVE-2026-113726",
-          "cvss3": 7.8,
-          "public_date": "2026-10-20",
-          "severity": "Important",
-          "summary": "virtualenv: Arbitrary command execution via unescaped prompt variables in zsh"
-        },
-        {
-          "cve": "CVE-2026-113732",
-          "cvss3": 7.8,
-          "public_date": "2026-10-20",
-          "severity": "Important",
-          "summary": "virtualenv: Arbitrary code execution via improperly quoted Fish activation scripts"
-        },
-        {
-          "cve": "CVE-2026-113776",
-          "cvss3": 7.8,
-          "public_date": "2026-10-20",
-          "severity": "Important",
-          "summary": "virtualenv: Arbitrary command execution via sequential placeholder substitution in activation templates"
-        },
-        {
-          "cve": "CVE-2026-102930",
-          "cvss3": 7.5,
-          "public_date": "2026-09-29",
-          "severity": "Important",
-          "summary": "virtualenv: Arbitrary code execution via unverified downloaded seed wheels"
-        },
-        {
-          "cve": "CVE-2026-69249",
-          "cvss3": 7.5,
-          "public_date": "2026-08-03",
-          "severity": "Important",
-          "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building"
-        },
-        {
-          "cve": "CVE-2026-97689",
-          "cvss3": 7.5,
-          "public_date": "2026-09-29",
-          "severity": "Important",
-          "summary": "urllib3: Denial of Service via unbounded memory allocation in chunk parser"
-        },
-        {
-          "cve": "CVE-2026-97687",
-          "cvss3": 7.4,
-          "public_date": "2026-09-29",
-          "severity": "Important",
-          "summary": "urllib3: Traffic interception via HTTPS proxy TLS configuration override"
-        }
-      ],
-      "release_date": "2026-11-19",
-      "severity_counts": [
-        {
-          "count": 9,
-          "severity": "Important"
-        }
-      ]
     }
   ],
   "all_open": [
@@ -7018,7 +6941,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-19T13:11:26Z",
+  "last_updated": "2026-12-20T13:14:32Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -7111,20 +7034,6 @@
           "package": "automation-gateway",
           "state": "Fix deferred"
         },
-        {
-          "package": "automation-platform-ui",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-133245",
-      "cvss3": 7.5,
-      "open": [],
-      "public_date": "2026-11-19",
-      "severity": "Important",
-      "summary": "parse5: Denial of Service via malformed Unicode surrogate input",
-      "unversioned_open": [
         {
           "package": "automation-platform-ui",
           "state": "Affected"

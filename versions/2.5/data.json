@@ -104,27 +104,6 @@
           "severity": "Critical"
         }
       ]
-    },
-    {
-      "advisories": [
-        "RHSA-2026:100714"
-      ],
-      "cves": [
-        {
-          "cve": "CVE-2026-84486",
-          "cvss3": 8.2,
-          "public_date": "2026-09-23",
-          "severity": "Important",
-          "summary": "automation-controller: unauthenticated debug scheduler-trigger endpoints (AllowAny, routed without DEBUG guard) allow advisory-lock starvation of job dispatch (DoS)"
-        }
-      ],
-      "release_date": "2026-11-19",
-      "severity_counts": [
-        {
-          "count": 1,
-          "severity": "Important"
-        }
-      ]
     }
   ],
   "all_open": [
@@ -5295,7 +5274,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-19T13:11:26Z",
+  "last_updated": "2026-12-20T13:14:32Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
@@ -5419,20 +5398,6 @@
           "package": "automation-gateway",
           "state": "Fix deferred"
         },
-        {
-          "package": "automation-platform-ui",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-133245",
-      "cvss3": 7.5,
-      "open": [],
-      "public_date": "2026-11-19",
-      "severity": "Important",
-      "summary": "parse5: Denial of Service via malformed Unicode surrogate input",
-      "unversioned_open": [
         {
           "package": "automation-platform-ui",
           "state": "Affected"

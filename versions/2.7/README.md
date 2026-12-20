@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Full Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 19, 2026 at 13:11 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 20, 2026 at 13:14 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,8 +11,8 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.7 (last 90 days) | **1** |
-| [Fixes released](#fixes-released) (last 30 days) | **6** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **23** |
+| [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **22** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **219** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
@@ -56,7 +56,6 @@ Advisories released in the last 30 days with fixes for AAP 2.7. Advisories with 
 | [RHSA-2026:115963](https://access.redhat.com/errata/RHSA-2026:115963) | 2026-12-15 | 3 (3 Important) |  |
 | [RHSA-2026:109836](https://access.redhat.com/errata/RHSA-2026:109836) | 2026-12-07 | 34 (34 Important) |  |
 | [RHSA-2026:100749](https://access.redhat.com/errata/RHSA-2026:100749) | 2026-11-20 | 29 (29 Important) |  |
-| [RHSA-2026:100716](https://access.redhat.com/errata/RHSA-2026:100716) | 2026-11-19 | 9 (9 Important) |  |
 
 ## New CVEs without a fix
 
@@ -68,7 +67,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | react-router: Application disruption via prototype pollution during data deserialization |  | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-140004](https://access.redhat.com/security/cve/CVE-2026-140004) | Important | 8.2 | websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140097](https://access.redhat.com/security/cve/CVE-2026-140097) | Important | 8.1 | Vite: Remote code execution using `__vite-browser-external` virtual module |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
-| [CVE-2026-133245](https://access.redhat.com/security/cve/CVE-2026-133245) | Important | 7.5 | parse5: Denial of Service via malformed Unicode surrogate input |  | automation-platform-ui (Affected) |
 | [CVE-2026-134813](https://access.redhat.com/security/cve/CVE-2026-134813) | Important | 7.5 | websocket-driver: Denial of Service via decompression bomb |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-139998](https://access.redhat.com/security/cve/CVE-2026-139998) | Important | 7.5 | react-router: Denial of Service via regular expression route matching | gateway (Affected) | aoc-azure-aap-installer, automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway, automation-hub, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Fix deferred) |
@@ -227,18 +225,4 @@ The latest `amd64` image in each `ansible-automation-platform-27/*` repository, 
 | [CVE-2026-84782](https://access.redhat.com/security/cve/CVE-2026-84782) | Important | 7.4 | openssl: Information disclosure via DTLS handshake retransmission |
 | [CVE-2026-97687](https://access.redhat.com/security/cve/CVE-2026-97687) | Important | 7.4 | urllib3: Traffic interception via HTTPS proxy TLS configuration override |
 | [CVE-2026-112307](https://access.redhat.com/security/cve/CVE-2026-112307) | Important | 7.3 | sqlparse: Arbitrary code execution via unescaped PHP output formatting |
-
-### RHSA-2026:100716 (2026-11-19)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-102925](https://access.redhat.com/security/cve/CVE-2026-102925) | Important | 7.8 | virtualenv: Arbitrary code execution via crafted paths in activation scripts |
-| [CVE-2026-102937](https://access.redhat.com/security/cve/CVE-2026-102937) | Important | 7.8 | virtualenv: Arbitrary code execution via unescaped prompt in Windows activation script |
-| [CVE-2026-113726](https://access.redhat.com/security/cve/CVE-2026-113726) | Important | 7.8 | virtualenv: Arbitrary command execution via unescaped prompt variables in zsh |
-| [CVE-2026-113732](https://access.redhat.com/security/cve/CVE-2026-113732) | Important | 7.8 | virtualenv: Arbitrary code execution via improperly quoted Fish activation scripts |
-| [CVE-2026-113776](https://access.redhat.com/security/cve/CVE-2026-113776) | Important | 7.8 | virtualenv: Arbitrary command execution via sequential placeholder substitution in activation templates |
-| [CVE-2026-102930](https://access.redhat.com/security/cve/CVE-2026-102930) | Important | 7.5 | virtualenv: Arbitrary code execution via unverified downloaded seed wheels |
-| [CVE-2026-69249](https://access.redhat.com/security/cve/CVE-2026-69249) | Important | 7.5 | python-cryptography: Duplicate self-signed intermediates can cause exponential path-building |
-| [CVE-2026-97689](https://access.redhat.com/security/cve/CVE-2026-97689) | Important | 7.5 | urllib3: Denial of Service via unbounded memory allocation in chunk parser |
-| [CVE-2026-97687](https://access.redhat.com/security/cve/CVE-2026-97687) | Important | 7.4 | urllib3: Traffic interception via HTTPS proxy TLS configuration override |
 

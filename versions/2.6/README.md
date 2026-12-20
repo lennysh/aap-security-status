@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 19, 2026 at 13:11 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 20, 2026 at 13:14 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,9 +11,9 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.6 (last 90 days) | **2** |
-| [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **23** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **218** |
+| [Fixes released](#fixes-released) (last 30 days) | **4** advisories |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **22** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **217** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -57,7 +57,6 @@ Advisories released in the last 30 days with fixes for AAP 2.6. Advisories with 
 | [RHSA-2026:118847](https://access.redhat.com/errata/RHSA-2026:118847) | 2026-12-18 | 2 (2 Important) |  |
 | [RHSA-2026:116197](https://access.redhat.com/errata/RHSA-2026:116197) | 2026-12-16 | 35 (35 Important) |  |
 | [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765) | 2026-11-20 | 55 (55 Important) |  |
-| [RHSA-2026:100715](https://access.redhat.com/errata/RHSA-2026:100715) | 2026-11-19 | 42 (42 Important) |  |
 
 ## New CVEs without a fix
 
@@ -69,7 +68,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-139996](https://access.redhat.com/security/cve/CVE-2026-139996) | Important | 8.2 | react-router: Application disruption via prototype pollution during data deserialization |  | aoc-azure-aap-installer (Affected) |
 | [CVE-2026-140004](https://access.redhat.com/security/cve/CVE-2026-140004) | Important | 8.2 | websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-140097](https://access.redhat.com/security/cve/CVE-2026-140097) | Important | 8.1 | Vite: Remote code execution using `__vite-browser-external` virtual module |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
-| [CVE-2026-133245](https://access.redhat.com/security/cve/CVE-2026-133245) | Important | 7.5 | parse5: Denial of Service via malformed Unicode surrogate input |  | automation-platform-ui (Affected) |
 | [CVE-2026-134813](https://access.redhat.com/security/cve/CVE-2026-134813) | Important | 7.5 | websocket-driver: Denial of Service via decompression bomb |  | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-139998](https://access.redhat.com/security/cve/CVE-2026-139998) | Important | 7.5 | react-router: Denial of Service via regular expression route matching | gateway (Affected) | aoc-azure-aap-installer, automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway, automation-hub, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Fix deferred) |
@@ -237,51 +235,4 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | [CVE-2026-114616](https://access.redhat.com/security/cve/CVE-2026-114616) | Important | 7.4 | authlib: Authentication bypass via zero-length HMAC key |
 | [CVE-2026-97687](https://access.redhat.com/security/cve/CVE-2026-97687) | Important | 7.4 | urllib3: Traffic interception via HTTPS proxy TLS configuration override |
 | [CVE-2026-96644](https://access.redhat.com/security/cve/CVE-2026-96644) | Important | 7.1 | pillow: Denial of Service via out-of-bounds read in metafile parser |
-
-### RHSA-2026:100715 (2026-11-19)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-112404](https://access.redhat.com/security/cve/CVE-2026-112404) | Important | 8.2 | pillow: Denial of Service via out-of-bounds read in TIFF decoding |
-| [CVE-2026-112896](https://access.redhat.com/security/cve/CVE-2026-112896) | Important | 8.2 | pillow: Denial of Service via out-of-bounds read in TIFF encoder |
-| [CVE-2026-112393](https://access.redhat.com/security/cve/CVE-2026-112393) | Important | 8.1 | pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO |
-| [CVE-2026-112398](https://access.redhat.com/security/cve/CVE-2026-112398) | Important | 8.1 | pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution |
-| [CVE-2026-112403](https://access.redhat.com/security/cve/CVE-2026-112403) | Important | 8.1 | pillow: Heap buffer overflow in ImagingJpegDecode |
-| [CVE-2026-96778](https://access.redhat.com/security/cve/CVE-2026-96778) | Important | 8.1 | pillow: Arbitrary code execution via JPEG encoder buffer overflow |
-| [CVE-2026-102925](https://access.redhat.com/security/cve/CVE-2026-102925) | Important | 7.8 | virtualenv: Arbitrary code execution via crafted paths in activation scripts |
-| [CVE-2026-102937](https://access.redhat.com/security/cve/CVE-2026-102937) | Important | 7.8 | virtualenv: Arbitrary code execution via unescaped prompt in Windows activation script |
-| [CVE-2026-113726](https://access.redhat.com/security/cve/CVE-2026-113726) | Important | 7.8 | virtualenv: Arbitrary command execution via unescaped prompt variables in zsh |
-| [CVE-2026-113732](https://access.redhat.com/security/cve/CVE-2026-113732) | Important | 7.8 | virtualenv: Arbitrary code execution via improperly quoted Fish activation scripts |
-| [CVE-2026-113776](https://access.redhat.com/security/cve/CVE-2026-113776) | Important | 7.8 | virtualenv: Arbitrary command execution via sequential placeholder substitution in activation templates |
-| [CVE-2026-102930](https://access.redhat.com/security/cve/CVE-2026-102930) | Important | 7.5 | virtualenv: Arbitrary code execution via unverified downloaded seed wheels |
-| [CVE-2026-110856](https://access.redhat.com/security/cve/CVE-2026-110856) | Important | 7.5 | GitPython: Denial of Service via regular expression backtracking in date parsing |
-| [CVE-2026-110857](https://access.redhat.com/security/cve/CVE-2026-110857) | Important | 7.5 | GitPython: Arbitrary code execution via unsafe URL protocol handling |
-| [CVE-2026-110859](https://access.redhat.com/security/cve/CVE-2026-110859) | Important | 7.5 | GitPython: Arbitrary file read via argument injection in branch checkout |
-| [CVE-2026-112390](https://access.redhat.com/security/cve/CVE-2026-112390) | Important | 7.5 | pillow: Denial of Service via infinite loop during crafted MIC image parsing |
-| [CVE-2026-112391](https://access.redhat.com/security/cve/CVE-2026-112391) | Important | 7.5 | pillow: Denial of Service via unbounded recursion in PDF parser |
-| [CVE-2026-112392](https://access.redhat.com/security/cve/CVE-2026-112392) | Important | 7.5 | pillow: Denial of Service via zero-size images in rank filters |
-| [CVE-2026-112397](https://access.redhat.com/security/cve/CVE-2026-112397) | Important | 7.5 | pillow: Denial of Service via out-of-bounds memory access on zero-width images |
-| [CVE-2026-112399](https://access.redhat.com/security/cve/CVE-2026-112399) | Important | 7.5 | pillow: Denial of service via crafted APNG image |
-| [CVE-2026-112400](https://access.redhat.com/security/cve/CVE-2026-112400) | Important | 7.5 | pillow: Denial of Service via memory exhaustion from crafted GIF image |
-| [CVE-2026-112402](https://access.redhat.com/security/cve/CVE-2026-112402) | Important | 7.5 | pillow: Denial of service via double free during image transformation |
-| [CVE-2026-112405](https://access.redhat.com/security/cve/CVE-2026-112405) | Important | 7.5 | pillow: Denial of Service via null pointer dereference in Image.merge() |
-| [CVE-2026-112406](https://access.redhat.com/security/cve/CVE-2026-112406) | Important | 7.5 | pillow: Denial of Service via infinite loop during PDF page rewriting |
-| [CVE-2026-112892](https://access.redhat.com/security/cve/CVE-2026-112892) | Important | 7.5 | pillow: Denial of Service via unbounded memory expansion in MSP image decoder |
-| [CVE-2026-112893](https://access.redhat.com/security/cve/CVE-2026-112893) | Important | 7.5 | pillow: Denial of Service via invalid pointer free during font rendering |
-| [CVE-2026-112894](https://access.redhat.com/security/cve/CVE-2026-112894) | Important | 7.5 | pillow: Denial of Service via crafted multi-frame image conversion |
-| [CVE-2026-112895](https://access.redhat.com/security/cve/CVE-2026-112895) | Important | 7.5 | pillow: Denial of service via crafted PDF during append operations |
-| [CVE-2026-112897](https://access.redhat.com/security/cve/CVE-2026-112897) | Important | 7.5 | pillow: Information disclosure via uninitialized buffer in TIFF decoding |
-| [CVE-2026-114136](https://access.redhat.com/security/cve/CVE-2026-114136) | Important | 7.5 | djangorestframework: Denial of Service via improper charset handling in JSON parser |
-| [CVE-2026-114138](https://access.redhat.com/security/cve/CVE-2026-114138) | Important | 7.5 | djangorestframework: Denial of Service via unbounded Accept header parsing |
-| [CVE-2026-114145](https://access.redhat.com/security/cve/CVE-2026-114145) | Important | 7.5 | GitPython: arbitrary code execution via improper submodule path validation |
-| [CVE-2026-119194](https://access.redhat.com/security/cve/CVE-2026-119194) | Important | 7.5 | pyasn1: Denial of Service via hash collisions in schemaless decoding |
-| [CVE-2026-119195](https://access.redhat.com/security/cve/CVE-2026-119195) | Important | 7.5 | pyasn1: Denial of Service via quadratic processing of fragmented ASN.1 data |
-| [CVE-2026-68498](https://access.redhat.com/security/cve/CVE-2026-68498) | Important | 7.5 | jackson-core: Denial of Service via excessively long JSON property names |
-| [CVE-2026-96640](https://access.redhat.com/security/cve/CVE-2026-96640) | Important | 7.5 | pillow: Denial of Service via duplicate page references in PDF files |
-| [CVE-2026-96643](https://access.redhat.com/security/cve/CVE-2026-96643) | Important | 7.5 | pillow: Denial of Service via repeated EXIF headers |
-| [CVE-2026-97689](https://access.redhat.com/security/cve/CVE-2026-97689) | Important | 7.5 | urllib3: Denial of Service via unbounded memory allocation in chunk parser |
-| [CVE-2026-114137](https://access.redhat.com/security/cve/CVE-2026-114137) | Important | 7.4 | djangorestframework: Unauthorized access via improper token revocation in TokenProxy |
-| [CVE-2026-97687](https://access.redhat.com/security/cve/CVE-2026-97687) | Important | 7.4 | urllib3: Traffic interception via HTTPS proxy TLS configuration override |
-| [CVE-2026-96644](https://access.redhat.com/security/cve/CVE-2026-96644) | Important | 7.1 | pillow: Denial of Service via out-of-bounds read in metafile parser |
-| [CVE-2026-102278](https://access.redhat.com/security/cve/CVE-2026-102278) | Important | 6.5 | brace-expansion: Denial of Service via uncontrolled recursion in nested brace patterns |
 
