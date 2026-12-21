@@ -430,223 +430,6 @@
           "severity": "Important"
         }
       ]
-    },
-    {
-      "advisories": [
-        "RHSA-2026:100749"
-      ],
-      "cves": [
-        {
-          "cve": "CVE-2026-84679",
-          "cvss3": 8.7,
-          "public_date": "2026-09-23",
-          "severity": "Important",
-          "summary": "automation-controller: the AWX_TASK_ENV setting applies arbitrary environment variables to the control-plane web and task processes, enabling TLS interception of external credentials and code execution"
-        },
-        {
-          "cve": "CVE-2026-118669",
-          "cvss3": 8.1,
-          "public_date": "2026-10-28",
-          "severity": "Important",
-          "summary": "oauthlib: privilege escalation via client identity confusion in token grant handlers"
-        },
-        {
-          "cve": "CVE-2026-104850",
-          "cvss3": 7.5,
-          "public_date": "2026-10-06",
-          "severity": "Important",
-          "summary": "MCP TypeScript SDK: Information disclosure via unbound OAuth credentials"
-        },
-        {
-          "cve": "CVE-2026-110856",
-          "cvss3": 7.5,
-          "public_date": "2026-10-14",
-          "severity": "Important",
-          "summary": "GitPython: Denial of Service via regular expression backtracking in date parsing"
-        },
-        {
-          "cve": "CVE-2026-110857",
-          "cvss3": 7.5,
-          "public_date": "2026-10-14",
-          "severity": "Important",
-          "summary": "GitPython: Arbitrary code execution via unsafe URL protocol handling"
-        },
-        {
-          "cve": "CVE-2026-110859",
-          "cvss3": 7.5,
-          "public_date": "2026-10-14",
-          "severity": "Important",
-          "summary": "GitPython: Arbitrary file read via argument injection in branch checkout"
-        },
-        {
-          "cve": "CVE-2026-111064",
-          "cvss3": 7.5,
-          "public_date": "2026-10-19",
-          "severity": "Important",
-          "summary": "aiohttp: Denial of Service via missing initial request timeout"
-        },
-        {
-          "cve": "CVE-2026-111066",
-          "cvss3": 7.5,
-          "public_date": "2026-10-19",
-          "severity": "Important",
-          "summary": "aiohttp: Denial of Service via file descriptor exhaustion in multipart request processing"
-        },
-        {
-          "cve": "CVE-2026-114136",
-          "cvss3": 7.5,
-          "public_date": "2026-10-21",
-          "severity": "Important",
-          "summary": "djangorestframework: Denial of Service via improper charset handling in JSON parser"
-        },
-        {
-          "cve": "CVE-2026-114138",
-          "cvss3": 7.5,
-          "public_date": "2026-10-21",
-          "severity": "Important",
-          "summary": "djangorestframework: Denial of Service via unbounded Accept header parsing"
-        },
-        {
-          "cve": "CVE-2026-114605",
-          "cvss3": 7.5,
-          "public_date": "2026-10-22",
-          "severity": "Important",
-          "summary": "dnspython: Denial of Service via excessive DNS compression pointer traversal"
-        },
-        {
-          "cve": "CVE-2026-119194",
-          "cvss3": 7.5,
-          "public_date": "2026-10-29",
-          "severity": "Important",
-          "summary": "pyasn1: Denial of Service via hash collisions in schemaless decoding"
-        },
-        {
-          "cve": "CVE-2026-119195",
-          "cvss3": 7.5,
-          "public_date": "2026-10-29",
-          "severity": "Important",
-          "summary": "pyasn1: Denial of Service via quadratic processing of fragmented ASN.1 data"
-        },
-        {
-          "cve": "CVE-2026-119196",
-          "cvss3": 7.5,
-          "public_date": "2026-10-29",
-          "severity": "Important",
-          "summary": "pyasn1: Denial of Service via constructed bit string decoding"
-        },
-        {
-          "cve": "CVE-2026-119197",
-          "cvss3": 7.5,
-          "public_date": "2026-10-29",
-          "severity": "Important",
-          "summary": "pyasn1: Denial of Service via quadratic complexity in binary REAL decoding"
-        },
-        {
-          "cve": "CVE-2026-21226",
-          "cvss3": 7.5,
-          "public_date": "2026-01-13",
-          "severity": "Important",
-          "summary": "azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability"
-        },
-        {
-          "cve": "CVE-2026-68498",
-          "cvss3": 7.5,
-          "public_date": "2026-10-16",
-          "severity": "Important",
-          "summary": "jackson-core: Denial of Service via excessively long JSON property names"
-        },
-        {
-          "cve": "CVE-2026-69249",
-          "cvss3": 7.5,
-          "public_date": "2026-08-03",
-          "severity": "Important",
-          "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building"
-        },
-        {
-          "cve": "CVE-2026-90711",
-          "cvss3": 7.5,
-          "public_date": "2026-09-15",
-          "severity": "Important",
-          "summary": "proxy-addr: proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet"
-        },
-        {
-          "cve": "CVE-2026-97689",
-          "cvss3": 7.5,
-          "public_date": "2026-09-29",
-          "severity": "Important",
-          "summary": "urllib3: Denial of Service via unbounded memory allocation in chunk parser"
-        },
-        {
-          "cve": "CVE-2026-102266",
-          "cvss3": 7.4,
-          "public_date": "2026-09-28",
-          "severity": "Important",
-          "summary": "pyjwt: Authentication bypass via empty HMAC key acceptance"
-        },
-        {
-          "cve": "CVE-2026-102267",
-          "cvss3": 7.4,
-          "public_date": "2026-09-28",
-          "severity": "Important",
-          "summary": "pyjwt: Verification key substitution via unvalidated JWKS redirects"
-        },
-        {
-          "cve": "CVE-2026-102271",
-          "cvss3": 7.4,
-          "public_date": "2026-09-28",
-          "severity": "Important",
-          "summary": "pyjwt: Authentication bypass via acceptance of DER public keys as HMAC secrets"
-        },
-        {
-          "cve": "CVE-2026-102272",
-          "cvss3": 7.4,
-          "public_date": "2026-09-28",
-          "severity": "Important",
-          "summary": "pyjwt: Token forgery via improper Unicode byte-order mark handling"
-        },
-        {
-          "cve": "CVE-2026-102273",
-          "cvss3": 7.4,
-          "public_date": "2026-09-28",
-          "severity": "Important",
-          "summary": "pyjwt: Token forgery via acceptance of public JWK containers as HMAC secrets"
-        },
-        {
-          "cve": "CVE-2026-114137",
-          "cvss3": 7.4,
-          "public_date": "2026-10-21",
-          "severity": "Important",
-          "summary": "djangorestframework: Unauthorized access via improper token revocation in TokenProxy"
-        },
-        {
-          "cve": "CVE-2026-84782",
-          "cvss3": 7.4,
-          "public_date": "2026-09-29",
-          "severity": "Important",
-          "summary": "openssl: Information disclosure via DTLS handshake retransmission"
-        },
-        {
-          "cve": "CVE-2026-97687",
-          "cvss3": 7.4,
-          "public_date": "2026-09-29",
-          "severity": "Important",
-          "summary": "urllib3: Traffic interception via HTTPS proxy TLS configuration override"
-        },
-        {
-          "cve": "CVE-2026-112307",
-          "cvss3": 7.3,
-          "public_date": "2026-10-19",
-          "severity": "Important",
-          "summary": "sqlparse: Arbitrary code execution via unescaped PHP output formatting"
-        }
-      ],
-      "release_date": "2026-11-20",
-      "severity_counts": [
-        {
-          "count": 29,
-          "severity": "Important"
-        }
-      ]
     }
   ],
   "all_open": [
@@ -6853,9 +6636,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9/69fb1e27c63023ff07ea7b99",
       "counts": {
         "Critical": 0,
-        "Important": 21,
-        "Low": 6,
-        "Moderate": 26
+        "Important": 24,
+        "Low": 7,
+        "Moderate": 33
       },
       "created": "2026-12-16",
       "name": "lightspeed-chatbot",
@@ -6941,7 +6724,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-20T13:14:32Z",
+  "last_updated": "2026-12-21T16:49:40Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

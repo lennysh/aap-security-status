@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Full Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 20, 2026 at 13:14 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 21, 2026 at 16:49 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,7 +11,7 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.7 (last 90 days) | **1** |
-| [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
+| [Fixes released](#fixes-released) (last 30 days) | **4** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **22** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **219** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
@@ -55,7 +55,6 @@ Advisories released in the last 30 days with fixes for AAP 2.7. Advisories with 
 | [RHSA-2026:116233](https://access.redhat.com/errata/RHSA-2026:116233) | 2026-12-16 | 14 (13 Important, 1 Moderate) |  |
 | [RHSA-2026:115963](https://access.redhat.com/errata/RHSA-2026:115963) | 2026-12-15 | 3 (3 Important) |  |
 | [RHSA-2026:109836](https://access.redhat.com/errata/RHSA-2026:109836) | 2026-12-07 | 34 (34 Important) |  |
-| [RHSA-2026:100749](https://access.redhat.com/errata/RHSA-2026:100749) | 2026-11-20 | 29 (29 Important) |  |
 
 ## New CVEs without a fix
 
@@ -109,7 +108,7 @@ The latest `amd64` image in each `ansible-automation-platform-27/*` repository, 
 | [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-rhel9/69fb1e39e4a1403f6ffd0731) | `2.7.20261214` | 2026-12-18 | 0 | 0 | 0 | 1 |
 | [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-rhel9/69fb1e3ab676d09c25c65df6) | `4.12.14` | 2026-12-16 | 0 | 1 | 5 | 1 |
 | [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-web-rhel9/69fb1e3b99e6736b44831264) | `4.12.14` | 2026-12-16 | 0 | 9 | 14 | 5 |
-| [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9/69fb1e27c63023ff07ea7b99) | `2.7.20261208` | 2026-12-16 | 0 | 21 | 26 | 6 |
+| [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9/69fb1e27c63023ff07ea7b99) | `2.7.20261208` | 2026-12-16 | 0 | 24 | 33 | 7 |
 | [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-rhel9/69fb1e2823f7b641fc14c49b) | `2.7.20261207.1` | 2026-12-16 | 0 | 2 | 1 | 1 |
 | [mcp-server](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03) | `2.7.20260603.2` | 2026-12-16 | 0 | 9 | 22 | 6 |
 | [mcp-tools](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-tools-rhel9/69fb1e2ad48b234d2b68757b) | `2.7.20261111` | 2026-12-16 | 0 | 1 | 1 | 1 |
@@ -191,38 +190,4 @@ The latest `amd64` image in each `ansible-automation-platform-27/*` repository, 
 | [CVE-2026-112307](https://access.redhat.com/security/cve/CVE-2026-112307) | Important | 7.3 | sqlparse: Arbitrary code execution via unescaped PHP output formatting |
 | [CVE-2026-112902](https://access.redhat.com/security/cve/CVE-2026-112902) | Important | 7.1 | Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags |
 | [CVE-2026-96644](https://access.redhat.com/security/cve/CVE-2026-96644) | Important | 7.1 | pillow: Denial of Service via out-of-bounds read in metafile parser |
-
-### RHSA-2026:100749 (2026-11-20)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-84679](https://access.redhat.com/security/cve/CVE-2026-84679) | Important | 8.7 | automation-controller: the AWX_TASK_ENV setting applies arbitrary environment variables to the control-plane web and task processes, enabling TLS interception of external credentials and code execution |
-| [CVE-2026-118669](https://access.redhat.com/security/cve/CVE-2026-118669) | Important | 8.1 | oauthlib: privilege escalation via client identity confusion in token grant handlers |
-| [CVE-2026-104850](https://access.redhat.com/security/cve/CVE-2026-104850) | Important | 7.5 | MCP TypeScript SDK: Information disclosure via unbound OAuth credentials |
-| [CVE-2026-110856](https://access.redhat.com/security/cve/CVE-2026-110856) | Important | 7.5 | GitPython: Denial of Service via regular expression backtracking in date parsing |
-| [CVE-2026-110857](https://access.redhat.com/security/cve/CVE-2026-110857) | Important | 7.5 | GitPython: Arbitrary code execution via unsafe URL protocol handling |
-| [CVE-2026-110859](https://access.redhat.com/security/cve/CVE-2026-110859) | Important | 7.5 | GitPython: Arbitrary file read via argument injection in branch checkout |
-| [CVE-2026-111064](https://access.redhat.com/security/cve/CVE-2026-111064) | Important | 7.5 | aiohttp: Denial of Service via missing initial request timeout |
-| [CVE-2026-111066](https://access.redhat.com/security/cve/CVE-2026-111066) | Important | 7.5 | aiohttp: Denial of Service via file descriptor exhaustion in multipart request processing |
-| [CVE-2026-114136](https://access.redhat.com/security/cve/CVE-2026-114136) | Important | 7.5 | djangorestframework: Denial of Service via improper charset handling in JSON parser |
-| [CVE-2026-114138](https://access.redhat.com/security/cve/CVE-2026-114138) | Important | 7.5 | djangorestframework: Denial of Service via unbounded Accept header parsing |
-| [CVE-2026-114605](https://access.redhat.com/security/cve/CVE-2026-114605) | Important | 7.5 | dnspython: Denial of Service via excessive DNS compression pointer traversal |
-| [CVE-2026-119194](https://access.redhat.com/security/cve/CVE-2026-119194) | Important | 7.5 | pyasn1: Denial of Service via hash collisions in schemaless decoding |
-| [CVE-2026-119195](https://access.redhat.com/security/cve/CVE-2026-119195) | Important | 7.5 | pyasn1: Denial of Service via quadratic processing of fragmented ASN.1 data |
-| [CVE-2026-119196](https://access.redhat.com/security/cve/CVE-2026-119196) | Important | 7.5 | pyasn1: Denial of Service via constructed bit string decoding |
-| [CVE-2026-119197](https://access.redhat.com/security/cve/CVE-2026-119197) | Important | 7.5 | pyasn1: Denial of Service via quadratic complexity in binary REAL decoding |
-| [CVE-2026-21226](https://access.redhat.com/security/cve/CVE-2026-21226) | Important | 7.5 | azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability |
-| [CVE-2026-68498](https://access.redhat.com/security/cve/CVE-2026-68498) | Important | 7.5 | jackson-core: Denial of Service via excessively long JSON property names |
-| [CVE-2026-69249](https://access.redhat.com/security/cve/CVE-2026-69249) | Important | 7.5 | python-cryptography: Duplicate self-signed intermediates can cause exponential path-building |
-| [CVE-2026-90711](https://access.redhat.com/security/cve/CVE-2026-90711) | Important | 7.5 | proxy-addr: proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet |
-| [CVE-2026-97689](https://access.redhat.com/security/cve/CVE-2026-97689) | Important | 7.5 | urllib3: Denial of Service via unbounded memory allocation in chunk parser |
-| [CVE-2026-102266](https://access.redhat.com/security/cve/CVE-2026-102266) | Important | 7.4 | pyjwt: Authentication bypass via empty HMAC key acceptance |
-| [CVE-2026-102267](https://access.redhat.com/security/cve/CVE-2026-102267) | Important | 7.4 | pyjwt: Verification key substitution via unvalidated JWKS redirects |
-| [CVE-2026-102271](https://access.redhat.com/security/cve/CVE-2026-102271) | Important | 7.4 | pyjwt: Authentication bypass via acceptance of DER public keys as HMAC secrets |
-| [CVE-2026-102272](https://access.redhat.com/security/cve/CVE-2026-102272) | Important | 7.4 | pyjwt: Token forgery via improper Unicode byte-order mark handling |
-| [CVE-2026-102273](https://access.redhat.com/security/cve/CVE-2026-102273) | Important | 7.4 | pyjwt: Token forgery via acceptance of public JWK containers as HMAC secrets |
-| [CVE-2026-114137](https://access.redhat.com/security/cve/CVE-2026-114137) | Important | 7.4 | djangorestframework: Unauthorized access via improper token revocation in TokenProxy |
-| [CVE-2026-84782](https://access.redhat.com/security/cve/CVE-2026-84782) | Important | 7.4 | openssl: Information disclosure via DTLS handshake retransmission |
-| [CVE-2026-97687](https://access.redhat.com/security/cve/CVE-2026-97687) | Important | 7.4 | urllib3: Traffic interception via HTTPS proxy TLS configuration override |
-| [CVE-2026-112307](https://access.redhat.com/security/cve/CVE-2026-112307) | Important | 7.3 | sqlparse: Arbitrary code execution via unescaped PHP output formatting |
 

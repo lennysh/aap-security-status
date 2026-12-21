@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 20, 2026 at 13:14 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 21, 2026 at 16:49 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,7 +11,7 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.6 (last 90 days) | **2** |
-| [Fixes released](#fixes-released) (last 30 days) | **4** advisories |
+| [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **22** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **217** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
@@ -56,7 +56,6 @@ Advisories released in the last 30 days with fixes for AAP 2.6. Advisories with 
 | [RHSA-2026:118913](https://access.redhat.com/errata/RHSA-2026:118913) | 2026-12-18 | 1 (1 Important) |  |
 | [RHSA-2026:118847](https://access.redhat.com/errata/RHSA-2026:118847) | 2026-12-18 | 2 (2 Important) |  |
 | [RHSA-2026:116197](https://access.redhat.com/errata/RHSA-2026:116197) | 2026-12-16 | 35 (35 Important) |  |
-| [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765) | 2026-11-20 | 55 (55 Important) |  |
 
 ## New CVEs without a fix
 
@@ -175,64 +174,4 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | [CVE-2026-112307](https://access.redhat.com/security/cve/CVE-2026-112307) | Important | 7.3 | sqlparse: Arbitrary code execution via unescaped PHP output formatting |
 | [CVE-2026-112902](https://access.redhat.com/security/cve/CVE-2026-112902) | Important | 7.1 | Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags |
 | [CVE-2026-119380](https://access.redhat.com/security/cve/CVE-2026-119380) | Important | 7.1 | pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle |
-
-### RHSA-2026:100765 (2026-11-20)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-84678](https://access.redhat.com/security/cve/CVE-2026-84678) | Important | 8.7 | automation-controller: GALAXY_TASK_ENV setting is not filtered for dynamic-linker / interpreter environment variables, allowing a system administrator to achieve code execution in the project-update execution environment |
-| [CVE-2026-112404](https://access.redhat.com/security/cve/CVE-2026-112404) | Important | 8.2 | pillow: Denial of Service via out-of-bounds read in TIFF decoding |
-| [CVE-2026-112896](https://access.redhat.com/security/cve/CVE-2026-112896) | Important | 8.2 | pillow: Denial of Service via out-of-bounds read in TIFF encoder |
-| [CVE-2026-118669](https://access.redhat.com/security/cve/CVE-2026-118669) | Important | 8.1 | oauthlib: privilege escalation via client identity confusion in token grant handlers |
-| [CVE-2026-96778](https://access.redhat.com/security/cve/CVE-2026-96778) | Important | 8.1 | pillow: Arbitrary code execution via JPEG encoder buffer overflow |
-| [CVE-2026-113722](https://access.redhat.com/security/cve/CVE-2026-113722) | Important | 7.8 | virtualenv: arbitrary code execution via improperly quoted interpreter paths in script launchers |
-| [CVE-2026-113723](https://access.redhat.com/security/cve/CVE-2026-113723) | Important | 7.8 | virtualenv: Arbitrary code execution via malicious prompt text |
-| [CVE-2026-113725](https://access.redhat.com/security/cve/CVE-2026-113725) | Important | 7.8 | virtualenv: arbitrary code execution via crafted environment name |
-| [CVE-2026-113726](https://access.redhat.com/security/cve/CVE-2026-113726) | Important | 7.8 | virtualenv: Arbitrary command execution via unescaped prompt variables in zsh |
-| [CVE-2026-113732](https://access.redhat.com/security/cve/CVE-2026-113732) | Important | 7.8 | virtualenv: Arbitrary code execution via improperly quoted Fish activation scripts |
-| [CVE-2026-113776](https://access.redhat.com/security/cve/CVE-2026-113776) | Important | 7.8 | virtualenv: Arbitrary command execution via sequential placeholder substitution in activation templates |
-| [CVE-2026-114096](https://access.redhat.com/security/cve/CVE-2026-114096) | Important | 7.8 | dulwich: Arbitrary code execution via symlink following during file checkout |
-| [CVE-2026-114097](https://access.redhat.com/security/cve/CVE-2026-114097) | Important | 7.8 | dulwich: Arbitrary code execution via symlink path traversal during branch filtering |
-| [CVE-2026-114098](https://access.redhat.com/security/cve/CVE-2026-114098) | Important | 7.8 | dulwich: Arbitrary code execution via symlink directory traversal during stash pop |
-| [CVE-2026-102946](https://access.redhat.com/security/cve/CVE-2026-102946) | Important | 7.5 | joserfc: Signature verification bypass via empty signatures array |
-| [CVE-2026-109527](https://access.redhat.com/security/cve/CVE-2026-109527) | Important | 7.5 | mcp: Denial of Service via unbounded HTTP request body buffering |
-| [CVE-2026-111064](https://access.redhat.com/security/cve/CVE-2026-111064) | Important | 7.5 | aiohttp: Denial of Service via missing initial request timeout |
-| [CVE-2026-111066](https://access.redhat.com/security/cve/CVE-2026-111066) | Important | 7.5 | aiohttp: Denial of Service via file descriptor exhaustion in multipart request processing |
-| [CVE-2026-112390](https://access.redhat.com/security/cve/CVE-2026-112390) | Important | 7.5 | pillow: Denial of Service via infinite loop during crafted MIC image parsing |
-| [CVE-2026-112391](https://access.redhat.com/security/cve/CVE-2026-112391) | Important | 7.5 | pillow: Denial of Service via unbounded recursion in PDF parser |
-| [CVE-2026-112392](https://access.redhat.com/security/cve/CVE-2026-112392) | Important | 7.5 | pillow: Denial of Service via zero-size images in rank filters |
-| [CVE-2026-112397](https://access.redhat.com/security/cve/CVE-2026-112397) | Important | 7.5 | pillow: Denial of Service via out-of-bounds memory access on zero-width images |
-| [CVE-2026-112399](https://access.redhat.com/security/cve/CVE-2026-112399) | Important | 7.5 | pillow: Denial of service via crafted APNG image |
-| [CVE-2026-112400](https://access.redhat.com/security/cve/CVE-2026-112400) | Important | 7.5 | pillow: Denial of Service via memory exhaustion from crafted GIF image |
-| [CVE-2026-112402](https://access.redhat.com/security/cve/CVE-2026-112402) | Important | 7.5 | pillow: Denial of service via double free during image transformation |
-| [CVE-2026-112405](https://access.redhat.com/security/cve/CVE-2026-112405) | Important | 7.5 | pillow: Denial of Service via null pointer dereference in Image.merge() |
-| [CVE-2026-112406](https://access.redhat.com/security/cve/CVE-2026-112406) | Important | 7.5 | pillow: Denial of Service via infinite loop during PDF page rewriting |
-| [CVE-2026-112892](https://access.redhat.com/security/cve/CVE-2026-112892) | Important | 7.5 | pillow: Denial of Service via unbounded memory expansion in MSP image decoder |
-| [CVE-2026-112893](https://access.redhat.com/security/cve/CVE-2026-112893) | Important | 7.5 | pillow: Denial of Service via invalid pointer free during font rendering |
-| [CVE-2026-112894](https://access.redhat.com/security/cve/CVE-2026-112894) | Important | 7.5 | pillow: Denial of Service via crafted multi-frame image conversion |
-| [CVE-2026-112895](https://access.redhat.com/security/cve/CVE-2026-112895) | Important | 7.5 | pillow: Denial of service via crafted PDF during append operations |
-| [CVE-2026-112897](https://access.redhat.com/security/cve/CVE-2026-112897) | Important | 7.5 | pillow: Information disclosure via uninitialized buffer in TIFF decoding |
-| [CVE-2026-114136](https://access.redhat.com/security/cve/CVE-2026-114136) | Important | 7.5 | djangorestframework: Denial of Service via improper charset handling in JSON parser |
-| [CVE-2026-114138](https://access.redhat.com/security/cve/CVE-2026-114138) | Important | 7.5 | djangorestframework: Denial of Service via unbounded Accept header parsing |
-| [CVE-2026-114605](https://access.redhat.com/security/cve/CVE-2026-114605) | Important | 7.5 | dnspython: Denial of Service via excessive DNS compression pointer traversal |
-| [CVE-2026-114613](https://access.redhat.com/security/cve/CVE-2026-114613) | Important | 7.5 | msgpack: Denial of Service via memory leak during map deserialization |
-| [CVE-2026-119194](https://access.redhat.com/security/cve/CVE-2026-119194) | Important | 7.5 | pyasn1: Denial of Service via hash collisions in schemaless decoding |
-| [CVE-2026-119195](https://access.redhat.com/security/cve/CVE-2026-119195) | Important | 7.5 | pyasn1: Denial of Service via quadratic processing of fragmented ASN.1 data |
-| [CVE-2026-119196](https://access.redhat.com/security/cve/CVE-2026-119196) | Important | 7.5 | pyasn1: Denial of Service via constructed bit string decoding |
-| [CVE-2026-119197](https://access.redhat.com/security/cve/CVE-2026-119197) | Important | 7.5 | pyasn1: Denial of Service via quadratic complexity in binary REAL decoding |
-| [CVE-2026-21226](https://access.redhat.com/security/cve/CVE-2026-21226) | Important | 7.5 | azure-core: Azure Core shared client library for Python Remote Code Execution Vulnerability |
-| [CVE-2026-59951](https://access.redhat.com/security/cve/CVE-2026-59951) | Important | 7.5 | mcp: Denial of Service via session memory exhaustion in streamable HTTP servers |
-| [CVE-2026-96640](https://access.redhat.com/security/cve/CVE-2026-96640) | Important | 7.5 | pillow: Denial of Service via duplicate page references in PDF files |
-| [CVE-2026-96643](https://access.redhat.com/security/cve/CVE-2026-96643) | Important | 7.5 | pillow: Denial of Service via repeated EXIF headers |
-| [CVE-2026-97689](https://access.redhat.com/security/cve/CVE-2026-97689) | Important | 7.5 | urllib3: Denial of Service via unbounded memory allocation in chunk parser |
-| [CVE-2026-102266](https://access.redhat.com/security/cve/CVE-2026-102266) | Important | 7.4 | pyjwt: Authentication bypass via empty HMAC key acceptance |
-| [CVE-2026-102267](https://access.redhat.com/security/cve/CVE-2026-102267) | Important | 7.4 | pyjwt: Verification key substitution via unvalidated JWKS redirects |
-| [CVE-2026-102271](https://access.redhat.com/security/cve/CVE-2026-102271) | Important | 7.4 | pyjwt: Authentication bypass via acceptance of DER public keys as HMAC secrets |
-| [CVE-2026-102272](https://access.redhat.com/security/cve/CVE-2026-102272) | Important | 7.4 | pyjwt: Token forgery via improper Unicode byte-order mark handling |
-| [CVE-2026-102273](https://access.redhat.com/security/cve/CVE-2026-102273) | Important | 7.4 | pyjwt: Token forgery via acceptance of public JWK containers as HMAC secrets |
-| [CVE-2026-114137](https://access.redhat.com/security/cve/CVE-2026-114137) | Important | 7.4 | djangorestframework: Unauthorized access via improper token revocation in TokenProxy |
-| [CVE-2026-114615](https://access.redhat.com/security/cve/CVE-2026-114615) | Important | 7.4 | authlib: Authentication bypass via improper asymmetric key validation |
-| [CVE-2026-114616](https://access.redhat.com/security/cve/CVE-2026-114616) | Important | 7.4 | authlib: Authentication bypass via zero-length HMAC key |
-| [CVE-2026-97687](https://access.redhat.com/security/cve/CVE-2026-97687) | Important | 7.4 | urllib3: Traffic interception via HTTPS proxy TLS configuration override |
-| [CVE-2026-96644](https://access.redhat.com/security/cve/CVE-2026-96644) | Important | 7.1 | pillow: Denial of Service via out-of-bounds read in metafile parser |
 

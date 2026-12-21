@@ -20,28 +20,6 @@
           "severity": "Important"
         }
       ]
-    },
-    {
-      "advisories": [
-        "RHSA-2026:100740",
-        "RHSA-2026:100742"
-      ],
-      "cves": [
-        {
-          "cve": "CVE-2026-102268",
-          "cvss3": 9.1,
-          "public_date": "2026-09-28",
-          "severity": "Critical",
-          "summary": "pyjwt: Authentication bypass via improper public key validation"
-        }
-      ],
-      "release_date": "2026-11-20",
-      "severity_counts": [
-        {
-          "count": 1,
-          "severity": "Critical"
-        }
-      ]
     }
   ],
   "all_open": [
@@ -3897,9 +3875,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc",
       "counts": {
         "Critical": 0,
-        "Important": 8,
+        "Important": 10,
         "Low": 0,
-        "Moderate": 5
+        "Moderate": 6
       },
       "created": "2026-12-14",
       "name": "controller",
@@ -3962,9 +3940,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-rhel8/642357ed8ba3444eae19510b",
       "counts": {
         "Critical": 0,
-        "Important": 2,
+        "Important": 4,
         "Low": 0,
-        "Moderate": 5
+        "Moderate": 6
       },
       "created": "2026-12-14",
       "name": "eda-controller",
@@ -4053,9 +4031,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580",
       "counts": {
         "Critical": 0,
-        "Important": 3,
+        "Important": 5,
         "Low": 0,
-        "Moderate": 6
+        "Moderate": 7
       },
       "created": "2026-12-14",
       "name": "hub",
@@ -4102,7 +4080,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-20T13:14:32Z",
+  "last_updated": "2026-12-21T16:49:40Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

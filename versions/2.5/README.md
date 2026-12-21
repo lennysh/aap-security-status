@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 20, 2026 at 13:14 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 21, 2026 at 16:49 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,7 +11,7 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.5 (last 90 days) | **2** |
-| [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
+| [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **24** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **171** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
@@ -57,8 +57,6 @@ Advisories released in the last 30 days with fixes for AAP 2.5. Advisories with 
 | [RHSA-2026:118706](https://access.redhat.com/errata/RHSA-2026:118706) | 2026-12-18 | 1 (1 Important) |  |
 | [RHSA-2026:107020](https://access.redhat.com/errata/RHSA-2026:107020) | 2026-12-02 | 1 (1 Critical) | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) |
 | [RHSA-2026:103519](https://access.redhat.com/errata/RHSA-2026:103519) | 2026-11-25 | 1 (1 Critical) | [CVE-2026-102268](https://access.redhat.com/security/cve/CVE-2026-102268) |
-| [RHSA-2026:100771](https://access.redhat.com/errata/RHSA-2026:100771) | 2026-11-20 | 1 (1 Important) |  |
-| [RHSA-2026:100743](https://access.redhat.com/errata/RHSA-2026:100743) | 2026-11-20 | 1 (1 Critical) | [CVE-2026-102268](https://access.redhat.com/security/cve/CVE-2026-102268) |
 
 ## New CVEs without a fix
 
@@ -110,12 +108,12 @@ The latest `amd64` image in each `ansible-automation-platform-25/*` repository, 
 | [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ansible-python-base-rhel9/650a566671ef4510aa48463c) | `1.0.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ansible-python-toolkit-rhel8/650a56689f16fe13e6c1d1f9) | `1.0.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ansible-python-toolkit-rhel9/650a5669f13c88d35568baae) | `1.0.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
-| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b) | `4.6` | 2026-12-14 | 0 | 8 | 5 | 0 |
+| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b) | `4.6` | 2026-12-14 | 0 | 10 | 6 | 0 |
 | [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel8/650a5671acdb2bef1d5d3a3b) | `1.1` | 2026-12-14 | 0 | 2 | 5 | 0 |
 | [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab) | `1.1` | 2026-12-14 | 0 | 4 | 12 | 5 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel8/650a5673404cc95b7471f128) | `1.1` | 2026-12-14 | 0 | 2 | 5 | 0 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729) | `1.1` | 2026-12-14 | 0 | 4 | 12 | 5 |
-| [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-rhel8/650a56769f16fe13e6c1d254) | `1.1.23` | 2026-12-14 | 0 | 2 | 5 | 0 |
+| [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-rhel8/650a56769f16fe13e6c1d254) | `1.1.23` | 2026-12-14 | 0 | 4 | 6 | 0 |
 | [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-ui-rhel8/650a5677263d8f17a6eed92c) | `1.1.23` | 2026-12-14 | 0 | 4 | 6 | 0 |
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel8/650a567e04a8acbe9995c67e) | `2.0` | 2026-12-14 | 0 | 1 | 5 | 0 |
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel9/650a567e82adff7ec49ffba5) | `2.0` | 2026-12-14 | 0 | 3 | 12 | 5 |
@@ -123,12 +121,12 @@ The latest `amd64` image in each `ansible-automation-platform-25/*` repository, 
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-supported-rhel9/650a56807ab682340da38ad5) | `2.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [gateway-proxy](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-proxy-rhel8/65fb2c7e00cb07a40c3a3b92) | `2.5` | 2026-12-14 | 0 | 0 | 4 | 0 |
 | [gateway](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-rhel8/65fb13bee8487e084d4a543d) | `2.5` | 2026-12-14 | 0 | 2 | 5 | 0 |
-| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-rhel8/650a5678404cc95b7471f18d) | `4.10` | 2026-12-14 | 0 | 5 | 7 | 0 |
+| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-rhel8/650a5678404cc95b7471f18d) | `4.10` | 2026-12-14 | 0 | 7 | 8 | 0 |
 | [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-web-rhel8/650a56799f16fe13e6c1d279) | `4.10` | 2026-12-14 | 0 | 4 | 7 | 0 |
 | [lightspeed-chatbot](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-chatbot-rhel8/67eefd8c315ebed53e80cd2d) | `2.5.260325` | 2026-03-31 | 1 | 61 | 116 | 12 |
 | [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-rhel8/6605905de7ac62d9c5ab01f2) | `2.5` | 2026-12-14 | 0 | 2 | 5 | 0 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/platform-resource-runner-rhel8/650a567a7ab682340da38a97) | `2.5` | 2026-12-14 | 0 | 0 | 0 | 0 |
-| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d) | `1.6` | 2026-12-14 | 0 | 3 | 7 | 0 |
+| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d) | `1.6` | 2026-12-14 | 0 | 5 | 8 | 0 |
 
 ## CVEs fixed by advisory
 
@@ -145,18 +143,6 @@ The latest `amd64` image in each `ansible-automation-platform-25/*` repository, 
 | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Critical | 6.8 | Certifi: Distrust eMudhra intermediate CA certificates due to security concerns |
 
 ### RHSA-2026:103519 (2026-11-25)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-102268](https://access.redhat.com/security/cve/CVE-2026-102268) | Critical | 9.1 | pyjwt: Authentication bypass via improper public key validation |
-
-### RHSA-2026:100771 (2026-11-20)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-102273](https://access.redhat.com/security/cve/CVE-2026-102273) | Important | 7.4 | pyjwt: Token forgery via acceptance of public JWK containers as HMAC secrets |
-
-### RHSA-2026:100743 (2026-11-20)
 
 | CVE | Severity | CVSS | Summary |
 | :-- | :-- | --: | :-- |
