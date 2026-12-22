@@ -2267,6 +2267,70 @@
       ]
     },
     {
+      "cve": "CVE-2026-123570",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-08",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "hickory-proto: Denial of Service via excessive memory allocation in DNS parser",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-123572",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-08",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "hickory-proto: Denial of Service via malformed ALPN parameters in DNS records",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-123574",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-08",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "hickory-proto: Denial of Service via oversized token in zone file parser",
+      "unversioned_open": []
+    },
+    {
+      "cve": "CVE-2026-123608",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-11-08",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "hickory-proto: Denial of Service via inefficient DNS name compression",
+      "unversioned_open": []
+    },
+    {
       "cve": "CVE-2026-139998",
       "cvss3": 7.5,
       "fixes": [],
@@ -3303,10 +3367,6 @@
           "state": "Fix deferred"
         },
         {
-          "package": "python3.11-python3-saml",
-          "state": "Affected"
-        },
-        {
           "package": "python3.12-python3-saml",
           "state": "Affected"
         },
@@ -3349,26 +3409,6 @@
           "state": "Affected"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-59650",
-      "cvss3": 7.4,
-      "fixes": [],
-      "open": [
-        {
-          "package": "de-minimal",
-          "state": "Affected"
-        },
-        {
-          "package": "de-supported",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-08-03",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "Bouncy Castle for Java: Cryptographic key compromise due to unvalidated Diffie-Hellman peer value",
-      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-84782",
@@ -3421,26 +3461,6 @@
       "severity": "Important",
       "status": "Affected",
       "summary": "openssl: Information disclosure via DTLS handshake retransmission",
-      "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-8763",
-      "cvss3": 7.4,
-      "fixes": [],
-      "open": [
-        {
-          "package": "de-minimal",
-          "state": "Affected"
-        },
-        {
-          "package": "de-supported",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-08-03",
-      "severity": "Important",
-      "status": "Affected",
-      "summary": "Bouncy Castle for Java: Name Constraints bypass via trailing dot in rfc822Name and URI",
       "unversioned_open": []
     },
     {
@@ -3841,47 +3861,6 @@
       "status": "Under investigation",
       "summary": "Bouncy Castle for Java: Denial of Service via lazy ASN.1 sequence processing",
       "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-33814",
-      "cvss3": 7.5,
-      "fixes": [],
-      "open": [
-        {
-          "package": "receptor",
-          "state": "Under investigation"
-        }
-      ],
-      "public_date": "2026-05-07",
-      "severity": "Important",
-      "status": "Under investigation",
-      "summary": "Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame",
-      "unversioned_open": [
-        {
-          "package": "aoc-azure-aap-installer",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-gateway-proxy",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-gateway-proxy-openssl30",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-gateway-proxy-openssl32",
-          "state": "Under investigation"
-        },
-        {
-          "package": "platform-operator-bundle",
-          "state": "Under investigation"
-        },
-        {
-          "package": "receptor",
-          "state": "Under investigation"
-        }
-      ]
     },
     {
       "cve": "CVE-2026-59641",
@@ -5744,10 +5723,6 @@
       "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
       "unversioned_open": [
         {
-          "package": "automation-gateway-proxy",
-          "state": "Affected"
-        },
-        {
           "package": "receptor",
           "state": "Affected"
         }
@@ -6584,9 +6559,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-proxy-rhel9/69fb1e3a621dc5685caf9da7",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 5,
-        "Moderate": 11
+        "Important": 6,
+        "Low": 6,
+        "Moderate": 17
       },
       "created": "2026-12-16",
       "name": "gateway-proxy",
@@ -6597,9 +6572,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/gateway-rhel9/69fb1e39e4a1403f6ffd0731",
       "counts": {
         "Critical": 0,
-        "Important": 0,
-        "Low": 1,
-        "Moderate": 0
+        "Important": 3,
+        "Low": 2,
+        "Moderate": 6
       },
       "created": "2026-12-18",
       "name": "gateway",
@@ -6623,9 +6598,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-web-rhel9/69fb1e3b99e6736b44831264",
       "counts": {
         "Critical": 0,
-        "Important": 9,
-        "Low": 5,
-        "Moderate": 14
+        "Important": 13,
+        "Low": 6,
+        "Moderate": 20
       },
       "created": "2026-12-16",
       "name": "hub-web",
@@ -6724,7 +6699,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-21T16:49:40Z",
+  "last_updated": "2026-12-22T14:57:44Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -7204,10 +7179,6 @@
       "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
       "unversioned_open": [
         {
-          "package": "automation-gateway-proxy",
-          "state": "Affected"
-        },
-        {
           "package": "receptor",
           "state": "Affected"
         }
@@ -7247,10 +7218,6 @@
         {
           "package": "python-python3-saml",
           "state": "Fix deferred"
-        },
-        {
-          "package": "python3.11-python3-saml",
-          "state": "Affected"
         },
         {
           "package": "python3.12-python3-saml",

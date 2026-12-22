@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 21, 2026 at 16:49 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 22, 2026 at 14:57 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -13,7 +13,7 @@
 | [Security bulletins](#security-bulletins) affecting AAP 2.4 (last 90 days) | **2** |
 | [Fixes released](#fixes-released) (last 30 days) | **1** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **22** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **146** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **145** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -79,10 +79,10 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-151515](https://access.redhat.com/security/cve/CVE-2026-151515) | Important | 7.5 | axios: Denial of service via large numeric array indices in FormData JSON conversion |  | automation-controller, automation-dashboard, automation-gateway, automation-hub, automation-platform-ui, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Under investigation) |
 | [CVE-2026-62980](https://access.redhat.com/security/cve/CVE-2026-62980) | Important | 7.5 | bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion |  | python-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion |  | python-bracex, python3.12-bracex (Affected) |
-| [CVE-2026-97044](https://access.redhat.com/security/cve/CVE-2026-97044) | Important | 7.5 | golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |  | automation-gateway-proxy, receptor (Affected) |
+| [CVE-2026-97044](https://access.redhat.com/security/cve/CVE-2026-97044) | Important | 7.5 | golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |  | receptor (Affected) |
 | [CVE-2026-111182](https://access.redhat.com/security/cve/CVE-2026-111182) | Important | 7.4 | orjson: Access control bypass via JSON key cache poisoning | lightspeed (Fix deferred) |  |
 | [CVE-2026-139849](https://access.redhat.com/security/cve/CVE-2026-139849) | Important | 7.4 | undici: Man-in-the-middle traffic interception via improper TLS configuration handling |  | automation-platform-ui (Under investigation) |
-| [CVE-2026-152871](https://access.redhat.com/security/cve/CVE-2026-152871) | Important | 7.4 | python3-saml: Authentication bypass via improper metadata signature validation | controller (Fix deferred) | automation-controller, python3.11-python3-saml, python3.12-python3-saml (Affected); python-python3-saml, python3x-python3-saml (Fix deferred) |
+| [CVE-2026-152871](https://access.redhat.com/security/cve/CVE-2026-152871) | Important | 7.4 | python3-saml: Authentication bypass via improper metadata signature validation | controller (Fix deferred) | automation-controller, python3.12-python3-saml (Affected); python-python3-saml, python3x-python3-saml (Fix deferred) |
 | [CVE-2026-119380](https://access.redhat.com/security/cve/CVE-2026-119380) | Important | 7.1 | pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle |  | python-pulpcore, python3.11-pulpcore, python3.12-pulpcore, python3x-pulpcore (Fix deferred) |
 
 ## Inherited from RHEL packages in current images
@@ -104,21 +104,21 @@ The latest `amd64` image in each `ansible-automation-platform-24/*` repository, 
 | [ansible-python-base](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-base-rhel9/643d4ab0a15514f577fb619e) | `1.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel8/63a32fff183540f5962ad154) | `1.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [ansible-python-toolkit](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ansible-python-toolkit-rhel9/643d4b213e3e07dce55f772e) | `1.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
-| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc) | `4.5` | 2026-12-14 | 0 | 10 | 6 | 0 |
+| [controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc) | `4.5` | 2026-12-14 | 0 | 13 | 12 | 1 |
 | [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel8/644962e15e9f6e7c2502143c) | `1.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-minimal-rhel9/6449633cfb26ed69bfc5d755) | `1.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-supported-rhel8/644963e6a123f7fc40a1ba17) | `1.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/de-supported-rhel9/6449642e3993031ccdf4cf19) | `1.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
-| [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-rhel8/642357ed8ba3444eae19510b) | `1.0` | 2026-12-14 | 0 | 4 | 6 | 0 |
-| [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044) | `1.0` | 2026-12-14 | 0 | 4 | 6 | 0 |
+| [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-rhel8/642357ed8ba3444eae19510b) | `1.0` | 2026-12-14 | 0 | 7 | 12 | 1 |
+| [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044) | `1.0` | 2026-12-14 | 0 | 7 | 12 | 1 |
 | [ee-29](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-29-rhel8/63a3322ccdc6fa07ca9d7527) | `1.0` | 2025-08-20 | 1 | 58 | 132 | 17 |
-| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel8/63a3338544b6f291781716c7) | `2.0` | 2026-12-14 | 0 | 1 | 5 | 0 |
+| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel8/63a3338544b6f291781716c7) | `2.0` | 2026-12-14 | 0 | 4 | 11 | 1 |
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel9/643d4c13fae71880450b6108) | `2.0` | 2026-12-14 | 0 | 3 | 12 | 5 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel8/63a333ce183540f5962ae01d) | `2.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel9/643d4c7255839fe0f27b0f30) | `2.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
-| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580) | `4.9` | 2026-12-14 | 0 | 5 | 7 | 0 |
-| [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-web-rhel8/63a334fccdc6fa07ca9d84b5) | `4.9` | 2026-12-14 | 0 | 4 | 6 | 0 |
-| [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/lightspeed-rhel8/665f3b2bc83b18e56fdc4725) | `2.4` | 2026-12-14 | 0 | 2 | 5 | 0 |
+| [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580) | `4.9` | 2026-12-14 | 0 | 8 | 13 | 1 |
+| [hub-web](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-web-rhel8/63a334fccdc6fa07ca9d84b5) | `4.9` | 2026-12-14 | 0 | 7 | 12 | 1 |
+| [lightspeed](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/lightspeed-rhel8/665f3b2bc83b18e56fdc4725) | `2.4` | 2026-12-14 | 0 | 5 | 11 | 1 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/platform-resource-runner-rhel8/63a335bbfb809304c35e2a8d) | `2.4` | 2026-12-14 | 0 | 0 | 0 | 0 |
 
 ## CVEs fixed by advisory

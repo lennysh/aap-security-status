@@ -3764,10 +3764,6 @@
           "state": "Fix deferred"
         },
         {
-          "package": "python3.11-python3-saml",
-          "state": "Affected"
-        },
-        {
           "package": "python3.12-python3-saml",
           "state": "Affected"
         },
@@ -4312,47 +4308,6 @@
       "status": "Under investigation",
       "summary": "go-git: go-git clients vulnerable to DoS via maliciously crafted Git server replies",
       "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-33814",
-      "cvss3": 7.5,
-      "fixes": [],
-      "open": [
-        {
-          "package": "receptor",
-          "state": "Under investigation"
-        }
-      ],
-      "public_date": "2026-05-07",
-      "severity": "Important",
-      "status": "Under investigation",
-      "summary": "Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame",
-      "unversioned_open": [
-        {
-          "package": "aoc-azure-aap-installer",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-gateway-proxy",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-gateway-proxy-openssl30",
-          "state": "Under investigation"
-        },
-        {
-          "package": "automation-gateway-proxy-openssl32",
-          "state": "Under investigation"
-        },
-        {
-          "package": "platform-operator-bundle",
-          "state": "Under investigation"
-        },
-        {
-          "package": "receptor",
-          "state": "Under investigation"
-        }
-      ]
     },
     {
       "cve": "CVE-2026-49468",
@@ -6189,10 +6144,6 @@
       "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
       "unversioned_open": [
         {
-          "package": "automation-gateway-proxy",
-          "state": "Affected"
-        },
-        {
           "package": "receptor",
           "state": "Affected"
         }
@@ -7107,7 +7058,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-21T16:49:40Z",
+  "last_updated": "2026-12-22T14:57:44Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -7601,10 +7552,6 @@
       "summary": "golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
       "unversioned_open": [
         {
-          "package": "automation-gateway-proxy",
-          "state": "Affected"
-        },
-        {
           "package": "receptor",
           "state": "Affected"
         }
@@ -7648,10 +7595,6 @@
         {
           "package": "python-python3-saml",
           "state": "Fix deferred"
-        },
-        {
-          "package": "python3.11-python3-saml",
-          "state": "Affected"
         },
         {
           "package": "python3.12-python3-saml",

@@ -3,19 +3,19 @@
 
 [← AAP 2.6 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 21, 2026 at 16:49 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 22, 2026 at 14:57 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**217** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**216** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
 | [Affected](#affected) | 125 | Red Hat lists the AAP 2.6 package or image as affected. A fix is expected. |
-| [Under investigation](#under-investigation) | 3 | Red Hat is still assessing how it affects AAP 2.6. |
+| [Under investigation](#under-investigation) | 2 | Red Hat is still assessing how it affects AAP 2.6. |
 | [Fix deferred](#fix-deferred) | 3 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
 | [Version not specified](#version-not-specified) | 86 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
 
@@ -135,7 +135,7 @@ Red Hat lists the AAP 2.6 package or image as affected. A fix is expected.
 | [CVE-2026-102271](https://access.redhat.com/security/cve/CVE-2026-102271) | Important | 7.4 | 2026-09-28 | pyjwt: Authentication bypass via acceptance of DER public keys as HMAC secrets | hub (Affected) |  | [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765), [RHSA-2026:87120](https://access.redhat.com/errata/RHSA-2026:87120), [RHSA-2026:87004](https://access.redhat.com/errata/RHSA-2026:87004) |
 | [CVE-2026-102272](https://access.redhat.com/security/cve/CVE-2026-102272) | Important | 7.4 | 2026-09-28 | pyjwt: Token forgery via improper Unicode byte-order mark handling | hub (Affected) |  | [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765), [RHSA-2026:87120](https://access.redhat.com/errata/RHSA-2026:87120), [RHSA-2026:87004](https://access.redhat.com/errata/RHSA-2026:87004) |
 | [CVE-2026-102273](https://access.redhat.com/security/cve/CVE-2026-102273) | Important | 7.4 | 2026-09-28 | pyjwt: Token forgery via acceptance of public JWK containers as HMAC secrets | gateway, hub (Affected) | automation-dashboard (Affected) | [RHSA-2026:100765](https://access.redhat.com/errata/RHSA-2026:100765), [RHSA-2026:87120](https://access.redhat.com/errata/RHSA-2026:87120), [RHSA-2026:87004](https://access.redhat.com/errata/RHSA-2026:87004) |
-| [CVE-2026-152871](https://access.redhat.com/security/cve/CVE-2026-152871) | Important | 7.4 | 2026-12-15 | python3-saml: Authentication bypass via improper metadata signature validation | controller, gateway (Affected) | automation-controller, python3.11-python3-saml, python3.12-python3-saml (Affected); python-python3-saml, python3x-python3-saml (Fix deferred) |  |
+| [CVE-2026-152871](https://access.redhat.com/security/cve/CVE-2026-152871) | Important | 7.4 | 2026-12-15 | python3-saml: Authentication bypass via improper metadata signature validation | controller, gateway (Affected) | automation-controller, python3.12-python3-saml (Affected); python-python3-saml, python3x-python3-saml (Fix deferred) |  |
 | [CVE-2026-26007](https://access.redhat.com/security/cve/CVE-2026-26007) | Important | 7.4 | 2026-02-10 | cryptography: cryptography Subgroup Attack Due to Missing Subgroup Validation for SECT Curves | controller, gateway (Affected) | automation-dashboard (Affected) | [RHSA-2026:13545](https://access.redhat.com/errata/RHSA-2026:13545), [RHSA-2026:6404](https://access.redhat.com/errata/RHSA-2026:6404), [RHSA-2026:6309](https://access.redhat.com/errata/RHSA-2026:6309) |
 | [CVE-2026-42044](https://access.redhat.com/security/cve/CVE-2026-42044) | Important | 7.4 | 2026-04-24 | axios: Invisible JSON Response Tampering via Prototype Pollution Gadget | gateway (Affected) | automation-controller, automation-dashboard, automation-platform-ui (Affected) |  |
 | [CVE-2026-42264](https://access.redhat.com/security/cve/CVE-2026-42264) | Important | 7.4 | 2026-05-08 | axios: Prototype pollution allows information disclosure and request manipulation | gateway (Affected) | automation-controller, automation-dashboard, automation-gateway, automation-platform-ui (Affected) |  |
@@ -159,7 +159,6 @@ Red Hat is still assessing how it affects AAP 2.6.
 | :-- | :-- | --: | :-- | :-- | :-- | :-- | :-- |
 | [CVE-2026-110879](https://access.redhat.com/security/cve/CVE-2026-110879) | Important | 8.1 | 2026-10-20 | Jackson-databind: PolymorphicTypeValidator bypass via generic type arguments and array element types in jackson-databind allows arbitrary class instantiation (incomplete fix for CV | de-minimal (Under investigation) | python-drools-jpy-jar, python3.11-drools-jpy-jar, python3.12-drools-jpy-jar, python3x-drools-jpy-jar (Under investigation) |  |
 | [CVE-2025-21614](https://access.redhat.com/security/cve/CVE-2025-21614) | Important | 7.5 | 2025-01-06 | go-git: go-git clients vulnerable to DoS via maliciously crafted Git server replies | aap-must-gather, ee-supported, platform-resource-runner (Under investigation) |  |  |
-| [CVE-2026-33814](https://access.redhat.com/security/cve/CVE-2026-33814) | Important | 7.5 | 2026-05-07 | Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame | receptor (Under investigation) | aoc-azure-aap-installer, automation-gateway-proxy, automation-gateway-proxy-openssl30, automation-gateway-proxy-openssl32, platform-operator-bundle, receptor (Under investigation) |  |
 
 ## Fix deferred
 
@@ -248,7 +247,7 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-69249](https://access.redhat.com/security/cve/CVE-2026-69249) | Important | 7.5 | 2026-08-03 | python-cryptography: Duplicate self-signed intermediates can cause exponential path-building | python3x-cryptography (Fix deferred) |
 | [CVE-2026-91776](https://access.redhat.com/security/cve/CVE-2026-91776) | Important | 7.5 | 2026-09-23 | jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase | python-drools-jpy-jar, python3.12-drools-jpy-jar, python3x-drools-jpy-jar (Fix deferred) |
 | [CVE-2026-93749](https://access.redhat.com/security/cve/CVE-2026-93749) | Important | 7.5 | 2026-09-18 | source-map-js: Denial of Service via malformed indexed source maps | automation-dashboard (Affected) |
-| [CVE-2026-97044](https://access.redhat.com/security/cve/CVE-2026-97044) | Important | 7.5 | 2026-12-10 | golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion | automation-gateway-proxy, receptor (Affected) |
+| [CVE-2026-97044](https://access.redhat.com/security/cve/CVE-2026-97044) | Important | 7.5 | 2026-12-10 | golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion | receptor (Affected) |
 | [CVE-2026-115908](https://access.redhat.com/security/cve/CVE-2026-115908) | Important | 7.4 | 2026-10-26 | zip: Arbitrary file overwrite via improper symbolic link validation during extraction | automation-dashboard (Fix deferred) |
 | [CVE-2026-119190](https://access.redhat.com/security/cve/CVE-2026-119190) | Important | 7.4 | 2026-10-29 | node-forge: Server or client impersonation via improper handling of deprecated certificate extensions | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
 | [CVE-2026-125336](https://access.redhat.com/security/cve/CVE-2026-125336) | Important | 7.4 | 2026-11-10 | node-forge: Certificate validation bypass via unenforced X.509 name constraints | automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway (Fix deferred) |
