@@ -6840,9 +6840,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/controller-rhel9/68507584f3a84ed966231f1a",
       "counts": {
         "Critical": 0,
-        "Important": 5,
-        "Low": 1,
-        "Moderate": 1
+        "Important": 12,
+        "Low": 2,
+        "Moderate": 7
       },
       "created": "2026-12-16",
       "name": "controller",
@@ -6879,9 +6879,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-rhel9/68507797be7c37069a4bbed9",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 1,
-        "Moderate": 5
+        "Important": 5,
+        "Low": 2,
+        "Moderate": 11
       },
       "created": "2026-12-16",
       "name": "eda-controller",
@@ -6892,9 +6892,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-ui-rhel9/685078d6f4093b6cf60b0838",
       "counts": {
         "Critical": 0,
-        "Important": 6,
-        "Low": 5,
-        "Moderate": 12
+        "Important": 10,
+        "Low": 6,
+        "Moderate": 18
       },
       "created": "2026-12-16",
       "name": "eda-controller-ui",
@@ -6931,9 +6931,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/gateway-proxy-rhel9/6850793512b8d56a95ce4ef7",
       "counts": {
         "Critical": 0,
-        "Important": 0,
-        "Low": 1,
-        "Moderate": 0
+        "Important": 4,
+        "Low": 2,
+        "Moderate": 6
       },
       "created": "2026-12-16",
       "name": "gateway-proxy",
@@ -6944,9 +6944,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/gateway-rhel9/68507981031b575063a77f4d",
       "counts": {
         "Critical": 0,
-        "Important": 0,
-        "Low": 1,
-        "Moderate": 0
+        "Important": 4,
+        "Low": 2,
+        "Moderate": 7
       },
       "created": "2026-12-18",
       "name": "gateway",
@@ -6957,9 +6957,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/hub-rhel9/68507a333db5bf4138e3664b",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 1,
-        "Moderate": 1
+        "Important": 5,
+        "Low": 2,
+        "Moderate": 8
       },
       "created": "2026-12-16",
       "name": "hub",
@@ -6970,9 +6970,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/hub-web-rhel9/68507ac93db5bf4138e3691c",
       "counts": {
         "Critical": 0,
-        "Important": 6,
-        "Low": 5,
-        "Moderate": 12
+        "Important": 10,
+        "Low": 6,
+        "Moderate": 18
       },
       "created": "2026-12-16",
       "name": "hub-web",
@@ -6996,9 +6996,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/lightspeed-rhel9/68507b6051c3edd7dbce9887",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 1,
-        "Moderate": 1
+        "Important": 6,
+        "Low": 2,
+        "Moderate": 7
       },
       "created": "2026-12-16",
       "name": "lightspeed",
@@ -7009,9 +7009,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-server-rhel9/6ab6920b4b12335f4151f33f",
       "counts": {
         "Critical": 0,
-        "Important": 8,
-        "Low": 6,
-        "Moderate": 21
+        "Important": 12,
+        "Low": 7,
+        "Moderate": 27
       },
       "created": "2026-12-16",
       "name": "mcp-server",
@@ -7022,9 +7022,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-tools-rhel9/687f9784947c92cf1233f2a6",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 1,
-        "Moderate": 1
+        "Important": 5,
+        "Low": 2,
+        "Moderate": 7
       },
       "created": "2026-12-16",
       "name": "mcp-tools",
@@ -7048,9 +7048,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/receptor-rhel9/68507c9b6546ffdb072a0fea",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 1,
-        "Moderate": 1
+        "Important": 6,
+        "Low": 2,
+        "Moderate": 7
       },
       "created": "2026-12-16",
       "name": "receptor",
@@ -7058,7 +7058,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-22T14:57:44Z",
+  "last_updated": "2026-12-22T20:11:09Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

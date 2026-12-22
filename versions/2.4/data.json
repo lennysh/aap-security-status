@@ -3948,9 +3948,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel9/643d4c13fae71880450b6108",
       "counts": {
         "Critical": 0,
-        "Important": 3,
-        "Low": 5,
-        "Moderate": 12
+        "Important": 7,
+        "Low": 6,
+        "Moderate": 18
       },
       "created": "2026-12-14",
       "name": "ee-minimal",
@@ -4036,7 +4036,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-22T14:57:44Z",
+  "last_updated": "2026-12-22T20:11:09Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

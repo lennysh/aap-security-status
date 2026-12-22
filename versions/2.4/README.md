@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 22, 2026 at 14:57 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 22, 2026 at 20:11 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -113,7 +113,7 @@ The latest `amd64` image in each `ansible-automation-platform-24/*` repository, 
 | [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044) | `1.0` | 2026-12-14 | 0 | 7 | 12 | 1 |
 | [ee-29](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-29-rhel8/63a3322ccdc6fa07ca9d7527) | `1.0` | 2025-08-20 | 1 | 58 | 132 | 17 |
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel8/63a3338544b6f291781716c7) | `2.0` | 2026-12-14 | 0 | 4 | 11 | 1 |
-| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel9/643d4c13fae71880450b6108) | `2.0` | 2026-12-14 | 0 | 3 | 12 | 5 |
+| [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel9/643d4c13fae71880450b6108) | `2.0` | 2026-12-14 | 0 | 7 | 18 | 6 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel8/63a333ce183540f5962ae01d) | `2.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-supported-rhel9/643d4c7255839fe0f27b0f30) | `2.0` | 2026-12-14 | 0 | 0 | 0 | 0 |
 | [hub](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580) | `4.9` | 2026-12-14 | 0 | 8 | 13 | 1 |

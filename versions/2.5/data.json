@@ -4970,9 +4970,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab",
       "counts": {
         "Critical": 0,
-        "Important": 4,
-        "Low": 5,
-        "Moderate": 12
+        "Important": 8,
+        "Low": 6,
+        "Moderate": 19
       },
       "created": "2026-12-14",
       "name": "de-minimal",
@@ -4996,9 +4996,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729",
       "counts": {
         "Critical": 0,
-        "Important": 4,
-        "Low": 5,
-        "Moderate": 12
+        "Important": 8,
+        "Low": 6,
+        "Moderate": 18
       },
       "created": "2026-12-14",
       "name": "de-supported",
@@ -5048,9 +5048,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel9/650a567e82adff7ec49ffba5",
       "counts": {
         "Critical": 0,
-        "Important": 3,
-        "Low": 5,
-        "Moderate": 12
+        "Important": 7,
+        "Low": 6,
+        "Moderate": 18
       },
       "created": "2026-12-14",
       "name": "ee-minimal",
@@ -5188,7 +5188,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-22T14:57:44Z",
+  "last_updated": "2026-12-22T20:11:09Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",

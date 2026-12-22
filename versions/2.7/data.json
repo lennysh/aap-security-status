@@ -6468,9 +6468,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/controller-rhel9/69fb1e31d5ea7ba39df68f2e",
       "counts": {
         "Critical": 0,
-        "Important": 6,
-        "Low": 1,
-        "Moderate": 5
+        "Important": 13,
+        "Low": 2,
+        "Moderate": 11
       },
       "created": "2026-12-16",
       "name": "controller",
@@ -6507,9 +6507,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-rhel9/69fb1e38334895d2d9c40caf",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 1,
-        "Moderate": 5
+        "Important": 5,
+        "Low": 2,
+        "Moderate": 11
       },
       "created": "2026-12-16",
       "name": "eda-controller",
@@ -6520,9 +6520,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/eda-controller-ui-rhel9/69fb1e3999e6736b44831255",
       "counts": {
         "Critical": 0,
-        "Important": 6,
-        "Low": 5,
-        "Moderate": 12
+        "Important": 10,
+        "Low": 6,
+        "Moderate": 18
       },
       "created": "2026-12-16",
       "name": "eda-controller-ui",
@@ -6585,9 +6585,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/hub-rhel9/69fb1e3ab676d09c25c65df6",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 1,
-        "Moderate": 5
+        "Important": 5,
+        "Low": 2,
+        "Moderate": 11
       },
       "created": "2026-12-16",
       "name": "hub",
@@ -6624,9 +6624,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-rhel9/69fb1e2823f7b641fc14c49b",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 1,
-        "Moderate": 1
+        "Important": 6,
+        "Low": 2,
+        "Moderate": 7
       },
       "created": "2026-12-16",
       "name": "lightspeed",
@@ -6637,9 +6637,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-server-rhel9/69fb1e25da9731e5866b5a03",
       "counts": {
         "Critical": 0,
-        "Important": 9,
-        "Low": 6,
-        "Moderate": 22
+        "Important": 13,
+        "Low": 7,
+        "Moderate": 28
       },
       "created": "2026-12-16",
       "name": "mcp-server",
@@ -6650,9 +6650,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/mcp-tools-rhel9/69fb1e2ad48b234d2b68757b",
       "counts": {
         "Critical": 0,
-        "Important": 1,
-        "Low": 1,
-        "Moderate": 1
+        "Important": 5,
+        "Low": 2,
+        "Moderate": 7
       },
       "created": "2026-12-16",
       "name": "mcp-tools",
@@ -6663,9 +6663,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/metrics-service-rhel9/69fb1e3f99e6736b44831289",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 1,
-        "Moderate": 1
+        "Important": 6,
+        "Low": 2,
+        "Moderate": 7
       },
       "created": "2026-12-16",
       "name": "metrics-service",
@@ -6689,9 +6689,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/receptor-rhel9/69fb1e4245f6af701dad87f0",
       "counts": {
         "Critical": 0,
-        "Important": 2,
-        "Low": 1,
-        "Moderate": 1
+        "Important": 6,
+        "Low": 2,
+        "Moderate": 7
       },
       "created": "2026-12-16",
       "name": "receptor",
@@ -6699,7 +6699,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-22T14:57:44Z",
+  "last_updated": "2026-12-22T20:11:09Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
