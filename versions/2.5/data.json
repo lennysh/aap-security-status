@@ -4996,7 +4996,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel9/650a5674ad524b664b693729",
       "counts": {
         "Critical": 0,
-        "Important": 8,
+        "Important": 9,
         "Low": 6,
         "Moderate": 19
       },
@@ -5188,7 +5188,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-23T14:27:11Z",
+  "last_updated": "2026-12-23T14:51:16Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",

@@ -171,7 +171,7 @@
       "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-016"
     }
   ],
-  "last_updated": "2026-12-23T14:27:11Z",
+  "last_updated": "2026-12-23T14:51:16Z",
   "settings": {
     "bulletins": true,
     "container_images": true,
