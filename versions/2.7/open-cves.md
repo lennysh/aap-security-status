@@ -3,18 +3,18 @@
 
 [← AAP 2.7 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 22, 2026 at 20:11 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 23, 2026 at 14:27 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**220** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.7: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**221** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.7: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 112 | Red Hat lists the AAP 2.7 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 113 | Red Hat lists the AAP 2.7 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 7 | Red Hat is still assessing how it affects AAP 2.7. |
 | [Fix deferred](#fix-deferred) | 4 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
 | [Version not specified](#version-not-specified) | 97 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
@@ -90,6 +90,7 @@ Red Hat lists the AAP 2.7 package or image as affected. A fix is expected.
 | [CVE-2026-123570](https://access.redhat.com/security/cve/CVE-2026-123570) | Important | 7.5 | 2026-11-08 | hickory-proto: Denial of Service via excessive memory allocation in DNS parser | hub (Affected) |  |  |
 | [CVE-2026-123572](https://access.redhat.com/security/cve/CVE-2026-123572) | Important | 7.5 | 2026-11-08 | hickory-proto: Denial of Service via malformed ALPN parameters in DNS records | hub (Affected) |  |  |
 | [CVE-2026-123574](https://access.redhat.com/security/cve/CVE-2026-123574) | Important | 7.5 | 2026-11-08 | hickory-proto: Denial of Service via oversized token in zone file parser | hub (Affected) |  |  |
+| [CVE-2026-123580](https://access.redhat.com/security/cve/CVE-2026-123580) | Important | 7.5 | 2026-11-08 | Hickory DNS: DNSSEC nonexistence proof forgery via improper NSEC3 zone validation | hub (Affected) |  |  |
 | [CVE-2026-123608](https://access.redhat.com/security/cve/CVE-2026-123608) | Important | 7.5 | 2026-11-08 | hickory-proto: Denial of Service via inefficient DNS name compression | hub (Affected) |  |  |
 | [CVE-2026-139998](https://access.redhat.com/security/cve/CVE-2026-139998) | Important | 7.5 | 2026-11-30 | react-router: Denial of Service via regular expression route matching | gateway (Affected) | aoc-azure-aap-installer, automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway, automation-hub, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Fix deferred) |  |
 | [CVE-2026-140009](https://access.redhat.com/security/cve/CVE-2026-140009) | Important | 7.5 | 2026-11-30 | ws: Denial of Service via unbounded Pong response buffering | gateway (Affected) | automation-platform-ui (Affected); automation-controller, automation-eda-controller (Fix deferred) |  |

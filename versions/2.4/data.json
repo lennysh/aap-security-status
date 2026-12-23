@@ -3586,7 +3586,7 @@
       "id": "RHSB-2026-018",
       "nickname": "java4shell",
       "severity": "Critical",
-      "status": "Ongoing",
+      "status": "Resolved",
       "title": "Remote Code Execution via memory corruption on x86-64 systems - OpenJDK",
       "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-018"
     },
@@ -3896,9 +3896,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-rhel8/642357ed8ba3444eae19510b",
       "counts": {
         "Critical": 0,
-        "Important": 7,
+        "Important": 8,
         "Low": 1,
-        "Moderate": 12
+        "Moderate": 13
       },
       "created": "2026-12-14",
       "name": "eda-controller",
@@ -3935,9 +3935,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/ee-minimal-rhel8/63a3338544b6f291781716c7",
       "counts": {
         "Critical": 0,
-        "Important": 4,
+        "Important": 5,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "ee-minimal",
@@ -3950,7 +3950,7 @@
         "Critical": 0,
         "Important": 7,
         "Low": 6,
-        "Moderate": 18
+        "Moderate": 19
       },
       "created": "2026-12-14",
       "name": "ee-minimal",
@@ -4000,9 +4000,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-web-rhel8/63a334fccdc6fa07ca9d84b5",
       "counts": {
         "Critical": 0,
-        "Important": 7,
+        "Important": 8,
         "Low": 1,
-        "Moderate": 12
+        "Moderate": 13
       },
       "created": "2026-12-14",
       "name": "hub-web",
@@ -4036,7 +4036,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-22T20:11:09Z",
+  "last_updated": "2026-12-23T14:27:11Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -4112,37 +4112,6 @@
       "public_date": "2026-11-30",
       "severity": "Important",
       "summary": "Vite: Remote code execution using `__vite-browser-external` virtual module",
-      "unversioned_open": [
-        {
-          "package": "automation-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-eda-controller",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-gateway",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "automation-platform-ui",
-          "state": "Affected"
-        }
-      ]
-    },
-    {
-      "cve": "CVE-2026-134813",
-      "cvss3": 7.5,
-      "open": [
-        {
-          "package": "lightspeed",
-          "state": "Fix deferred"
-        }
-      ],
-      "public_date": "2026-11-22",
-      "severity": "Important",
-      "summary": "websocket-driver: Denial of Service via decompression bomb",
       "unversioned_open": [
         {
           "package": "automation-controller",
