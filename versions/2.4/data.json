@@ -3831,9 +3831,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/controller-rhel8/63a330b8d571d0d2599b96cc",
       "counts": {
         "Critical": 0,
-        "Important": 13,
+        "Important": 14,
         "Low": 1,
-        "Moderate": 12
+        "Moderate": 13
       },
       "created": "2026-12-14",
       "name": "controller",
@@ -3909,9 +3909,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/eda-controller-ui-rhel8/64235800e570e497dde90044",
       "counts": {
         "Critical": 0,
-        "Important": 7,
+        "Important": 8,
         "Low": 1,
-        "Moderate": 12
+        "Moderate": 13
       },
       "created": "2026-12-14",
       "name": "eda-controller-ui",
@@ -3987,9 +3987,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/hub-rhel8/63a3342d36f722e944e1b580",
       "counts": {
         "Critical": 0,
-        "Important": 8,
+        "Important": 9,
         "Low": 1,
-        "Moderate": 13
+        "Moderate": 14
       },
       "created": "2026-12-14",
       "name": "hub",
@@ -4013,9 +4013,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-24/lightspeed-rhel8/665f3b2bc83b18e56fdc4725",
       "counts": {
         "Critical": 0,
-        "Important": 5,
+        "Important": 6,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "lightspeed",
@@ -4036,7 +4036,7 @@
       "tag": "2.4"
     }
   ],
-  "last_updated": "2026-12-23T14:27:11Z",
+  "last_updated": "2026-12-24T14:48:35Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

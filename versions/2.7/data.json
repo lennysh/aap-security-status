@@ -6538,7 +6538,7 @@
         "Critical": 0,
         "Important": 10,
         "Low": 6,
-        "Moderate": 18
+        "Moderate": 19
       },
       "created": "2026-12-16",
       "name": "eda-controller-ui",
@@ -6590,7 +6590,7 @@
         "Critical": 0,
         "Important": 3,
         "Low": 2,
-        "Moderate": 6
+        "Moderate": 7
       },
       "created": "2026-12-18",
       "name": "gateway",
@@ -6603,7 +6603,7 @@
         "Critical": 0,
         "Important": 5,
         "Low": 2,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-16",
       "name": "hub",
@@ -6616,7 +6616,7 @@
         "Critical": 0,
         "Important": 13,
         "Low": 6,
-        "Moderate": 20
+        "Moderate": 21
       },
       "created": "2026-12-16",
       "name": "hub-web",
@@ -6627,7 +6627,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/lightspeed-chatbot-rhel9/69fb1e27c63023ff07ea7b99",
       "counts": {
         "Critical": 0,
-        "Important": 24,
+        "Important": 26,
         "Low": 7,
         "Moderate": 33
       },
@@ -6715,7 +6715,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-23T14:27:11Z",
+  "last_updated": "2026-12-24T14:48:35Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

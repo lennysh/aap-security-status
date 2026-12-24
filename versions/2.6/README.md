@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 23, 2026 at 14:27 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 24, 2026 at 14:48 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -105,7 +105,7 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | [de-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-minimal-rhel9/66fed7ad6ae4c44aa5de8c72) | `1.2` | 2026-12-16 | 0 | 0 | 0 | 0 |
 | [de-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/de-supported-rhel9/66fed7b3b603033a6460028a) | `1.2` | 2026-12-16 | 0 | 0 | 0 | 0 |
 | [eda-controller](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-rhel9/68507797be7c37069a4bbed9) | `1.2.16` | 2026-12-16 | 0 | 5 | 12 | 2 |
-| [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-ui-rhel9/685078d6f4093b6cf60b0838) | `1.2.16` | 2026-12-16 | 0 | 10 | 18 | 6 |
+| [eda-controller-ui](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/eda-controller-ui-rhel9/685078d6f4093b6cf60b0838) | `1.2.16` | 2026-12-16 | 0 | 10 | 19 | 6 |
 | [ee-minimal](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ee-minimal-rhel9/66fed7d0f66c01ce12ade40c) | `2.0` | 2026-12-16 | 0 | 0 | 0 | 0 |
 | [ee-supported](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/ee-supported-rhel9/66fed7d69bed203587475579) | `2.0` | 2026-12-16 | 0 | 0 | 0 | 0 |
 | [gateway-proxy](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/gateway-proxy-rhel9/6850793512b8d56a95ce4ef7) | `2.6` | 2026-12-16 | 0 | 4 | 7 | 2 |
@@ -117,7 +117,7 @@ The latest `amd64` image in each `ansible-automation-platform-26/*` repository, 
 | [mcp-server](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-server-rhel9/6ab6920b4b12335f4151f33f) | `2.6.20261207` | 2026-12-16 | 0 | 12 | 28 | 7 |
 | [mcp-tools](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/mcp-tools-rhel9/687f9784947c92cf1233f2a6) | `2.6` | 2026-12-16 | 0 | 5 | 8 | 2 |
 | [platform-resource-runner](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/platform-resource-runner-rhel9/68507c45031b575063a78d24) | `2.6` | 2026-12-16 | 0 | 0 | 0 | 0 |
-| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/receptor-rhel9/68507c9b6546ffdb072a0fea) | `1.6` | 2026-12-16 | 0 | 6 | 7 | 2 |
+| [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-26/receptor-rhel9/68507c9b6546ffdb072a0fea) | `1.6` | 2026-12-16 | 0 | 6 | 8 | 2 |
 
 ## CVEs fixed by advisory
 

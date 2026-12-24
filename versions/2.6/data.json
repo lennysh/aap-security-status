@@ -6894,7 +6894,7 @@
         "Critical": 0,
         "Important": 10,
         "Low": 6,
-        "Moderate": 18
+        "Moderate": 19
       },
       "created": "2026-12-16",
       "name": "eda-controller-ui",
@@ -7050,7 +7050,7 @@
         "Critical": 0,
         "Important": 6,
         "Low": 2,
-        "Moderate": 7
+        "Moderate": 8
       },
       "created": "2026-12-16",
       "name": "receptor",
@@ -7058,7 +7058,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-23T14:27:11Z",
+  "last_updated": "2026-12-24T14:48:35Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",

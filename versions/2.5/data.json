@@ -4944,9 +4944,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/controller-rhel8/650a5670acdb2bef1d5d3a1b",
       "counts": {
         "Critical": 0,
-        "Important": 13,
+        "Important": 14,
         "Low": 1,
-        "Moderate": 12
+        "Moderate": 13
       },
       "created": "2026-12-14",
       "name": "controller",
@@ -4957,9 +4957,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel8/650a5671acdb2bef1d5d3a3b",
       "counts": {
         "Critical": 0,
-        "Important": 5,
+        "Important": 7,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "de-minimal",
@@ -4970,7 +4970,7 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-minimal-rhel9/650a5672a370728c710acaab",
       "counts": {
         "Critical": 0,
-        "Important": 8,
+        "Important": 9,
         "Low": 6,
         "Moderate": 19
       },
@@ -4983,9 +4983,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/de-supported-rhel8/650a5673404cc95b7471f128",
       "counts": {
         "Critical": 0,
-        "Important": 5,
+        "Important": 7,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "de-supported",
@@ -5009,9 +5009,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-rhel8/650a56769f16fe13e6c1d254",
       "counts": {
         "Critical": 0,
-        "Important": 7,
+        "Important": 8,
         "Low": 1,
-        "Moderate": 12
+        "Moderate": 13
       },
       "created": "2026-12-14",
       "name": "eda-controller",
@@ -5022,9 +5022,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/eda-controller-ui-rhel8/650a5677263d8f17a6eed92c",
       "counts": {
         "Critical": 0,
-        "Important": 7,
+        "Important": 8,
         "Low": 1,
-        "Moderate": 12
+        "Moderate": 13
       },
       "created": "2026-12-14",
       "name": "eda-controller-ui",
@@ -5035,9 +5035,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/ee-minimal-rhel8/650a567e04a8acbe9995c67e",
       "counts": {
         "Critical": 0,
-        "Important": 4,
+        "Important": 5,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "ee-minimal",
@@ -5089,7 +5089,7 @@
         "Critical": 0,
         "Important": 3,
         "Low": 1,
-        "Moderate": 10
+        "Moderate": 11
       },
       "created": "2026-12-14",
       "name": "gateway-proxy",
@@ -5100,9 +5100,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/gateway-rhel8/65fb13bee8487e084d4a543d",
       "counts": {
         "Critical": 0,
-        "Important": 5,
+        "Important": 6,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "gateway",
@@ -5126,9 +5126,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/hub-web-rhel8/650a56799f16fe13e6c1d279",
       "counts": {
         "Critical": 0,
-        "Important": 7,
+        "Important": 8,
         "Low": 1,
-        "Moderate": 13
+        "Moderate": 14
       },
       "created": "2026-12-14",
       "name": "hub-web",
@@ -5141,7 +5141,7 @@
         "Critical": 1,
         "Important": 64,
         "Low": 13,
-        "Moderate": 122
+        "Moderate": 123
       },
       "created": "2026-03-31",
       "name": "lightspeed-chatbot",
@@ -5152,9 +5152,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/lightspeed-rhel8/6605905de7ac62d9c5ab01f2",
       "counts": {
         "Critical": 0,
-        "Important": 5,
+        "Important": 6,
         "Low": 1,
-        "Moderate": 11
+        "Moderate": 12
       },
       "created": "2026-12-14",
       "name": "lightspeed",
@@ -5178,9 +5178,9 @@
       "catalog_url": "https://catalog.redhat.com/en/software/containers/ansible-automation-platform-25/receptor-rhel8/657889e2a497a24b219fdb7d",
       "counts": {
         "Critical": 0,
-        "Important": 8,
+        "Important": 9,
         "Low": 1,
-        "Moderate": 14
+        "Moderate": 15
       },
       "created": "2026-12-14",
       "name": "receptor",
@@ -5188,7 +5188,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-23T14:51:16Z",
+  "last_updated": "2026-12-24T14:48:35Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
