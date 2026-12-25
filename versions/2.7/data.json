@@ -6715,7 +6715,7 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2026-12-24T14:48:35Z",
+  "last_updated": "2026-12-25T14:44:17Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -7218,20 +7218,6 @@
           "state": "Fix deferred"
         }
       ]
-    },
-    {
-      "cve": "CVE-2026-136535",
-      "cvss3": 7.2,
-      "open": [
-        {
-          "package": "lightspeed-chatbot",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-11-24",
-      "severity": "Important",
-      "summary": "litellm: Arbitrary code execution via command injection in MCP stdio configuration",
-      "unversioned_open": []
     },
     {
       "cve": "CVE-2026-119380",

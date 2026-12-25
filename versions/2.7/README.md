@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Full Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 24, 2026 at 14:48 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 25, 2026 at 14:44 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -12,7 +12,7 @@
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.7 (last 90 days) | **1** |
 | [Fixes released](#fixes-released) (last 30 days) | **4** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **21** |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **20** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **221** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
@@ -81,7 +81,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | [CVE-2026-97044](https://access.redhat.com/security/cve/CVE-2026-97044) | Important | 7.5 | golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |  | receptor (Affected) |
 | [CVE-2026-139849](https://access.redhat.com/security/cve/CVE-2026-139849) | Important | 7.4 | undici: Man-in-the-middle traffic interception via improper TLS configuration handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-152871](https://access.redhat.com/security/cve/CVE-2026-152871) | Important | 7.4 | python3-saml: Authentication bypass via improper metadata signature validation | gateway (Affected) | automation-controller, python3.12-python3-saml (Affected); python-python3-saml, python3x-python3-saml (Fix deferred) |
-| [CVE-2026-136535](https://access.redhat.com/security/cve/CVE-2026-136535) | Important | 7.2 | litellm: Arbitrary code execution via command injection in MCP stdio configuration | lightspeed-chatbot (Affected) |  |
 | [CVE-2026-119380](https://access.redhat.com/security/cve/CVE-2026-119380) | Important | 7.1 | pulpcore: ORM filter injection in GroupUserViewSet allows authenticated sensitive-attribute disclosure via status-code oracle |  | python-pulpcore, python3.11-pulpcore, python3.12-pulpcore, python3x-pulpcore (Fix deferred) |
 
 ## Inherited from RHEL packages in current images
