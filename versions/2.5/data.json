@@ -41,27 +41,6 @@
           "severity": "Critical"
         }
       ]
-    },
-    {
-      "advisories": [
-        "RHSA-2026:103519"
-      ],
-      "cves": [
-        {
-          "cve": "CVE-2026-102268",
-          "cvss3": 9.1,
-          "public_date": "2026-09-28",
-          "severity": "Critical",
-          "summary": "pyjwt: Authentication bypass via improper public key validation"
-        }
-      ],
-      "release_date": "2026-11-25",
-      "severity_counts": [
-        {
-          "count": 1,
-          "severity": "Critical"
-        }
-      ]
     }
   ],
   "all_open": [
@@ -5188,7 +5167,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-24T14:48:35Z",
+  "last_updated": "2026-12-26T14:07:48Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",

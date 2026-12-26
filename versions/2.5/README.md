@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 24, 2026 at 14:48 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 26, 2026 at 14:07 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,7 +11,7 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.5 (last 90 days) | **2** |
-| [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
+| [Fixes released](#fixes-released) (last 30 days) | **2** advisories |
 | [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **23** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **170** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
@@ -56,7 +56,6 @@ Advisories released in the last 30 days with fixes for AAP 2.5. Advisories with 
 | :-- | :-- | :-- | :-- |
 | [RHSA-2026:118706](https://access.redhat.com/errata/RHSA-2026:118706) | 2026-12-18 | 1 (1 Important) |  |
 | [RHSA-2026:107020](https://access.redhat.com/errata/RHSA-2026:107020) | 2026-12-02 | 1 (1 Critical) | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) |
-| [RHSA-2026:103519](https://access.redhat.com/errata/RHSA-2026:103519) | 2026-11-25 | 1 (1 Critical) | [CVE-2026-102268](https://access.redhat.com/security/cve/CVE-2026-102268) |
 
 ## New CVEs without a fix
 
@@ -140,10 +139,4 @@ The latest `amd64` image in each `ansible-automation-platform-25/*` repository, 
 | CVE | Severity | CVSS | Summary |
 | :-- | :-- | --: | :-- |
 | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Critical | 6.8 | Certifi: Distrust eMudhra intermediate CA certificates due to security concerns |
-
-### RHSA-2026:103519 (2026-11-25)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-102268](https://access.redhat.com/security/cve/CVE-2026-102268) | Critical | 9.1 | pyjwt: Authentication bypass via improper public key validation |
 
