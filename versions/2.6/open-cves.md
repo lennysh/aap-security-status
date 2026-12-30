@@ -3,18 +3,18 @@
 
 [← AAP 2.6 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 29, 2026 at 15:44 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** December 30, 2026 at 15:02 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**216** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**217** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.6: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 125 | Red Hat lists the AAP 2.6 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 126 | Red Hat lists the AAP 2.6 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 2 | Red Hat is still assessing how it affects AAP 2.6. |
 | [Fix deferred](#fix-deferred) | 3 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
 | [Version not specified](#version-not-specified) | 86 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
@@ -102,6 +102,7 @@ Red Hat lists the AAP 2.6 package or image as affected. A fix is expected.
 | [CVE-2026-123817](https://access.redhat.com/security/cve/CVE-2026-123817) | Important | 7.5 | 2026-11-09 | aiohttp: Denial of Service via memory exhaustion during WebSocket frame reassembly | controller, lightspeed-chatbot (Affected) | python-aiohttp, python3.11-aiohttp, python3.12-aiohttp, python3x-aiohttp (Fix deferred) | [RHSA-2026:116197](https://access.redhat.com/errata/RHSA-2026:116197) |
 | [CVE-2026-139998](https://access.redhat.com/security/cve/CVE-2026-139998) | Important | 7.5 | 2026-11-30 | react-router: Denial of Service via regular expression route matching | gateway (Affected) | aoc-azure-aap-installer, automation-platform-ui (Affected); automation-controller, automation-eda-controller, automation-gateway, automation-hub, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Fix deferred) |  |
 | [CVE-2026-140009](https://access.redhat.com/security/cve/CVE-2026-140009) | Important | 7.5 | 2026-11-30 | ws: Denial of Service via unbounded Pong response buffering | gateway (Affected) | automation-platform-ui (Affected); automation-controller, automation-eda-controller (Fix deferred) |  |
+| [CVE-2026-161067](https://access.redhat.com/security/cve/CVE-2026-161067) | Important | 7.5 | 2026-12-29 | httpx2: Denial of Service via inefficient cookie jar path processing | lightspeed-chatbot (Affected) |  |  |
 | [CVE-2026-21441](https://access.redhat.com/security/cve/CVE-2026-21441) | Important | 7.5 | 2026-01-07 | urllib3: urllib3 vulnerable to decompression-bomb safeguard bypass when following HTTP redirects (streaming API) | aap-cloud-billing, ansible-dev-tools, controller, eda-controller-ui, ee-minimal, ee-supported, hub-web, platform-resource-runner (Affected) | aoc-azure-aap-installer, automation-controller, ee-minimal, python3.11-urllib3 (Affected) | [RHSA-2026:3960](https://access.redhat.com/errata/RHSA-2026:3960), [RHSA-2026:1596](https://access.redhat.com/errata/RHSA-2026:1596) |
 | [CVE-2026-23490](https://access.redhat.com/security/cve/CVE-2026-23490) | Important | 7.5 | 2026-01-16 | pyasn1: Denial of Service due to memory exhaustion from malformed RELATIVE-OID | controller (Affected) |  | [RHSA-2026:24866](https://access.redhat.com/errata/RHSA-2026:24866), [RHSA-2026:13545](https://access.redhat.com/errata/RHSA-2026:13545), [RHSA-2026:13508](https://access.redhat.com/errata/RHSA-2026:13508), [RHSA-2026:3958](https://access.redhat.com/errata/RHSA-2026:3958) |
 | [CVE-2026-30922](https://access.redhat.com/security/cve/CVE-2026-30922) | Important | 7.5 | 2026-03-18 | pyasn1: pyasn1 Vulnerable to Denial of Service via Unbounded Recursion | controller, ee-supported, hub (Affected) |  | [RHSA-2026:24762](https://access.redhat.com/errata/RHSA-2026:24762), [RHSA-2026:13545](https://access.redhat.com/errata/RHSA-2026:13545), [RHSA-2026:13508](https://access.redhat.com/errata/RHSA-2026:13508), [RHSA-2026:6404](https://access.redhat.com/errata/RHSA-2026:6404), [RHSA-2026:6309](https://access.redhat.com/errata/RHSA-2026:6309) |
