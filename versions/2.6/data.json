@@ -2,6 +2,28 @@
   "advisories": [
     {
       "advisories": [
+        "RHSA-2026:123224",
+        "RHSA-2026:123231"
+      ],
+      "cves": [
+        {
+          "cve": "CVE-2026-146619",
+          "cvss3": 8.8,
+          "public_date": "2026-12-31",
+          "severity": "Important",
+          "summary": "galaxy-importer: arbitrary code execution during collection import documentation generation"
+        }
+      ],
+      "release_date": "2026-12-31",
+      "severity_counts": [
+        {
+          "count": 1,
+          "severity": "Important"
+        }
+      ]
+    },
+    {
+      "advisories": [
         "RHSA-2026:118913"
       ],
       "cves": [
@@ -454,6 +476,40 @@
         },
         {
           "package": "python3.12-django",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146619",
+      "cvss3": 8.8,
+      "fixes": [
+        {
+          "advisory": "RHSA-2026:123231",
+          "release_date": "2026-12-31"
+        },
+        {
+          "advisory": "RHSA-2026:123224",
+          "release_date": "2026-12-31"
+        }
+      ],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-31",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "galaxy-importer: arbitrary code execution during collection import documentation generation",
+      "unversioned_open": [
+        {
+          "package": "automation-hub",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-galaxy-importer",
           "state": "Affected"
         }
       ]
@@ -3235,6 +3291,31 @@
       "severity": "Important",
       "status": "Affected",
       "summary": "bracex: Denial of Service via improper handling of empty comma slots in brace expansion",
+      "unversioned_open": [
+        {
+          "package": "python-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-bracex",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-63185",
+      "cvss3": 7.5,
+      "fixes": [],
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "status": "Affected",
+      "summary": "bracex: Denial of Service via improper handling of unmatched braces",
       "unversioned_open": [
         {
           "package": "python-bracex",
@@ -7074,7 +7155,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2026-12-31T15:15:30Z",
+  "last_updated": "2027-01-01T15:47:43Z",
   "open_issues": [
     {
       "cve": "CVE-2026-124827",
@@ -7099,6 +7180,29 @@
         },
         {
           "package": "python3.12-django",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-146619",
+      "cvss3": 8.8,
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-31",
+      "severity": "Important",
+      "summary": "galaxy-importer: arbitrary code execution during collection import documentation generation",
+      "unversioned_open": [
+        {
+          "package": "automation-hub",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-galaxy-importer",
           "state": "Affected"
         }
       ]
@@ -7258,6 +7362,29 @@
       "public_date": "2026-12-09",
       "severity": "Important",
       "summary": "bracex: Denial of Service via improper handling of empty comma slots in brace expansion",
+      "unversioned_open": [
+        {
+          "package": "python-bracex",
+          "state": "Affected"
+        },
+        {
+          "package": "python3.12-bracex",
+          "state": "Affected"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-63185",
+      "cvss3": 7.5,
+      "open": [
+        {
+          "package": "hub",
+          "state": "Affected"
+        }
+      ],
+      "public_date": "2026-12-09",
+      "severity": "Important",
+      "summary": "bracex: Denial of Service via improper handling of unmatched braces",
       "unversioned_open": [
         {
           "package": "python-bracex",

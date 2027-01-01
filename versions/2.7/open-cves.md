@@ -3,21 +3,21 @@
 
 [← AAP 2.7 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 31, 2026 at 15:15 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** January 1, 2027 at 15:47 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**222** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.7: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**224** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.7: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 114 | Red Hat lists the AAP 2.7 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 115 | Red Hat lists the AAP 2.7 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 7 | Red Hat is still assessing how it affects AAP 2.7. |
 | [Fix deferred](#fix-deferred) | 4 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
-| [Version not specified](#version-not-specified) | 97 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
+| [Version not specified](#version-not-specified) | 98 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
 
 ## Affected
 
@@ -28,6 +28,7 @@ Red Hat lists the AAP 2.7 package or image as affected. A fix is expected.
 | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Critical | 6.8 | 2026-10-20 | Certifi: Distrust eMudhra intermediate CA certificates due to security concerns | aap-cloud-billing, aap-cloud-billing-operator, controller-operator, de-minimal, de-supported, gateway-operator, hub-operator, lightspeed-operator, mcp-tools, metrics-service-operator, platform-resource-operator (Affected) | python-certifi, python3x-certifi (Fix deferred) |  |
 | [CVE-2026-122299](https://access.redhat.com/security/cve/CVE-2026-122299) | Important | 8.8 | 2026-11-04 | dulwich: Arbitrary code execution via duplicate tree header parsing | controller (Affected) |  |  |
 | [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | 2026-12-02 | django: Server-side file-write via `RasterField` assignment | aap-cloud-billing, hub (Affected) | python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) | [RHSA-2026:116233](https://access.redhat.com/errata/RHSA-2026:116233) |
+| [CVE-2026-146619](https://access.redhat.com/security/cve/CVE-2026-146619) | Important | 8.8 | 2026-12-31 | galaxy-importer: arbitrary code execution during collection import documentation generation | hub (Affected) | automation-hub, python3.12-galaxy-importer (Affected) | [RHSA-2026:123232](https://access.redhat.com/errata/RHSA-2026:123232), [RHSA-2026:123225](https://access.redhat.com/errata/RHSA-2026:123225) |
 | [CVE-2026-15307](https://access.redhat.com/security/cve/CVE-2026-15307) | Important | 8.8 | 2026-08-04 | django: Remote code execution via GeoDjango spatial lookups | aap-cloud-billing, ansible-dev-tools (Affected) | automation-dashboard (Affected) | [RHSA-2026:67279](https://access.redhat.com/errata/RHSA-2026:67279), [RHSA-2026:59153](https://access.redhat.com/errata/RHSA-2026:59153), [RHSA-2026:59137](https://access.redhat.com/errata/RHSA-2026:59137) |
 | [CVE-2026-25589](https://access.redhat.com/security/cve/CVE-2026-25589) | Important | 8.8 | 2026-05-05 | RedisBloom: RESTORE invalid memory access may allow remote code execution | gateway (Affected) |  |  |
 | [CVE-2026-42305](https://access.redhat.com/security/cve/CVE-2026-42305) | Important | 8.8 | 2026-06-10 | dulwich: Remote Code Execution via Malicious Git Repository | controller (Affected) |  |  |
@@ -244,6 +245,7 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-59877](https://access.redhat.com/security/cve/CVE-2026-59877) | Important | 7.5 | 2026-07-08 | protobufjs: Denial of Service via crafted .proto schema | automation-platform-ui (Affected) |
 | [CVE-2026-62980](https://access.redhat.com/security/cve/CVE-2026-62980) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion | python-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion | python-bracex, python3.12-bracex (Affected) |
+| [CVE-2026-63185](https://access.redhat.com/security/cve/CVE-2026-63185) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service via improper handling of unmatched braces | python-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-6321](https://access.redhat.com/security/cve/CVE-2026-6321) | Important | 7.5 | 2026-05-04 | fast-uri: Path traversal vulnerability allows bypass of security policies | automation-dashboard (Affected) |
 | [CVE-2026-69152](https://access.redhat.com/security/cve/CVE-2026-69152) | Important | 7.5 | 2026-08-03 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation | automation-platform-ui (Affected) |
 | [CVE-2026-69249](https://access.redhat.com/security/cve/CVE-2026-69249) | Important | 7.5 | 2026-08-03 | python-cryptography: Duplicate self-signed intermediates can cause exponential path-building | python3x-cryptography (Fix deferred) |

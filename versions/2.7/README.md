@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Full Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 31, 2026 at 15:15 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** January 1, 2027 at 15:47 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,9 +11,9 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.7 (last 90 days) | **1** |
-| [Fixes released](#fixes-released) (last 30 days) | **4** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **11** |
-| [All open CVEs](open-cves.md) (published in the last 730 days) | **222** |
+| [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **13** |
+| [All open CVEs](open-cves.md) (published in the last 730 days) | **224** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
 Qualifying CVEs are Red Hat Critical or Important severity, or CVSS 8.0 and above.
@@ -51,6 +51,7 @@ Advisories released in the last 30 days with fixes for AAP 2.7. Advisories with 
 
 | Advisory | Released | CVEs fixed | Critical CVEs |
 | :-- | :-- | :-- | :-- |
+| [RHSA-2026:123225](https://access.redhat.com/errata/RHSA-2026:123225), [RHSA-2026:123232](https://access.redhat.com/errata/RHSA-2026:123232) | 2026-12-31 | 1 (1 Important) |  |
 | [RHSA-2026:118860](https://access.redhat.com/errata/RHSA-2026:118860) | 2026-12-18 | 2 (2 Important) |  |
 | [RHSA-2026:116233](https://access.redhat.com/errata/RHSA-2026:116233) | 2026-12-16 | 14 (13 Important, 1 Moderate) |  |
 | [RHSA-2026:115963](https://access.redhat.com/errata/RHSA-2026:115963) | 2026-12-15 | 3 (3 Important) |  |
@@ -63,12 +64,14 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | CVE | Severity | CVSS | Summary | Open in AAP 2.7 | Version not specified |
 | :-- | :-- | --: | :-- | :-- | :-- |
 | [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | django: Server-side file-write via `RasterField` assignment | aap-cloud-billing, hub (Affected) | python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |
+| [CVE-2026-146619](https://access.redhat.com/security/cve/CVE-2026-146619) | Important | 8.8 | galaxy-importer: arbitrary code execution during collection import documentation generation | hub (Affected) | automation-hub, python3.12-galaxy-importer (Affected) |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-147505](https://access.redhat.com/security/cve/CVE-2026-147505) | Important | 7.5 | jsdiff: Denial of Service via uncontrolled recursion in patch processing |  | automation-platform-ui (Affected); automation-gateway, automation-hub, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Fix deferred) |
 | [CVE-2026-151515](https://access.redhat.com/security/cve/CVE-2026-151515) | Important | 7.5 | axios: Denial of service via large numeric array indices in FormData JSON conversion |  | automation-controller, automation-dashboard, automation-gateway, automation-hub, automation-platform-ui, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Under investigation) |
 | [CVE-2026-161067](https://access.redhat.com/security/cve/CVE-2026-161067) | Important | 7.5 | httpx2: Denial of Service via inefficient cookie jar path processing | lightspeed-chatbot (Affected) |  |
 | [CVE-2026-62980](https://access.redhat.com/security/cve/CVE-2026-62980) | Important | 7.5 | bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion |  | python-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion |  | python-bracex, python3.12-bracex (Affected) |
+| [CVE-2026-63185](https://access.redhat.com/security/cve/CVE-2026-63185) | Important | 7.5 | bracex: Denial of Service via improper handling of unmatched braces |  | python-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-97044](https://access.redhat.com/security/cve/CVE-2026-97044) | Important | 7.5 | golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |  | receptor (Affected) |
 | [CVE-2026-139849](https://access.redhat.com/security/cve/CVE-2026-139849) | Important | 7.4 | undici: Man-in-the-middle traffic interception via improper TLS configuration handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-152871](https://access.redhat.com/security/cve/CVE-2026-152871) | Important | 7.4 | python3-saml: Authentication bypass via improper metadata signature validation | gateway (Affected) | automation-controller, python3.12-python3-saml (Affected); python-python3-saml, python3x-python3-saml (Fix deferred) |
@@ -106,6 +109,12 @@ The latest `amd64` image in each `ansible-automation-platform-27/*` repository, 
 | [receptor](https://catalog.redhat.com/en/software/containers/ansible-automation-platform-27/receptor-rhel9/69fb1e4245f6af701dad87f0) | `v1.6.11` | 2026-12-16 | 0 | 6 | 8 | 2 |
 
 ## CVEs fixed by advisory
+
+### RHSA-2026:123225, RHSA-2026:123232 (2026-12-31)
+
+| CVE | Severity | CVSS | Summary |
+| :-- | :-- | --: | :-- |
+| [CVE-2026-146619](https://access.redhat.com/security/cve/CVE-2026-146619) | Important | 8.8 | galaxy-importer: arbitrary code execution during collection import documentation generation |
 
 ### RHSA-2026:118860 (2026-12-18)
 

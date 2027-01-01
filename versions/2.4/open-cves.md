@@ -3,21 +3,21 @@
 
 [← AAP 2.4 security status](README.md) · [All versions](../../README.md) · [Machine-readable data](data.json)
 
-🕒 **Last updated:** December 31, 2026 at 15:15 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** January 1, 2027 at 15:47 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/).
 
-**145** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
+**147** CVEs published in the last 730 days (about 2 years) that Red Hat still lists as open for AAP 2.4: Red Hat Critical or Important severity, or CVSS 8.0 and above. Use it to check whether a CVE your scanner reports is already known to Red Hat, and its status.
 
 This list comes from Red Hat's CVE data for AAP. CVEs in RHEL packages inside AAP images are usually filed under RHEL instead; see [inherited CVEs in current images](README.md#inherited-from-rhel-packages-in-current-images).
 
 | Status | CVEs | Meaning |
 | :-- | --: | :-- |
-| [Affected](#affected) | 11 | Red Hat lists the AAP 2.4 package or image as affected. A fix is expected. |
+| [Affected](#affected) | 12 | Red Hat lists the AAP 2.4 package or image as affected. A fix is expected. |
 | [Under investigation](#under-investigation) | 2 | Red Hat is still assessing how it affects AAP 2.4. |
 | [Fix deferred](#fix-deferred) | 40 | Affected, but no fix is currently planned. Red Hat may still fix it later. |
-| [Version not specified](#version-not-specified) | 92 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
+| [Version not specified](#version-not-specified) | 93 | RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They appear on every version's page. |
 
 ## Affected
 
@@ -28,6 +28,7 @@ Red Hat lists the AAP 2.4 package or image as affected. A fix is expected.
 | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Critical | 6.8 | 2026-10-20 | Certifi: Distrust eMudhra intermediate CA certificates due to security concerns | hub-operator, lightspeed-operator, platform-resource-operator (Affected); lightspeed (Fix deferred) | python-certifi, python3x-certifi (Fix deferred) |  |
 | [CVE-2026-1615](https://access.redhat.com/security/cve/CVE-2026-1615) | Important | 9.8 | 2026-02-09 | jsonpath: Arbitrary Code Execution via unsafe JSON Path expression evaluation | lightspeed (Affected) | aoc-azure-aap-installer (Affected) |  |
 | [CVE-2026-33186](https://access.redhat.com/security/cve/CVE-2026-33186) | Important | 9.1 | 2026-03-20 | gRPC-Go: Authorization bypass due to improper HTTP/2 path validation | aap-must-gather, controller-operator, eda-controller-operator, hub-operator, platform-resource-operator (Affected) |  |  |
+| [CVE-2026-146619](https://access.redhat.com/security/cve/CVE-2026-146619) | Important | 8.8 | 2026-12-31 | galaxy-importer: arbitrary code execution during collection import documentation generation | hub (Affected) | automation-hub, python3.12-galaxy-importer (Affected) | [RHSA-2026:123229](https://access.redhat.com/errata/RHSA-2026:123229), [RHSA-2026:123222](https://access.redhat.com/errata/RHSA-2026:123222) |
 | [CVE-2026-89091](https://access.redhat.com/security/cve/CVE-2026-89091) | Important | 8.8 | 2026-09-25 | ansible-core: ansible-galaxy collection install symlink path escape allows arbitrary file write / code execution | ee-minimal, hub (Affected) | ansible-core (Affected) |  |
 | [CVE-2025-68665](https://access.redhat.com/security/cve/CVE-2025-68665) | Important | 8.6 | 2025-12-23 | LangChain: Arbitrary Code Execution via Serialization Injection | lightspeed (Affected) |  |  |
 | [CVE-2025-65106](https://access.redhat.com/security/cve/CVE-2025-65106) | Important | 8.2 | 2025-11-21 | langchain-core: LangChain Vulnerable to Template Injection via Attribute Access in Prompt Templates | lightspeed (Affected) |  |  |
@@ -167,6 +168,7 @@ RPM packages Red Hat lists for "AAP 2" as a whole, with no minor version. They a
 | [CVE-2026-59877](https://access.redhat.com/security/cve/CVE-2026-59877) | Important | 7.5 | 2026-07-08 | protobufjs: Denial of Service via crafted .proto schema | automation-platform-ui (Affected) |
 | [CVE-2026-62980](https://access.redhat.com/security/cve/CVE-2026-62980) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service (DoS) via uncontrolled recursion during string expansion | python-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-62981](https://access.redhat.com/security/cve/CVE-2026-62981) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service via improper handling of empty comma slots in brace expansion | python-bracex, python3.12-bracex (Affected) |
+| [CVE-2026-63185](https://access.redhat.com/security/cve/CVE-2026-63185) | Important | 7.5 | 2026-12-09 | bracex: Denial of Service via improper handling of unmatched braces | python-bracex, python3.12-bracex (Affected) |
 | [CVE-2026-6321](https://access.redhat.com/security/cve/CVE-2026-6321) | Important | 7.5 | 2026-05-04 | fast-uri: Path traversal vulnerability allows bypass of security policies | automation-dashboard (Affected) |
 | [CVE-2026-69152](https://access.redhat.com/security/cve/CVE-2026-69152) | Important | 7.5 | 2026-08-03 | brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation | automation-platform-ui (Affected) |
 | [CVE-2026-69249](https://access.redhat.com/security/cve/CVE-2026-69249) | Important | 7.5 | 2026-08-03 | python-cryptography: Duplicate self-signed intermediates can cause exponential path-building | python3x-cryptography (Fix deferred) |
