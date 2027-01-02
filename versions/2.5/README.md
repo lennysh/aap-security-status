@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Maintenance Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** January 1, 2027 at 15:47 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** January 2, 2027 at 14:26 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -11,8 +11,8 @@
 | | |
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.5 (last 90 days) | **2** |
-| [Fixes released](#fixes-released) (last 30 days) | **3** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **15** |
+| [Fixes released](#fixes-released) (last 30 days) | **2** advisories |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **14** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **172** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **1** |
 
@@ -56,7 +56,6 @@ Advisories released in the last 30 days with fixes for AAP 2.5. Advisories with 
 | :-- | :-- | :-- | :-- |
 | [RHSA-2026:123223](https://access.redhat.com/errata/RHSA-2026:123223), [RHSA-2026:123230](https://access.redhat.com/errata/RHSA-2026:123230) | 2026-12-31 | 1 (1 Important) |  |
 | [RHSA-2026:118706](https://access.redhat.com/errata/RHSA-2026:118706) | 2026-12-18 | 1 (1 Important) |  |
-| [RHSA-2026:107020](https://access.redhat.com/errata/RHSA-2026:107020) | 2026-12-02 | 1 (1 Critical) | [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) |
 
 ## New CVEs without a fix
 
@@ -65,7 +64,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 | CVE | Severity | CVSS | Summary | Open in AAP 2.5 | Version not specified |
 | :-- | :-- | --: | :-- | :-- | :-- |
 | [CVE-2026-151681](https://access.redhat.com/security/cve/CVE-2026-151681) | Important | 9.9 | ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation | controller-operator, eda-controller-operator, hub-operator (Affected) |  |
-| [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | django: Server-side file-write via `RasterField` assignment |  | python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |
 | [CVE-2026-146619](https://access.redhat.com/security/cve/CVE-2026-146619) | Important | 8.8 | galaxy-importer: arbitrary code execution during collection import documentation generation | hub (Affected) | automation-hub, python3.12-galaxy-importer (Affected) |
 | [CVE-2026-120506](https://access.redhat.com/security/cve/CVE-2026-120506) | Important | 8.1 | orjson: Arbitrary code execution via heap buffer overflow during JSON serialization | lightspeed, lightspeed-chatbot (Fix deferred) |  |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
@@ -132,10 +130,4 @@ The latest `amd64` image in each `ansible-automation-platform-25/*` repository, 
 | CVE | Severity | CVSS | Summary |
 | :-- | :-- | --: | :-- |
 | [CVE-2026-151681](https://access.redhat.com/security/cve/CVE-2026-151681) | Important | 9.9 | ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation |
-
-### RHSA-2026:107020 (2026-12-02)
-
-| CVE | Severity | CVSS | Summary |
-| :-- | :-- | --: | :-- |
-| [CVE-2026-144304](https://access.redhat.com/security/cve/CVE-2026-144304) | Critical | 6.8 | Certifi: Distrust eMudhra intermediate CA certificates due to security concerns |
 

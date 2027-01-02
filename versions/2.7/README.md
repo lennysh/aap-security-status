@@ -3,7 +3,7 @@
 
 [← All versions](../../README.md) · Support phase: **Full Support** · [Machine-readable data](data.json)
 
-🕒 **Last updated:** January 1, 2027 at 15:47 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
+🕒 **Last updated:** January 2, 2027 at 14:26 UTC. That's when this page's data last changed; it's checked daily ([workflow runs](https://github.com/lennysh/aap-security-status/actions/workflows/update-status.yml)).
 
 > [!NOTE]
 > Unofficial. Generated daily from public Red Hat data. For official guidance, see the [Red Hat Customer Portal](https://access.redhat.com/security/) and [AAP life cycle](https://access.redhat.com/support/policy/updates/ansible-automation-platform).
@@ -12,7 +12,7 @@
 | :-- | --: |
 | [Security bulletins](#security-bulletins) affecting AAP 2.7 (last 90 days) | **1** |
 | [Fixes released](#fixes-released) (last 30 days) | **5** advisories |
-| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **13** |
+| [New CVEs without a fix](#new-cves-without-a-fix) (last 30 days) | **12** |
 | [All open CVEs](open-cves.md) (published in the last 730 days) | **224** |
 | [Critical CVEs in current images](#inherited-from-rhel-packages-in-current-images) | **0** |
 
@@ -63,7 +63,6 @@ CVEs published in the last 30 days that Red Hat lists as still Affected, Fix def
 
 | CVE | Severity | CVSS | Summary | Open in AAP 2.7 | Version not specified |
 | :-- | :-- | --: | :-- | :-- | :-- |
-| [CVE-2026-124827](https://access.redhat.com/security/cve/CVE-2026-124827) | Important | 8.8 | django: Server-side file-write via `RasterField` assignment | aap-cloud-billing, hub (Affected) | python-django, python3.12-django (Affected); automation-dashboard (Fix deferred) |
 | [CVE-2026-146619](https://access.redhat.com/security/cve/CVE-2026-146619) | Important | 8.8 | galaxy-importer: arbitrary code execution during collection import documentation generation | hub (Affected) | automation-hub, python3.12-galaxy-importer (Affected) |
 | [CVE-2026-138000](https://access.redhat.com/security/cve/CVE-2026-138000) | Important | 7.5 | undici: Denial of Service via unhandled exception during request retry handling |  | automation-platform-ui (Under investigation) |
 | [CVE-2026-147505](https://access.redhat.com/security/cve/CVE-2026-147505) | Important | 7.5 | jsdiff: Denial of Service via uncontrolled recursion in patch processing |  | automation-platform-ui (Affected); automation-gateway, automation-hub, python-galaxy-ng, python3.11-galaxy-ng, python3.12-galaxy-ng, python3x-galaxy-ng (Fix deferred) |

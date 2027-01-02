@@ -6807,39 +6807,8 @@
       "tag": "v1.6.11"
     }
   ],
-  "last_updated": "2027-01-01T15:47:43Z",
+  "last_updated": "2027-01-02T14:26:39Z",
   "open_issues": [
-    {
-      "cve": "CVE-2026-124827",
-      "cvss3": 8.8,
-      "open": [
-        {
-          "package": "aap-cloud-billing",
-          "state": "Affected"
-        },
-        {
-          "package": "hub",
-          "state": "Affected"
-        }
-      ],
-      "public_date": "2026-12-02",
-      "severity": "Important",
-      "summary": "django: Server-side file-write via `RasterField` assignment",
-      "unversioned_open": [
-        {
-          "package": "automation-dashboard",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python-django",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-django",
-          "state": "Affected"
-        }
-      ]
-    },
     {
       "cve": "CVE-2026-146619",
       "cvss3": 8.8,

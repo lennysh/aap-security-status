@@ -42,27 +42,6 @@
           "severity": "Important"
         }
       ]
-    },
-    {
-      "advisories": [
-        "RHSA-2026:107020"
-      ],
-      "cves": [
-        {
-          "cve": "CVE-2026-144304",
-          "cvss3": 6.8,
-          "public_date": "2026-10-20",
-          "severity": "Critical",
-          "summary": "Certifi: Distrust eMudhra intermediate CA certificates due to security concerns"
-        }
-      ],
-      "release_date": "2026-12-02",
-      "severity_counts": [
-        {
-          "count": 1,
-          "severity": "Critical"
-        }
-      ]
     }
   ],
   "all_open": [
@@ -5243,7 +5222,7 @@
       "tag": "1.6"
     }
   ],
-  "last_updated": "2027-01-01T15:47:43Z",
+  "last_updated": "2027-01-02T14:26:39Z",
   "open_issues": [
     {
       "cve": "CVE-2026-151681",
@@ -5266,28 +5245,6 @@
       "severity": "Important",
       "summary": "ansible-automation-platform/automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
       "unversioned_open": []
-    },
-    {
-      "cve": "CVE-2026-124827",
-      "cvss3": 8.8,
-      "open": [],
-      "public_date": "2026-12-02",
-      "severity": "Important",
-      "summary": "django: Server-side file-write via `RasterField` assignment",
-      "unversioned_open": [
-        {
-          "package": "automation-dashboard",
-          "state": "Fix deferred"
-        },
-        {
-          "package": "python-django",
-          "state": "Affected"
-        },
-        {
-          "package": "python3.12-django",
-          "state": "Affected"
-        }
-      ]
     },
     {
       "cve": "CVE-2026-146619",
